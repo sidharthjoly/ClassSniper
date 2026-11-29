@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "106book39325",
-    "date": "2026-12-01",
-    "time": "5:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Charbel Tasipale",
-    "location": "Merrylands",
-    "remaining_spots": 29,
-    "capacity": 30
-  },
-  {
     "booking_id": "103book49944",
     "date": "2026-12-01",
     "time": "5:30 AM",
@@ -6035,7 +6024,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Jonathon Balzanelli",
     "location": "Haymarket",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 32
   },
   {
