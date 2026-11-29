@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book104701",
-    "date": "2026-11-30",
-    "time": "6:05 PM",
-    "name": "Breathwork: Deep Calm (Evening)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "Surry Hills",
-    "remaining_spots": 12,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book50060",
     "date": "2026-11-30",
     "time": "6:15 PM",
@@ -1998,7 +1987,7 @@
     "class_type": "Reformer Series",
     "instructor": "Alison Bruton",
     "location": "North Sydney",
-    "remaining_spots": 20,
+    "remaining_spots": 19,
     "capacity": 24
   },
   {
@@ -3461,7 +3450,7 @@
     "class_type": "Dance Series",
     "instructor": "Kat Morrison",
     "location": "Merrylands",
-    "remaining_spots": 32,
+    "remaining_spots": 31,
     "capacity": 34
   },
   {
