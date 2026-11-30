@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book13241",
-    "date": "2026-12-02",
-    "time": "11:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Zetland",
-    "remaining_spots": 19,
-    "capacity": 24
-  },
-  {
     "booking_id": "105book40733",
     "date": "2026-12-02",
     "time": "12:00 PM",
@@ -4715,7 +4704,7 @@
     "class_type": "Reformer Series",
     "instructor": "Amelia Gartner",
     "location": "Marrickville",
-    "remaining_spots": 11,
+    "remaining_spots": 10,
     "capacity": 15
   },
   {
