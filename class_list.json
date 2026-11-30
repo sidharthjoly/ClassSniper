@@ -2944,7 +2944,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Jonathon Balzanelli",
     "location": "Haymarket",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 32
   },
   {
@@ -5452,7 +5452,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Kelly Medina",
     "location": "North Sydney",
-    "remaining_spots": 19,
+    "remaining_spots": 18,
     "capacity": 30
   },
   {
@@ -6578,17 +6578,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book85646",
-    "date": "2026-12-04",
-    "time": "6:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "101book97523",
     "date": "2026-12-04",
     "time": "6:30 AM",
@@ -6941,17 +6930,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book77057",
-    "date": "2026-12-04",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book14875",
     "date": "2026-12-04",
     "time": "7:30 AM",
@@ -7139,17 +7117,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "101book97997",
-    "date": "2026-12-04",
-    "time": "8:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "105book45134",
     "date": "2026-12-04",
     "time": "8:30 AM",
@@ -7216,10 +7183,10 @@
     "capacity": 22
   },
   {
-    "booking_id": "105book44457",
+    "booking_id": "105book82135",
     "date": "2026-12-04",
     "time": "9:00 AM",
-    "name": "Reformer: Signature",
+    "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
     "instructor": "Jordanna Chapman",
     "location": "Haymarket",
@@ -7311,17 +7278,6 @@
     "class_type": "Reformer Series",
     "instructor": "Sienna Egan",
     "location": "Newtown",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
-    "booking_id": "101book97585",
-    "date": "2026-12-04",
-    "time": "9:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
     "remaining_spots": 20,
     "capacity": 20
   },
@@ -7524,17 +7480,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book98060",
-    "date": "2026-12-04",
-    "time": "10:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Joey Curcio",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "101book97136",
     "date": "2026-12-04",
     "time": "10:15 AM",
@@ -7709,17 +7654,6 @@
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "101book98247",
-    "date": "2026-12-04",
-    "time": "11:15 AM",
-    "name": "Reformer: Jump Board (Lower Body)",
-    "class_type": "Reformer Series",
-    "instructor": "Joey Curcio",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "105book44717",
@@ -7929,17 +7863,6 @@
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "101book98122",
-    "date": "2026-12-04",
-    "time": "12:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "108book8441",
@@ -8162,6 +8085,17 @@
     "capacity": 20
   },
   {
+    "booking_id": "101book98570",
+    "date": "2026-12-04",
+    "time": "3:15 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Carlos Gallo",
+    "location": "Surry Hills",
+    "remaining_spots": 18,
+    "capacity": 18
+  },
+  {
     "booking_id": "103book59659",
     "date": "2026-12-04",
     "time": "3:30 PM",
@@ -8171,17 +8105,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "101book98570",
-    "date": "2026-12-04",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book44873",
@@ -8261,6 +8184,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "101book98633",
+    "date": "2026-12-04",
+    "time": "4:15 PM",
+    "name": "Reformer: Strong",
+    "class_type": "Reformer Series",
+    "instructor": "Carlos Gallo",
+    "location": "Surry Hills",
+    "remaining_spots": 20,
+    "capacity": 20
+  },
+  {
     "booking_id": "108book7727",
     "date": "2026-12-04",
     "time": "4:15 PM",
@@ -8314,17 +8248,6 @@
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "101book98633",
-    "date": "2026-12-04",
-    "time": "4:45 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "105book45238",
@@ -8525,17 +8448,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "101book98695",
-    "date": "2026-12-04",
-    "time": "5:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "105book44613",
     "date": "2026-12-04",
     "time": "6:00 PM",
@@ -8572,7 +8484,7 @@
     "booking_id": "106book72488",
     "date": "2026-12-04",
     "time": "6:00 PM",
-    "name": "Reformer: Sculpt",
+    "name": "Reformer: Signature",
     "class_type": "Reformer Series",
     "instructor": "Amber Yan",
     "location": "Merrylands",
@@ -8666,17 +8578,6 @@
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "101book98757",
-    "date": "2026-12-04",
-    "time": "6:40 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "105book44509",
@@ -10065,6 +9966,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "108book40919",
+    "date": "2026-12-05",
+    "time": "11:15 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Jordanna Chapman",
+    "location": "Zetland",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "105book46184",
     "date": "2026-12-05",
     "time": "11:30 AM",
@@ -10483,10 +10395,10 @@
     "capacity": 31
   },
   {
-    "booking_id": "108book29805",
+    "booking_id": "108book42081",
     "date": "2026-12-06",
     "time": "7:30 AM",
-    "name": "Pulse",
+    "name": "Lower Build",
     "class_type": "Pulse & Build Series",
     "instructor": "Marcus Parkin",
     "location": "Zetland",
@@ -11088,6 +11000,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "108book38768",
+    "date": "2026-12-06",
+    "time": "1:00 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Leng Taecharattanawanit",
+    "location": "Zetland",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book85641",
     "date": "2026-12-06",
     "time": "1:15 PM",
@@ -11275,17 +11198,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book9406",
-    "date": "2026-12-07",
-    "time": "5:30 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Sienna Lopez",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book35237",
     "date": "2026-12-07",
     "time": "5:30 AM",
@@ -11317,6 +11229,17 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
+  },
+  {
+    "booking_id": "108book40934",
+    "date": "2026-12-07",
+    "time": "5:45 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Sienna Lopez",
+    "location": "Zetland",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "108book33279",
@@ -12122,6 +12045,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "108book23830",
+    "date": "2026-12-07",
+    "time": "8:15 AM",
+    "name": "Breathwork: Dynamic Release (Morning)",
+    "class_type": "Harmony Series",
+    "instructor": "Lauren Wainer",
+    "location": "Zetland",
+    "remaining_spots": 36,
+    "capacity": 36
+  },
+  {
     "booking_id": "104book34713",
     "date": "2026-12-07",
     "time": "8:30 AM",
@@ -12166,34 +12100,12 @@
     "capacity": 18
   },
   {
-    "booking_id": "108book23830",
-    "date": "2026-12-07",
-    "time": "8:30 AM",
-    "name": "Breathwork: Dynamic Release (Morning)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book8552",
     "date": "2026-12-07",
     "time": "8:30 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
     "instructor": "Lauren Buck",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book32497",
-    "date": "2026-12-07",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sienna Lopez",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -12287,10 +12199,10 @@
     "capacity": 21
   },
   {
-    "booking_id": "104book50507",
+    "booking_id": "104book73054",
     "date": "2026-12-07",
     "time": "9:00 AM",
-    "name": "Reformer: Sculpt",
+    "name": "Reformer: Signature",
     "class_type": "Reformer Series",
     "instructor": "Kayla Stanton",
     "location": "Newtown",
@@ -12540,6 +12452,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "108book41304",
+    "date": "2026-12-07",
+    "time": "10:30 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Jessica Caetano",
+    "location": "Zetland",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book49578",
     "date": "2026-12-07",
     "time": "10:45 AM",
@@ -12650,6 +12573,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "105book82232",
+    "date": "2026-12-07",
+    "time": "11:15 AM",
+    "name": "BodySculpt",
+    "class_type": "Mat Series",
+    "instructor": "Ahlex Leyva",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "101book100703",
     "date": "2026-12-07",
     "time": "11:15 AM",
@@ -12716,17 +12650,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book9388",
-    "date": "2026-12-07",
-    "time": "11:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jessica Caetano",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book9841",
     "date": "2026-12-07",
     "time": "11:30 AM",
@@ -12738,12 +12661,12 @@
     "capacity": 36
   },
   {
-    "booking_id": "108book8919",
+    "booking_id": "108book41076",
     "date": "2026-12-07",
-    "time": "11:45 AM",
+    "time": "11:30 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
+    "instructor": "Jessica Caetano",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -13068,17 +12991,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "105book47786",
-    "date": "2026-12-07",
-    "time": "1:15 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Ahlex Leyva",
-    "location": "Haymarket",
-    "remaining_spots": 38,
-    "capacity": 38
-  },
-  {
     "booking_id": "107book59817",
     "date": "2026-12-07",
     "time": "1:15 PM",
@@ -13152,17 +13064,6 @@
     "class_type": "Reformer Series",
     "instructor": "Mackenzie Sengotta",
     "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book10215",
-    "date": "2026-12-07",
-    "time": "1:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jessica Caetano",
-    "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
   },
@@ -16324,17 +16225,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book11398",
-    "date": "2026-12-08",
-    "time": "1:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "106book78904",
     "date": "2026-12-08",
     "time": "2:00 PM",
@@ -16390,6 +16280,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book81981",
+    "date": "2026-12-08",
+    "time": "4:00 PM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "105book38203",
     "date": "2026-12-08",
     "time": "4:00 PM",
@@ -16399,17 +16300,6 @@
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
-  },
-  {
-    "booking_id": "105book66410",
-    "date": "2026-12-08",
-    "time": "4:00 PM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Haymarket",
-    "remaining_spots": 38,
-    "capacity": 38
   },
   {
     "booking_id": "103book49892",
@@ -16813,7 +16703,7 @@
     "time": "5:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Randy Strickland",
+    "instructor": "Charbel Tasipale",
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
@@ -16978,7 +16868,7 @@
     "time": "6:00 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Areeba Talpur",
+    "instructor": "Danielle Panayi",
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
@@ -17253,7 +17143,7 @@
     "time": "6:45 PM",
     "name": "Reformer: Origins",
     "class_type": "Reformer Series",
-    "instructor": "Areeba Talpur",
+    "instructor": "Danielle Panayi",
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
@@ -17312,6 +17202,17 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "108book41776",
+    "date": "2026-12-08",
+    "time": "7:00 PM",
+    "name": "Race Pace | Run Only",
+    "class_type": "Apex Series",
+    "instructor": "Stephanie Conlin",
+    "location": "Zetland",
+    "remaining_spots": 15,
+    "capacity": 15
   },
   {
     "booking_id": "108book11685",
@@ -17391,17 +17292,6 @@
     "capacity": 26
   },
   {
-    "booking_id": "108book25572",
-    "date": "2026-12-08",
-    "time": "7:15 PM",
-    "name": "Double Down | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book1394",
     "date": "2026-12-08",
     "time": "7:15 PM",
@@ -17440,7 +17330,7 @@
     "time": "7:30 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Areeba Talpur",
+    "instructor": "Danielle Panayi",
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
@@ -18164,7 +18054,7 @@
     "booking_id": "106book69784",
     "date": "2026-12-09",
     "time": "7:15 AM",
-    "name": "Reformer: Athletic",
+    "name": "Reformer: Signature",
     "class_type": "Reformer Series",
     "instructor": "Maria Sahyoun",
     "location": "Merrylands",
@@ -18436,17 +18326,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "106book42536",
-    "date": "2026-12-09",
-    "time": "8:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kayla Stanton",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "101book105853",
     "date": "2026-12-09",
     "time": "8:15 AM",
@@ -18676,17 +18555,6 @@
     "location": "Marrickville",
     "remaining_spots": 26,
     "capacity": 26
-  },
-  {
-    "booking_id": "104book72218",
-    "date": "2026-12-09",
-    "time": "9:30 AM",
-    "name": "Barre Signature",
-    "class_type": "Barre Series",
-    "instructor": "Kristen Marconi",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
   },
   {
     "booking_id": "108book5999",
@@ -19055,7 +18923,7 @@
     "booking_id": "108book18527",
     "date": "2026-12-09",
     "time": "11:30 AM",
-    "name": "Power Pilates",
+    "name": "Mat Pilates",
     "class_type": "Mat Series",
     "instructor": "Vanessa Liu",
     "location": "Zetland",
@@ -20713,6 +20581,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "108book41891",
+    "date": "2026-12-10",
+    "time": "5:30 AM",
+    "name": "Heartbreak | Run Only",
+    "class_type": "Apex Series",
+    "instructor": "Stephanie Conlin",
+    "location": "Zetland",
+    "remaining_spots": 15,
+    "capacity": 15
+  },
+  {
     "booking_id": "108book35647",
     "date": "2026-12-10",
     "time": "5:30 AM",
@@ -21571,6 +21450,17 @@
     "capacity": 20
   },
   {
+    "booking_id": "108book36925",
+    "date": "2026-12-10",
+    "time": "8:15 AM",
+    "name": "Breathwork: Dynamic Release (Morning)",
+    "class_type": "Harmony Series",
+    "instructor": "Lauren Wainer",
+    "location": "Zetland",
+    "remaining_spots": 36,
+    "capacity": 36
+  },
+  {
     "booking_id": "103book58774",
     "date": "2026-12-10",
     "time": "8:30 AM",
@@ -21610,28 +21500,6 @@
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
     "instructor": "Vanessa Liu",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book36925",
-    "date": "2026-12-10",
-    "time": "8:30 AM",
-    "name": "Breathwork: Dynamic Release (Morning)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "108book14251",
-    "date": "2026-12-10",
-    "time": "8:30 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Tamar Hirschberg",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -21758,17 +21626,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "108book23198",
-    "date": "2026-12-10",
-    "time": "9:15 AM",
-    "name": "Heartbreak | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 15
-  },
-  {
     "booking_id": "103book57963",
     "date": "2026-12-10",
     "time": "9:30 AM",
@@ -21800,6 +21657,17 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
+  },
+  {
+    "booking_id": "108book41390",
+    "date": "2026-12-10",
+    "time": "9:30 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Lily Cole",
+    "location": "Zetland",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "105book43097",
@@ -21967,6 +21835,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "108book41475",
+    "date": "2026-12-10",
+    "time": "10:30 AM",
+    "name": "Reformer: Sculpt",
+    "class_type": "Reformer Series",
+    "instructor": "Lily Cole",
+    "location": "Zetland",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book57283",
     "date": "2026-12-10",
     "time": "10:45 AM",
@@ -22130,17 +22009,6 @@
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "108book16053",
-    "date": "2026-12-10",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "105book42195",
@@ -22374,17 +22242,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book16404",
-    "date": "2026-12-10",
-    "time": "12:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book25788",
     "date": "2026-12-10",
     "time": "12:30 PM",
@@ -22513,17 +22370,6 @@
     "class_type": "Reformer Series",
     "instructor": "Michael Roache",
     "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book16140",
-    "date": "2026-12-10",
-    "time": "1:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
   },
@@ -22658,17 +22504,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "108book34336",
-    "date": "2026-12-10",
-    "time": "4:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "105book41987",
@@ -23006,7 +22841,7 @@
     "time": "5:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Randy Strickland",
+    "instructor": "Charbel Tasipale",
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
@@ -23358,7 +23193,7 @@
     "time": "6:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Randy Strickland",
+    "instructor": "Charbel Tasipale",
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
@@ -23626,17 +23461,6 @@
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "108book2424",
-    "date": "2026-12-10",
-    "time": "7:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Emanuele Troise",
-    "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
   },
   {
     "booking_id": "107book64047",
