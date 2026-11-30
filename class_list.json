@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "107book51135",
-    "date": "2026-12-02",
-    "time": "7:40 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Taniesha Walker",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 30
-  },
-  {
     "booking_id": "105book63470",
     "date": "2026-12-02",
     "time": "8:00 AM",
@@ -3021,7 +3010,7 @@
     "class_type": "Mat Series",
     "instructor": "Kim Hoffenberg",
     "location": "Haymarket",
-    "remaining_spots": 31,
+    "remaining_spots": 30,
     "capacity": 38
   },
   {
