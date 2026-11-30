@@ -313,7 +313,7 @@
     "time": "6:15 AM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
+    "instructor": "Carlos Oliveira",
     "location": "Surry Hills",
     "remaining_spots": 0,
     "capacity": 26
@@ -665,7 +665,7 @@
     "time": "7:15 AM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
+    "instructor": "Carlos Oliveira",
     "location": "Surry Hills",
     "remaining_spots": 0,
     "capacity": 26
@@ -984,7 +984,7 @@
     "time": "8:15 AM",
     "name": "Badass",
     "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
+    "instructor": "Carlos Oliveira",
     "location": "Surry Hills",
     "remaining_spots": 11,
     "capacity": 26
@@ -3725,7 +3725,7 @@
     "class_type": "Yoga Series",
     "instructor": "Hailey Ng",
     "location": "Zetland",
-    "remaining_spots": 29,
+    "remaining_spots": 30,
     "capacity": 36
   },
   {
@@ -4682,7 +4682,7 @@
     "class_type": "Creche",
     "instructor": "Athena Nikolopoulos",
     "location": "Marrickville",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 4
   },
   {
