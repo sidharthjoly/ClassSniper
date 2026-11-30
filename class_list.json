@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book105914",
-    "date": "2026-12-02",
-    "time": "11:15 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book41413",
     "date": "2026-12-02",
     "time": "11:30 AM",
@@ -1932,7 +1921,7 @@
     "class_type": "S&C Series",
     "instructor": "Paulo Lole",
     "location": "Merrylands",
-    "remaining_spots": 24,
+    "remaining_spots": 23,
     "capacity": 30
   },
   {
