@@ -1140,7 +1140,7 @@
     "class_type": "Reformer Series",
     "instructor": "Shaylen Griffith",
     "location": "Newtown",
-    "remaining_spots": 3,
+    "remaining_spots": 2,
     "capacity": 20
   },
   {
@@ -2183,7 +2183,7 @@
     "time": "4:30 PM",
     "name": "Reformer: Origins",
     "class_type": "Reformer Series",
-    "instructor": "Monica Faundez",
+    "instructor": "Shannon Hsu",
     "location": "Marrickville",
     "remaining_spots": 0,
     "capacity": 15
@@ -2370,7 +2370,7 @@
     "time": "5:15 PM",
     "name": "Reformer: Strong",
     "class_type": "Reformer Series",
-    "instructor": "Monica Faundez",
+    "instructor": "Shannon Hsu",
     "location": "Marrickville",
     "remaining_spots": 6,
     "capacity": 15
@@ -2920,7 +2920,7 @@
     "time": "6:45 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Monica Faundez",
+    "instructor": "Shannon Hsu",
     "location": "Marrickville",
     "remaining_spots": 0,
     "capacity": 15
@@ -3085,7 +3085,7 @@
     "time": "7:30 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Monica Faundez",
+    "instructor": "Shannon Hsu",
     "location": "Marrickville",
     "remaining_spots": 0,
     "capacity": 15
@@ -3221,6 +3221,17 @@
     "location": "Zetland",
     "remaining_spots": 15,
     "capacity": 24
+  },
+  {
+    "booking_id": "108book41890",
+    "date": "2026-12-03",
+    "time": "5:30 AM",
+    "name": "Heartbreak | Run Only",
+    "class_type": "Apex Series",
+    "instructor": "Stephanie Conlin",
+    "location": "Zetland",
+    "remaining_spots": 15,
+    "capacity": 15
   },
   {
     "booking_id": "108book35646",
@@ -3406,7 +3417,7 @@
     "class_type": "Reformer Series",
     "instructor": "Shaylen Griffith",
     "location": "Marrickville",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 15
   },
   {
@@ -3648,7 +3659,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Inge Schmidt",
     "location": "Marrickville",
-    "remaining_spots": 11,
+    "remaining_spots": 10,
     "capacity": 26
   },
   {
@@ -4132,7 +4143,7 @@
     "class_type": "Reformer Series",
     "instructor": "Vanessa Liu",
     "location": "Zetland",
-    "remaining_spots": 17,
+    "remaining_spots": 16,
     "capacity": 24
   },
   {
@@ -5749,7 +5760,7 @@
     "class_type": "Reformer Series",
     "instructor": "Simon Corfield",
     "location": "Newtown",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 20
   },
   {
@@ -5914,7 +5925,7 @@
     "class_type": "Reformer Series",
     "instructor": "Matthew Carney",
     "location": "North Sydney",
-    "remaining_spots": 9,
+    "remaining_spots": 7,
     "capacity": 24
   },
   {
@@ -6101,7 +6112,7 @@
     "class_type": "Yoga Series",
     "instructor": "Jen Tran",
     "location": "Merrylands",
-    "remaining_spots": 34,
+    "remaining_spots": 33,
     "capacity": 34
   },
   {
@@ -6134,7 +6145,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Kelly Medina",
     "location": "North Sydney",
-    "remaining_spots": 22,
+    "remaining_spots": 21,
     "capacity": 30
   },
   {
@@ -6167,7 +6178,7 @@
     "class_type": "Reformer Series",
     "instructor": "Rashmi Kulkarni",
     "location": "Surry Hills",
-    "remaining_spots": 18,
+    "remaining_spots": 16,
     "capacity": 18
   },
   {
@@ -6178,7 +6189,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jessica Caetano",
     "location": "Marrickville",
-    "remaining_spots": 15,
+    "remaining_spots": 6,
     "capacity": 15
   },
   {
@@ -6189,7 +6200,7 @@
     "class_type": "S&C Series",
     "instructor": "Alek Leyland",
     "location": "Marrickville",
-    "remaining_spots": 26,
+    "remaining_spots": 24,
     "capacity": 26
   },
   {
@@ -6222,7 +6233,7 @@
     "class_type": "Reformer Series",
     "instructor": "Matthew Carney",
     "location": "North Sydney",
-    "remaining_spots": 24,
+    "remaining_spots": 19,
     "capacity": 24
   },
   {
