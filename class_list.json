@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "105book28859",
-    "date": "2026-12-02",
-    "time": "10:15 AM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Montse Miranda",
-    "location": "Haymarket",
-    "remaining_spots": 26,
-    "capacity": 35
-  },
-  {
-    "booking_id": "101book106011",
-    "date": "2026-12-02",
-    "time": "10:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Jasmin Salmon",
-    "location": "Surry Hills",
-    "remaining_spots": 14,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book56492",
     "date": "2026-12-02",
     "time": "10:30 AM",
