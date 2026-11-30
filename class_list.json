@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "103book64172",
-    "date": "2026-12-02",
-    "time": "5:15 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Evie Bird",
-    "location": "Marrickville",
-    "remaining_spots": 14,
-    "capacity": 20
-  },
-  {
     "booking_id": "103book55109",
     "date": "2026-12-02",
     "time": "5:30 AM",
@@ -997,7 +986,7 @@
     "class_type": "Mat Series",
     "instructor": "Kim Hoffenberg",
     "location": "Haymarket",
-    "remaining_spots": 30,
+    "remaining_spots": 31,
     "capacity": 38
   },
   {
