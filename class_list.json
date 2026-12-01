@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book18696",
-    "date": "2026-12-02",
-    "time": "6:20 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Bethany Rumore",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book32577",
     "date": "2026-12-02",
     "time": "6:30 PM",
@@ -3186,7 +3175,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Tara McCarthy",
     "location": "Zetland",
-    "remaining_spots": 18,
+    "remaining_spots": 17,
     "capacity": 30
   },
   {
@@ -4627,7 +4616,7 @@
     "class_type": "Barre Series",
     "instructor": "Michael Roache",
     "location": "Marrickville",
-    "remaining_spots": 6,
+    "remaining_spots": 5,
     "capacity": 20
   },
   {
