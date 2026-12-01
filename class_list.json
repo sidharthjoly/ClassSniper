@@ -1624,7 +1624,7 @@
     "class_type": "Reformer Series",
     "instructor": "Bethany Rumore",
     "location": "Zetland",
-    "remaining_spots": 18,
+    "remaining_spots": 17,
     "capacity": 24
   },
   {
@@ -2482,7 +2482,7 @@
     "class_type": "Reformer Series",
     "instructor": "Alison Bruton",
     "location": "Surry Hills",
-    "remaining_spots": 0,
+    "remaining_spots": 1,
     "capacity": 18
   },
   {
@@ -5386,7 +5386,7 @@
     "class_type": "Yoga Series",
     "instructor": "Jessy Patterson",
     "location": "Marrickville",
-    "remaining_spots": 35,
+    "remaining_spots": 34,
     "capacity": 36
   },
   {
@@ -5494,10 +5494,21 @@
     "time": "7:00 AM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Enif Alvarez",
+    "instructor": "Carlos Oliveira",
     "location": "Newtown",
     "remaining_spots": 32,
     "capacity": 32
+  },
+  {
+    "booking_id": "101book95080",
+    "date": "2026-12-05",
+    "time": "7:00 AM",
+    "name": "Reformer: Strong",
+    "class_type": "Reformer Series",
+    "instructor": "Shannon Hsu",
+    "location": "Surry Hills",
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "108book3302",
@@ -5586,17 +5597,6 @@
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book95080",
-    "date": "2026-12-05",
-    "time": "7:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Shannon Hsu",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "108book23923",
@@ -5747,7 +5747,7 @@
     "time": "8:00 AM",
     "name": "Hour of Power",
     "class_type": "S&C Series",
-    "instructor": "Enif Alvarez",
+    "instructor": "Carlos Oliveira",
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
@@ -5786,12 +5786,23 @@
     "capacity": 36
   },
   {
+    "booking_id": "101book94942",
+    "date": "2026-12-05",
+    "time": "8:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Shannon Hsu",
+    "location": "Surry Hills",
+    "remaining_spots": 18,
+    "capacity": 18
+  },
+  {
     "booking_id": "101book72993",
     "date": "2026-12-05",
     "time": "8:00 AM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
+    "instructor": "Joey Bowling",
     "location": "Surry Hills",
     "remaining_spots": 26,
     "capacity": 26
@@ -5835,7 +5846,7 @@
     "time": "8:00 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
+    "instructor": "Alyssa Liem",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -5927,17 +5938,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "101book94942",
-    "date": "2026-12-05",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Shannon Hsu",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "108book25966",
@@ -6132,7 +6132,7 @@
     "time": "9:00 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
+    "instructor": "Chrisen Hall",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -6143,7 +6143,7 @@
     "time": "9:00 AM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
+    "instructor": "Joey Bowling",
     "location": "Surry Hills",
     "remaining_spots": 26,
     "capacity": 26
@@ -6154,7 +6154,7 @@
     "time": "9:00 AM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
+    "instructor": "Alyssa Liem",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -6209,7 +6209,7 @@
     "time": "9:15 AM",
     "name": "Badass",
     "class_type": "S&C Series",
-    "instructor": "Enif Alvarez",
+    "instructor": "Carlos Oliveira",
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
@@ -6290,17 +6290,6 @@
     "location": "North Sydney",
     "remaining_spots": 40,
     "capacity": 40
-  },
-  {
-    "booking_id": "101book95142",
-    "date": "2026-12-05",
-    "time": "9:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "105book75685",
@@ -6473,7 +6462,7 @@
     "time": "10:00 AM",
     "name": "Reformer: Strong",
     "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
+    "instructor": "Chrisen Hall",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -6506,7 +6495,7 @@
     "time": "10:15 AM",
     "name": "Gunshow",
     "class_type": "S&C Series",
-    "instructor": "Enif Alvarez",
+    "instructor": "Carlos Oliveira",
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
@@ -6574,17 +6563,6 @@
     "class_type": "Mat Series",
     "instructor": "Katie Jay",
     "location": "Newtown",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
-    "booking_id": "101book95203",
-    "date": "2026-12-05",
-    "time": "10:30 AM",
-    "name": "Reformer: Jump Board (Lower Body)",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Surry Hills",
     "remaining_spots": 20,
     "capacity": 20
   },
@@ -6710,12 +6688,12 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book77559",
+    "booking_id": "101book95203",
     "date": "2026-12-05",
     "time": "11:00 AM",
-    "name": "Reformer: Signature",
+    "name": "Reformer: Jump Board (Lower Body)",
     "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
+    "instructor": "Jaclyn Bogdanovic",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -6809,17 +6787,6 @@
     "capacity": 22
   },
   {
-    "booking_id": "101book95269",
-    "date": "2026-12-05",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Surry Hills",
-    "remaining_spots": 19,
-    "capacity": 20
-  },
-  {
     "booking_id": "106book49710",
     "date": "2026-12-05",
     "time": "11:45 AM",
@@ -6873,6 +6840,17 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "101book95269",
+    "date": "2026-12-05",
+    "time": "12:00 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Jaclyn Bogdanovic",
+    "location": "Surry Hills",
+    "remaining_spots": 17,
+    "capacity": 18
   },
   {
     "booking_id": "108book20574",
@@ -7025,8 +7003,8 @@
     "class_type": "Reformer Series",
     "instructor": "Carlos Gallo",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "103book61751",
@@ -7069,8 +7047,8 @@
     "class_type": "Reformer Series",
     "instructor": "Carlos Gallo",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "103book61488",
@@ -7095,6 +7073,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "101book95331",
+    "date": "2026-12-05",
+    "time": "3:30 PM",
+    "name": "Reformer: Sculpt",
+    "class_type": "Reformer Series",
+    "instructor": "Carlos Gallo",
+    "location": "Surry Hills",
+    "remaining_spots": 18,
+    "capacity": 18
+  },
+  {
     "booking_id": "101book95781",
     "date": "2026-12-05",
     "time": "3:30 PM",
@@ -7104,17 +7093,6 @@
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "101book95331",
-    "date": "2026-12-05",
-    "time": "3:30 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "107book108224",
@@ -7146,8 +7124,8 @@
     "class_type": "Reformer Series",
     "instructor": "Carlos Gallo",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "101book96043",
@@ -7377,8 +7355,8 @@
     "class_type": "Reformer Series",
     "instructor": "Janet Lapprathana",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "108book397",
@@ -7388,8 +7366,8 @@
     "class_type": "S&C Series",
     "instructor": "Jorge Garcia Rodriguez",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "108book20888",
@@ -7531,8 +7509,8 @@
     "class_type": "Reformer Series",
     "instructor": "Janet Lapprathana",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "108book181",
@@ -7542,8 +7520,8 @@
     "class_type": "S&C Series",
     "instructor": "Jorge Garcia Rodriguez",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "106book30846",
@@ -7637,7 +7615,7 @@
     "booking_id": "108book20660",
     "date": "2026-12-06",
     "time": "10:30 AM",
-    "name": "Sound Healing",
+    "name": "Sound Bath",
     "class_type": "Harmony Series",
     "instructor": "Lihini Rose",
     "location": "Zetland",
@@ -7663,8 +7641,8 @@
     "class_type": "Reformer Series",
     "instructor": "Janet Lapprathana",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "105book46997",
@@ -7729,8 +7707,8 @@
     "class_type": "Reformer Series",
     "instructor": "Janet Lapprathana",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "108book16490",
@@ -10959,7 +10937,7 @@
     "booking_id": "101book104561",
     "date": "2026-12-07",
     "time": "7:15 PM",
-    "name": "Sound Healing",
+    "name": "Sound Bath",
     "class_type": "Harmony Series",
     "instructor": "Lihini Rose",
     "location": "Surry Hills",
@@ -11161,8 +11139,8 @@
     "class_type": "S&C Series",
     "instructor": "Jay Haydock",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "106book40118",
@@ -11535,8 +11513,8 @@
     "class_type": "S&C Series",
     "instructor": "Jay Haydock",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "108book10075",
@@ -11854,8 +11832,8 @@
     "class_type": "S&C Series",
     "instructor": "Jay Haydock",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "108book10676",
@@ -11944,17 +11922,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "108book22073",
-    "date": "2026-12-08",
-    "time": "8:00 AM",
-    "name": "Sub60 | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Flyn Woodward",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "108book4979",
@@ -12745,8 +12712,8 @@
     "class_type": "S&C Series",
     "instructor": "Jay Haydock",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "105book36041",
@@ -12857,17 +12824,6 @@
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "108book25467",
-    "date": "2026-12-08",
-    "time": "12:30 PM",
-    "name": "Double Down | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Flyn Woodward",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "108book11197",
@@ -13449,8 +13405,8 @@
     "class_type": "S&C Series",
     "instructor": "Jose Da Rocha",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "105book31595",
@@ -13801,8 +13757,8 @@
     "class_type": "S&C Series",
     "instructor": "Jose Da Rocha",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "105book31874",
@@ -14087,8 +14043,8 @@
     "class_type": "S&C Series",
     "instructor": "Jose Da Rocha",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "103book67348",
@@ -14487,6 +14443,17 @@
     "capacity": 15
   },
   {
+    "booking_id": "101book119607",
+    "date": "2026-12-09",
+    "time": "6:15 AM",
+    "name": "Power Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Mackenzie Sengotta",
+    "location": "Surry Hills",
+    "remaining_spots": 36,
+    "capacity": 36
+  },
+  {
     "booking_id": "101book67108",
     "date": "2026-12-09",
     "time": "6:15 AM",
@@ -14496,17 +14463,6 @@
     "location": "Surry Hills",
     "remaining_spots": 26,
     "capacity": 26
-  },
-  {
-    "booking_id": "101book115288",
-    "date": "2026-12-09",
-    "time": "6:15 AM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 23,
-    "capacity": 23
   },
   {
     "booking_id": "108book29570",
@@ -14850,15 +14806,15 @@
     "capacity": 22
   },
   {
-    "booking_id": "101book113200",
+    "booking_id": "101book119692",
     "date": "2026-12-09",
     "time": "7:15 AM",
     "name": "BodySculpt",
     "class_type": "Mat Series",
     "instructor": "Mackenzie Sengotta",
     "location": "Surry Hills",
-    "remaining_spots": 23,
-    "capacity": 23
+    "remaining_spots": 36,
+    "capacity": 36
   },
   {
     "booking_id": "101book66843",
@@ -17284,7 +17240,7 @@
     "booking_id": "108book31321",
     "date": "2026-12-09",
     "time": "7:30 PM",
-    "name": "Sound Healing",
+    "name": "Sound Bath",
     "class_type": "Harmony Series",
     "instructor": "Lihini Rose",
     "location": "Zetland",
@@ -17387,8 +17343,8 @@
     "class_type": "S&C Series",
     "instructor": "Flyn Woodward",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "101book68270",
@@ -17739,8 +17695,8 @@
     "class_type": "S&C Series",
     "instructor": "Flyn Woodward",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "108book13590",
@@ -18047,8 +18003,8 @@
     "class_type": "S&C Series",
     "instructor": "Flyn Woodward",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "108book15944",
@@ -18938,8 +18894,8 @@
     "class_type": "S&C Series",
     "instructor": "Flyn Woodward",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "105book40474",
@@ -19305,17 +19261,6 @@
     "capacity": 38
   },
   {
-    "booking_id": "104book64578",
-    "date": "2026-12-10",
-    "time": "4:15 PM",
-    "name": "Barre Signature",
-    "class_type": "Barre Series",
-    "instructor": "Anton Anton",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
-  },
-  {
     "booking_id": "101book67614",
     "date": "2026-12-10",
     "time": "4:15 PM",
@@ -19332,7 +19277,7 @@
     "time": "4:15 PM",
     "name": "BodySculpt",
     "class_type": "Mat Series",
-    "instructor": "Eleni Vlahos",
+    "instructor": "Mackenzie Sengotta",
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
@@ -19347,6 +19292,17 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
+  },
+  {
+    "booking_id": "104book73611",
+    "date": "2026-12-10",
+    "time": "4:30 PM",
+    "name": "BodySculpt",
+    "class_type": "Mat Series",
+    "instructor": "Anton Anton",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
   },
   {
     "booking_id": "107book105825",
@@ -19525,17 +19481,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "104book67443",
-    "date": "2026-12-10",
-    "time": "5:15 PM",
-    "name": "Barre Signature",
-    "class_type": "Barre Series",
-    "instructor": "Anton Anton",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
-  },
-  {
     "booking_id": "107book65740",
     "date": "2026-12-10",
     "time": "5:15 PM",
@@ -19563,7 +19508,7 @@
     "time": "5:15 PM",
     "name": "BodySculpt",
     "class_type": "Mat Series",
-    "instructor": "Eleni Vlahos",
+    "instructor": "Mackenzie Sengotta",
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
@@ -19576,8 +19521,8 @@
     "class_type": "S&C Series",
     "instructor": "Emanuele Troise",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "108book29575",
@@ -19633,6 +19578,17 @@
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "104book67443",
+    "date": "2026-12-10",
+    "time": "5:30 PM",
+    "name": "Barre Signature",
+    "class_type": "Barre Series",
+    "instructor": "Anton Anton",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
   },
   {
     "booking_id": "104book58254",
@@ -19926,7 +19882,7 @@
     "time": "6:15 PM",
     "name": "Infrared Pilates",
     "class_type": "Mat Series",
-    "instructor": "Eleni Vlahos",
+    "instructor": "Mackenzie Sengotta",
     "location": "Surry Hills",
     "remaining_spots": 34,
     "capacity": 34
@@ -19939,8 +19895,8 @@
     "class_type": "S&C Series",
     "instructor": "Emanuele Troise",
     "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "105book42142",
@@ -20218,17 +20174,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "104book55066",
-    "date": "2026-12-10",
-    "time": "7:15 PM",
-    "name": "Burlesque",
-    "class_type": "Dance Series",
-    "instructor": "Alicia Quinn",
-    "location": "Newtown",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "107book66058",
     "date": "2026-12-10",
     "time": "7:15 PM",
@@ -20245,7 +20190,7 @@
     "time": "7:15 PM",
     "name": "Infrared Pilates",
     "class_type": "Mat Series",
-    "instructor": "Eleni Vlahos",
+    "instructor": "Mackenzie Sengotta",
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
@@ -20317,12 +20262,23 @@
     "capacity": 24
   },
   {
+    "booking_id": "104book55066",
+    "date": "2026-12-10",
+    "time": "7:30 PM",
+    "name": "Burlesque",
+    "class_type": "Dance Series",
+    "instructor": "Alicia Quinn",
+    "location": "Newtown",
+    "remaining_spots": 20,
+    "capacity": 20
+  },
+  {
     "booking_id": "107book106540",
     "date": "2026-12-10",
     "time": "7:30 PM",
     "name": "Reformer: Strong",
     "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
+    "instructor": "Mily Ochoa",
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
@@ -20423,8 +20379,8 @@
     "class_type": "Reformer Series",
     "instructor": "Mackenzie Sengotta",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "108book34657",
@@ -20676,8 +20632,8 @@
     "class_type": "Reformer Series",
     "instructor": "Mackenzie Sengotta",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "108book37822",
@@ -20940,8 +20896,8 @@
     "class_type": "Reformer Series",
     "instructor": "Mackenzie Sengotta",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "108book36432",
@@ -22095,8 +22051,8 @@
     "class_type": "Reformer Series",
     "instructor": "Lily Cole",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "108book8353",
@@ -22161,8 +22117,8 @@
     "class_type": "Reformer Series",
     "instructor": "Lily Cole",
     "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
+    "remaining_spots": 18,
+    "capacity": 18
   },
   {
     "booking_id": "103book59504",
@@ -22685,7 +22641,7 @@
     "booking_id": "108book34777",
     "date": "2026-12-11",
     "time": "6:30 PM",
-    "name": "Sound Healing",
+    "name": "Sound Bath",
     "class_type": "Harmony Series",
     "instructor": "Lihini Rose",
     "location": "Zetland",
