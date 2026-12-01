@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "103book57962",
-    "date": "2026-12-03",
-    "time": "9:30 AM",
-    "name": "Gunshow",
-    "class_type": "S&C Series",
-    "instructor": "Alek Leyland",
-    "location": "Marrickville",
-    "remaining_spots": 22,
-    "capacity": 26
-  },
-  {
-    "booking_id": "104book38485",
-    "date": "2026-12-03",
-    "time": "9:30 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Tess Williams",
-    "location": "Newtown",
-    "remaining_spots": 21,
-    "capacity": 23
-  },
-  {
-    "booking_id": "101book68689",
-    "date": "2026-12-03",
-    "time": "9:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Shannon Hsu",
-    "location": "Surry Hills",
-    "remaining_spots": 14,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book43096",
     "date": "2026-12-03",
     "time": "10:00 AM",
