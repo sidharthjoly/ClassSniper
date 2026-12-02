@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "103book59139",
-    "date": "2026-12-04",
-    "time": "5:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Amelia Gartner",
-    "location": "Marrickville",
-    "remaining_spots": 0,
-    "capacity": 15
-  },
-  {
-    "booking_id": "107book106644",
-    "date": "2026-12-04",
-    "time": "5:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book17174",
-    "date": "2026-12-04",
-    "time": "5:30 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Tamar Hirschberg",
-    "location": "Zetland",
-    "remaining_spots": 9,
-    "capacity": 24
-  },
-  {
     "booking_id": "106book46105",
     "date": "2026-12-04",
     "time": "5:45 AM",
@@ -2482,7 +2449,7 @@
     "class_type": "Yoga Series",
     "instructor": "Nick Gross",
     "location": "North Sydney",
-    "remaining_spots": 23,
+    "remaining_spots": 22,
     "capacity": 30
   },
   {
