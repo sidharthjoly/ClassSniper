@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book98446",
-    "date": "2026-12-04",
-    "time": "2:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 11,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book59503",
     "date": "2026-12-04",
     "time": "2:30 PM",
@@ -1140,7 +1129,7 @@
     "class_type": "S&C Series",
     "instructor": "Inge Schmidt",
     "location": "Marrickville",
-    "remaining_spots": 3,
+    "remaining_spots": 2,
     "capacity": 26
   },
   {
@@ -1943,7 +1932,7 @@
     "class_type": "Mat Series",
     "instructor": "Chanel Leaudais",
     "location": "North Sydney",
-    "remaining_spots": 18,
+    "remaining_spots": 17,
     "capacity": 30
   },
   {
