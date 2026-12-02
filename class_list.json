@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book97136",
-    "date": "2026-12-04",
-    "time": "10:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 24,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book80192",
     "date": "2026-12-04",
     "time": "10:30 AM",
