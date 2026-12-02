@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book97301",
-    "date": "2026-12-04",
-    "time": "9:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 3,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book60546",
     "date": "2026-12-04",
     "time": "9:30 AM",
