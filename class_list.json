@@ -2332,17 +2332,6 @@
     "capacity": 26
   },
   {
-    "booking_id": "103book46313",
-    "date": "2026-12-05",
-    "time": "7:00 AM",
-    "name": "One Run Marrickville",
-    "class_type": "One Run",
-    "instructor": "Joey Dalisay",
-    "location": "Marrickville",
-    "remaining_spots": 50,
-    "capacity": 50
-  },
-  {
     "booking_id": "106book48875",
     "date": "2026-12-05",
     "time": "7:00 AM",
@@ -2350,7 +2339,7 @@
     "class_type": "Reformer Series",
     "instructor": "Areeba Talpur",
     "location": "Merrylands",
-    "remaining_spots": 9,
+    "remaining_spots": 8,
     "capacity": 20
   },
   {
@@ -3120,7 +3109,7 @@
     "class_type": "Yoga Series",
     "instructor": "Luka Cubrilo",
     "location": "Surry Hills",
-    "remaining_spots": 14,
+    "remaining_spots": 12,
     "capacity": 36
   },
   {
@@ -3153,7 +3142,7 @@
     "class_type": "Mat Series",
     "instructor": "Sarah Goring",
     "location": "Newtown",
-    "remaining_spots": 7,
+    "remaining_spots": 6,
     "capacity": 23
   },
   {
@@ -3351,7 +3340,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Kelly Medina",
     "location": "Zetland",
-    "remaining_spots": 2,
+    "remaining_spots": 3,
     "capacity": 30
   },
   {
@@ -3450,7 +3439,7 @@
     "class_type": "Reformer Series",
     "instructor": "Hanna Sadek",
     "location": "Merrylands",
-    "remaining_spots": 14,
+    "remaining_spots": 13,
     "capacity": 21
   },
   {
@@ -5032,7 +5021,7 @@
     "time": "6:15 AM",
     "name": "Infrared Pilates",
     "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
+    "instructor": "Phoebe Thomson",
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
@@ -5384,7 +5373,7 @@
     "time": "7:15 AM",
     "name": "BodySculpt",
     "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
+    "instructor": "Phoebe Thomson",
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
@@ -5632,17 +5621,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "101book104226",
-    "date": "2026-12-07",
-    "time": "8:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book23830",
     "date": "2026-12-07",
     "time": "8:15 AM",
@@ -5817,17 +5795,6 @@
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book104085",
-    "date": "2026-12-07",
-    "time": "9:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book21453",
@@ -11132,17 +11099,6 @@
     "capacity": 33
   },
   {
-    "booking_id": "106book69164",
-    "date": "2026-12-09",
-    "time": "6:00 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Kayla Stanton",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "106book41205",
     "date": "2026-12-09",
     "time": "6:00 AM",
@@ -11273,6 +11229,17 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
+  },
+  {
+    "booking_id": "106book69164",
+    "date": "2026-12-09",
+    "time": "6:15 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Kayla Stanton",
+    "location": "Merrylands",
+    "remaining_spots": 21,
+    "capacity": 21
   },
   {
     "booking_id": "101book119607",
@@ -11416,17 +11383,6 @@
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "106book84365",
-    "date": "2026-12-09",
-    "time": "6:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kayla Stanton",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
   },
   {
     "booking_id": "101book102758",
@@ -11638,6 +11594,17 @@
     "capacity": 22
   },
   {
+    "booking_id": "106book84365",
+    "date": "2026-12-09",
+    "time": "7:15 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Kayla Stanton",
+    "location": "Merrylands",
+    "remaining_spots": 21,
+    "capacity": 21
+  },
+  {
     "booking_id": "101book119692",
     "date": "2026-12-09",
     "time": "7:15 AM",
@@ -11680,17 +11647,6 @@
     "location": "Haymarket",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "106book69574",
-    "date": "2026-12-09",
-    "time": "7:30 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Kayla Stanton",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
   },
   {
     "booking_id": "104book72046",
@@ -11900,6 +11856,17 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
+  },
+  {
+    "booking_id": "106book69574",
+    "date": "2026-12-09",
+    "time": "8:15 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Kayla Stanton",
+    "location": "Merrylands",
+    "remaining_spots": 21,
+    "capacity": 21
   },
   {
     "booking_id": "101book105853",
@@ -12958,17 +12925,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book108857",
-    "date": "2026-12-09",
-    "time": "3:15 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Joey Curcio",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book55944",
     "date": "2026-12-09",
     "time": "3:30 PM",
@@ -13068,17 +13024,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book116174",
-    "date": "2026-12-09",
-    "time": "4:15 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Joey Curcio",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "101book65796",
     "date": "2026-12-09",
     "time": "4:15 PM",
@@ -13108,17 +13053,6 @@
     "class_type": "Reformer Series",
     "instructor": "Jessica Caetano",
     "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book33685",
-    "date": "2026-12-09",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Celeste Rametta",
-    "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
   },
@@ -13238,7 +13172,7 @@
     "time": "5:00 PM",
     "name": "Lower Force",
     "class_type": "S&C Series",
-    "instructor": "Taniesha Walker",
+    "instructor": "Killian Bolster",
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
@@ -13579,7 +13513,7 @@
     "time": "6:00 PM",
     "name": "Lower Force",
     "class_type": "S&C Series",
-    "instructor": "Taniesha Walker",
+    "instructor": "Killian Bolster",
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
@@ -13957,17 +13891,6 @@
     "location": "Surry Hills",
     "remaining_spots": 26,
     "capacity": 26
-  },
-  {
-    "booking_id": "108book27505",
-    "date": "2026-12-09",
-    "time": "7:15 PM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Flyn Woodward",
-    "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
   },
   {
     "booking_id": "108book24544",
@@ -15240,7 +15163,7 @@
     "time": "9:30 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
+    "instructor": "Karen Kwang",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -15378,17 +15301,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "104book38538",
-    "date": "2026-12-10",
-    "time": "10:30 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Tess Williams",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
-  },
-  {
     "booking_id": "107book105520",
     "date": "2026-12-10",
     "time": "10:30 AM",
@@ -15416,7 +15328,7 @@
     "time": "10:30 AM",
     "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
+    "instructor": "Karen Kwang",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -16274,7 +16186,7 @@
     "time": "5:00 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
+    "instructor": "Montana Cominos",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -16621,17 +16533,6 @@
     "capacity": 33
   },
   {
-    "booking_id": "106book90679",
-    "date": "2026-12-10",
-    "time": "6:00 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Jen Tran",
-    "location": "Merrylands",
-    "remaining_spots": 34,
-    "capacity": 34
-  },
-  {
     "booking_id": "104book38913",
     "date": "2026-12-10",
     "time": "6:00 PM",
@@ -16659,7 +16560,7 @@
     "time": "6:00 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
+    "instructor": "Montana Cominos",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -16784,6 +16685,17 @@
     "location": "Merrylands",
     "remaining_spots": 23,
     "capacity": 23
+  },
+  {
+    "booking_id": "106book90679",
+    "date": "2026-12-10",
+    "time": "6:30 PM",
+    "name": "Yoga: Flowstate",
+    "class_type": "Yoga Series",
+    "instructor": "Jen Tran",
+    "location": "Merrylands",
+    "remaining_spots": 34,
+    "capacity": 34
   },
   {
     "booking_id": "104book30815",
@@ -16984,17 +16896,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "106book90852",
-    "date": "2026-12-10",
-    "time": "7:10 PM",
-    "name": "Yoga: Yin & Calm",
-    "class_type": "Yoga Series",
-    "instructor": "Jen Tran",
-    "location": "Merrylands",
-    "remaining_spots": 34,
-    "capacity": 34
-  },
-  {
     "booking_id": "106book54307",
     "date": "2026-12-10",
     "time": "7:15 PM",
@@ -17081,6 +16982,17 @@
     "location": "Merrylands",
     "remaining_spots": 20,
     "capacity": 20
+  },
+  {
+    "booking_id": "106book90852",
+    "date": "2026-12-10",
+    "time": "7:30 PM",
+    "name": "Yoga: Yin & Calm",
+    "class_type": "Yoga Series",
+    "instructor": "Jen Tran",
+    "location": "Merrylands",
+    "remaining_spots": 34,
+    "capacity": 34
   },
   {
     "booking_id": "104book38587",
@@ -20922,6 +20834,17 @@
     "capacity": 23
   },
   {
+    "booking_id": "105book75898",
+    "date": "2026-12-12",
+    "time": "12:00 PM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
+  },
+  {
     "booking_id": "107book115807",
     "date": "2026-12-12",
     "time": "12:00 PM",
@@ -20953,17 +20876,6 @@
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "105book75898",
-    "date": "2026-12-12",
-    "time": "12:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "Haymarket",
-    "remaining_spots": 32,
-    "capacity": 32
   },
   {
     "booking_id": "104book25585",
