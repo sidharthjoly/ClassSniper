@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "107book107804",
-    "date": "2026-12-04",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book24025",
     "date": "2026-12-05",
     "time": "6:00 AM",
@@ -1965,7 +1954,7 @@
     "class_type": "Reformer Series",
     "instructor": "Ivan Barrios",
     "location": "Haymarket",
-    "remaining_spots": 11,
+    "remaining_spots": 12,
     "capacity": 24
   },
   {
