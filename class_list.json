@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "107book113436",
-    "date": "2026-12-05",
-    "time": "7:45 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Nick Gross",
-    "location": "North Sydney",
-    "remaining_spots": 18,
-    "capacity": 30
-  },
-  {
     "booking_id": "105book45864",
     "date": "2026-12-05",
     "time": "8:00 AM",
