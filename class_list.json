@@ -2856,7 +2856,7 @@
     "class_type": "Reformer Series",
     "instructor": "Matthew Carney",
     "location": "Zetland",
-    "remaining_spots": 21,
+    "remaining_spots": 20,
     "capacity": 24
   },
   {
@@ -5962,6 +5962,17 @@
     "capacity": 21
   },
   {
+    "booking_id": "104book33979",
+    "date": "2026-12-08",
+    "time": "4:30 PM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Eva Baonza",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
+  },
+  {
     "booking_id": "101book63609",
     "date": "2026-12-08",
     "time": "4:30 PM",
@@ -6081,17 +6092,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "104book33979",
-    "date": "2026-12-08",
-    "time": "5:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
   },
   {
     "booking_id": "107book62282",
@@ -6270,6 +6270,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "104book35244",
+    "date": "2026-12-08",
+    "time": "5:30 PM",
+    "name": "BodySculpt",
+    "class_type": "Mat Series",
+    "instructor": "Eva Baonza",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
+  },
+  {
     "booking_id": "107book41884",
     "date": "2026-12-08",
     "time": "5:30 PM",
@@ -6446,17 +6457,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "104book35244",
-    "date": "2026-12-08",
-    "time": "6:00 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
-  },
-  {
     "booking_id": "107book50365",
     "date": "2026-12-08",
     "time": "6:00 PM",
@@ -6594,7 +6594,7 @@
     "time": "6:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Randy Strickland",
+    "instructor": "Charbel Tasipale",
     "location": "Merrylands",
     "remaining_spots": 29,
     "capacity": 30
@@ -11165,17 +11165,6 @@
     "capacity": 26
   },
   {
-    "booking_id": "104book38486",
-    "date": "2026-12-10",
-    "time": "9:30 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Hailey Ng",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
-  },
-  {
     "booking_id": "101book68690",
     "date": "2026-12-10",
     "time": "9:30 AM",
@@ -14982,17 +14971,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "104book39745",
-    "date": "2026-12-11",
-    "time": "4:00 PM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
-  },
-  {
     "booking_id": "104book40739",
     "date": "2026-12-11",
     "time": "4:00 PM",
@@ -15057,6 +15035,17 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
+  },
+  {
+    "booking_id": "104book39745",
+    "date": "2026-12-11",
+    "time": "4:30 PM",
+    "name": "Power Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Eva Baonza",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
   },
   {
     "booking_id": "107book107395",
@@ -15134,17 +15123,6 @@
     "location": "Merrylands",
     "remaining_spots": 33,
     "capacity": 33
-  },
-  {
-    "booking_id": "104book40165",
-    "date": "2026-12-11",
-    "time": "5:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Newtown",
-    "remaining_spots": 23,
-    "capacity": 23
   },
   {
     "booking_id": "104book40635",
@@ -15244,6 +15222,17 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
+  },
+  {
+    "booking_id": "104book40165",
+    "date": "2026-12-11",
+    "time": "5:30 PM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Eva Baonza",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
   },
   {
     "booking_id": "107book115759",
@@ -16395,7 +16384,7 @@
     "time": "10:00 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Angie Shen",
+    "instructor": "Jaclyn Bogdanovic",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -16670,7 +16659,7 @@
     "time": "11:00 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Angie Shen",
+    "instructor": "Jaclyn Bogdanovic",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -16802,7 +16791,7 @@
     "time": "11:30 AM",
     "name": "Reformer: Jump Board (Lower Body)",
     "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
+    "instructor": "Elizabeth Chun",
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
@@ -19849,7 +19838,7 @@
     "time": "4:30 PM",
     "name": "Mat Pilates",
     "class_type": "Mat Series",
-    "instructor": "Melissa Passe-De Silva",
+    "instructor": "Bethany Rumore",
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
@@ -20124,7 +20113,7 @@
     "time": "5:30 PM",
     "name": "Mat Pilates",
     "class_type": "Mat Series",
-    "instructor": "Melissa Passe-De Silva",
+    "instructor": "Bethany Rumore",
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
