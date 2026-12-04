@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book96242",
-    "date": "2026-12-06",
-    "time": "9:45 AM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Shannon Hsu",
-    "location": "Surry Hills",
-    "remaining_spots": 1,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book69422",
     "date": "2026-12-06",
     "time": "10:00 AM",
