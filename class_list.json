@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book96242",
-    "date": "2026-12-06",
-    "time": "9:45 AM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Shannon Hsu",
-    "location": "Surry Hills",
-    "remaining_spots": 1,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book69422",
     "date": "2026-12-06",
     "time": "10:00 AM",
@@ -42,17 +31,6 @@
     "location": "North Sydney",
     "remaining_spots": 1,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book96486",
-    "date": "2026-12-06",
-    "time": "10:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
   },
   {
     "booking_id": "108book181",
@@ -176,17 +154,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "101book96547",
-    "date": "2026-12-06",
-    "time": "11:00 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book46997",
     "date": "2026-12-06",
     "time": "11:30 AM",
@@ -231,28 +198,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "101book98830",
-    "date": "2026-12-06",
-    "time": "12:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book96627",
-    "date": "2026-12-06",
-    "time": "12:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book16490",
     "date": "2026-12-06",
     "time": "12:00 PM",
@@ -295,17 +240,6 @@
     "location": "North Sydney",
     "remaining_spots": 0,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book99017",
-    "date": "2026-12-06",
-    "time": "1:00 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
   },
   {
     "booking_id": "108book38768",
@@ -396,17 +330,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book96364",
-    "date": "2026-12-06",
-    "time": "3:00 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Aram Faizi",
-    "location": "Surry Hills",
-    "remaining_spots": 21,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book18153",
     "date": "2026-12-06",
     "time": "3:15 PM",
@@ -427,17 +350,6 @@
     "location": "Haymarket",
     "remaining_spots": 0,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book96166",
-    "date": "2026-12-06",
-    "time": "4:00 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Aram Faizi",
-    "location": "Surry Hills",
-    "remaining_spots": 15,
-    "capacity": 36
   },
   {
     "booking_id": "108book35032",
@@ -526,17 +438,6 @@
     "location": "Merrylands",
     "remaining_spots": 27,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book100241",
-    "date": "2026-12-07",
-    "time": "5:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 11,
-    "capacity": 18
   },
   {
     "booking_id": "108book40934",
@@ -726,28 +627,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book58825",
-    "date": "2026-12-07",
-    "time": "6:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennia Klimenkova",
-    "location": "Surry Hills",
-    "remaining_spots": 11,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book103842",
-    "date": "2026-12-07",
-    "time": "6:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Phoebe Thomson",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book21354",
     "date": "2026-12-07",
     "time": "6:15 AM",
@@ -812,28 +691,6 @@
     "location": "North Sydney",
     "remaining_spots": 1,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book61217",
-    "date": "2026-12-07",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book100333",
-    "date": "2026-12-07",
-    "time": "6:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
   },
   {
     "booking_id": "108book9301",
@@ -1067,39 +924,6 @@
     "capacity": 22
   },
   {
-    "booking_id": "101book59036",
-    "date": "2026-12-07",
-    "time": "7:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennia Klimenkova",
-    "location": "Surry Hills",
-    "remaining_spots": 4,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book100052",
-    "date": "2026-12-07",
-    "time": "7:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book116864",
-    "date": "2026-12-07",
-    "time": "7:15 AM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Phoebe Thomson",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book30014",
     "date": "2026-12-07",
     "time": "7:15 AM",
@@ -1164,17 +988,6 @@
     "location": "North Sydney",
     "remaining_spots": 37,
     "capacity": 40
-  },
-  {
-    "booking_id": "101book61007",
-    "date": "2026-12-07",
-    "time": "7:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "Surry Hills",
-    "remaining_spots": 10,
-    "capacity": 18
   },
   {
     "booking_id": "108book8745",
@@ -1375,28 +1188,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book59846",
-    "date": "2026-12-07",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "Surry Hills",
-    "remaining_spots": 17,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book100427",
-    "date": "2026-12-07",
-    "time": "8:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book8552",
     "date": "2026-12-07",
     "time": "8:30 AM",
@@ -1527,17 +1318,6 @@
     "location": "Zetland",
     "remaining_spots": 14,
     "capacity": 15
-  },
-  {
-    "booking_id": "101book100519",
-    "date": "2026-12-07",
-    "time": "9:20 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Surry Hills",
-    "remaining_spots": 3,
-    "capacity": 18
   },
   {
     "booking_id": "103book49266",
@@ -1705,17 +1485,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book100611",
-    "date": "2026-12-07",
-    "time": "10:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Surry Hills",
-    "remaining_spots": 12,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book88044",
     "date": "2026-12-07",
     "time": "10:30 AM",
@@ -1848,17 +1617,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book60003",
-    "date": "2026-12-07",
-    "time": "11:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Robynne Henry",
-    "location": "Surry Hills",
-    "remaining_spots": 17,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book82232",
     "date": "2026-12-07",
     "time": "11:15 AM",
@@ -1868,39 +1626,6 @@
     "location": "Haymarket",
     "remaining_spots": 38,
     "capacity": 38
-  },
-  {
-    "booking_id": "101book100703",
-    "date": "2026-12-07",
-    "time": "11:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 15,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book104177",
-    "date": "2026-12-07",
-    "time": "11:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Joey Curcio",
-    "location": "Surry Hills",
-    "remaining_spots": 17,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book58772",
-    "date": "2026-12-07",
-    "time": "11:15 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 21,
-    "capacity": 26
   },
   {
     "booking_id": "105book74591",
@@ -2057,17 +1782,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book86546",
-    "date": "2026-12-07",
-    "time": "12:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Robynne Henry",
-    "location": "Surry Hills",
-    "remaining_spots": 17,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book27295",
     "date": "2026-12-07",
     "time": "12:00 PM",
@@ -2121,39 +1835,6 @@
     "location": "North Sydney",
     "remaining_spots": 4,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book104469",
-    "date": "2026-12-07",
-    "time": "12:15 PM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Joey Curcio",
-    "location": "Surry Hills",
-    "remaining_spots": 34,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book59088",
-    "date": "2026-12-07",
-    "time": "12:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 25,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book100795",
-    "date": "2026-12-07",
-    "time": "12:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 14,
-    "capacity": 18
   },
   {
     "booking_id": "108book4143",
@@ -2288,28 +1969,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book100144",
-    "date": "2026-12-07",
-    "time": "1:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 15,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book58877",
-    "date": "2026-12-07",
-    "time": "1:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 25,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book4464",
     "date": "2026-12-07",
     "time": "1:15 PM",
@@ -2398,17 +2057,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "101book107562",
-    "date": "2026-12-07",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mari Hooper",
-    "location": "Surry Hills",
-    "remaining_spots": 13,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book37522",
     "date": "2026-12-07",
     "time": "4:00 PM",
@@ -2486,17 +2134,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "101book104318",
-    "date": "2026-12-07",
-    "time": "4:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Tim Fiorentino",
-    "location": "Surry Hills",
-    "remaining_spots": 29,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book34766",
     "date": "2026-12-07",
     "time": "4:30 PM",
@@ -2530,17 +2167,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book59557",
-    "date": "2026-12-07",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "Surry Hills",
-    "remaining_spots": 16,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book32849",
     "date": "2026-12-07",
     "time": "4:30 PM",
@@ -2561,17 +2187,6 @@
     "location": "Haymarket",
     "remaining_spots": 21,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book101128",
-    "date": "2026-12-07",
-    "time": "4:45 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mari Hooper",
-    "location": "Surry Hills",
-    "remaining_spots": 14,
-    "capacity": 18
   },
   {
     "booking_id": "105book36964",
@@ -2728,39 +2343,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book104610",
-    "date": "2026-12-07",
-    "time": "5:15 PM",
-    "name": "Yoga: Origins",
-    "class_type": "Yoga Series",
-    "instructor": "Tim Fiorentino",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book58983",
-    "date": "2026-12-07",
-    "time": "5:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Surry Hills",
-    "remaining_spots": 17,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book58667",
-    "date": "2026-12-07",
-    "time": "5:15 PM",
-    "name": "YogaBeats",
-    "class_type": "Yoga Series",
-    "instructor": "Alicia Quinn",
-    "location": "Surry Hills",
-    "remaining_spots": 19,
-    "capacity": 23
-  },
-  {
     "booking_id": "108book25251",
     "date": "2026-12-07",
     "time": "5:15 PM",
@@ -2860,17 +2442,6 @@
     "capacity": 40
   },
   {
-    "booking_id": "101book59503",
-    "date": "2026-12-07",
-    "time": "5:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "Surry Hills",
-    "remaining_spots": 8,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book12232",
     "date": "2026-12-07",
     "time": "5:30 PM",
@@ -2924,17 +2495,6 @@
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
-  },
-  {
-    "booking_id": "101book107372",
-    "date": "2026-12-07",
-    "time": "5:45 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mari Hooper",
-    "location": "Surry Hills",
-    "remaining_spots": 3,
-    "capacity": 18
   },
   {
     "booking_id": "105book37068",
@@ -3036,17 +2596,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book60480",
-    "date": "2026-12-07",
-    "time": "6:00 PM",
-    "name": "Burlesque",
-    "class_type": "Dance Series",
-    "instructor": "Alicia Quinn",
-    "location": "Surry Hills",
-    "remaining_spots": 22,
-    "capacity": 25
-  },
-  {
     "booking_id": "108book9493",
     "date": "2026-12-07",
     "time": "6:00 PM",
@@ -3056,17 +2605,6 @@
     "location": "Zetland",
     "remaining_spots": 8,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book104702",
-    "date": "2026-12-07",
-    "time": "6:05 PM",
-    "name": "Breathwork: Deep Calm (Evening)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "Surry Hills",
-    "remaining_spots": 31,
-    "capacity": 36
   },
   {
     "booking_id": "103book50061",
@@ -3111,17 +2649,6 @@
     "location": "North Sydney",
     "remaining_spots": 0,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book59141",
-    "date": "2026-12-07",
-    "time": "6:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 26
   },
   {
     "booking_id": "108book863",
@@ -3234,17 +2761,6 @@
     "capacity": 40
   },
   {
-    "booking_id": "101book58532",
-    "date": "2026-12-07",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "Surry Hills",
-    "remaining_spots": 7,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book12433",
     "date": "2026-12-07",
     "time": "6:30 PM",
@@ -3265,17 +2781,6 @@
     "location": "Zetland",
     "remaining_spots": 20,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book107662",
-    "date": "2026-12-07",
-    "time": "6:35 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mari Hooper",
-    "location": "Surry Hills",
-    "remaining_spots": 3,
-    "capacity": 18
   },
   {
     "booking_id": "105book62789",
@@ -3454,28 +2959,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book104561",
-    "date": "2026-12-07",
-    "time": "7:15 PM",
-    "name": "Sound Bath",
-    "class_type": "Harmony Series",
-    "instructor": "Lihini Rose",
-    "location": "Surry Hills",
-    "remaining_spots": 30,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book58930",
-    "date": "2026-12-07",
-    "time": "7:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Surry Hills",
-    "remaining_spots": 22,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book26411",
     "date": "2026-12-07",
     "time": "7:15 PM",
@@ -3562,17 +3045,6 @@
     "location": "North Sydney",
     "remaining_spots": 0,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book59291",
-    "date": "2026-12-07",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "Surry Hills",
-    "remaining_spots": 17,
-    "capacity": 18
   },
   {
     "booking_id": "108book4874",
@@ -3672,17 +3144,6 @@
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
-  },
-  {
-    "booking_id": "101book100979",
-    "date": "2026-12-08",
-    "time": "5:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book33367",
@@ -3883,28 +3344,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book104853",
-    "date": "2026-12-08",
-    "time": "6:15 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book62321",
-    "date": "2026-12-08",
-    "time": "6:15 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Angela Aho",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book27400",
     "date": "2026-12-08",
     "time": "6:15 AM",
@@ -3991,28 +3430,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book101312",
-    "date": "2026-12-08",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book64422",
-    "date": "2026-12-08",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Shannon Hsu",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book11110",
@@ -4235,39 +3652,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book64193",
-    "date": "2026-12-08",
-    "time": "7:15 AM",
-    "name": "Fighting Fit",
-    "class_type": "Fight Series",
-    "instructor": "Angela Aho",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book104945",
-    "date": "2026-12-08",
-    "time": "7:15 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book101604",
-    "date": "2026-12-08",
-    "time": "7:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book58133",
     "date": "2026-12-08",
     "time": "7:30 AM",
@@ -4332,17 +3716,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book64475",
-    "date": "2026-12-08",
-    "time": "7:30 AM",
-    "name": "Reformer: Athletic",
-    "class_type": "Reformer Series",
-    "instructor": "Shannon Hsu",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book574",
@@ -4488,28 +3861,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book101471",
-    "date": "2026-12-08",
-    "time": "8:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book63080",
-    "date": "2026-12-08",
-    "time": "8:15 AM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Angela Aho",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "106book40330",
     "date": "2026-12-08",
     "time": "8:30 AM",
@@ -4530,28 +3881,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book63664",
-    "date": "2026-12-08",
-    "time": "8:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Shannon Hsu",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book105037",
-    "date": "2026-12-08",
-    "time": "8:30 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book10763",
@@ -4686,17 +4015,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book101563",
-    "date": "2026-12-08",
-    "time": "9:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book22178",
     "date": "2026-12-08",
     "time": "9:15 AM",
@@ -4728,17 +4046,6 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
-  },
-  {
-    "booking_id": "101book113066",
-    "date": "2026-12-08",
-    "time": "9:30 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Julieanne Nicolas",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book39721",
@@ -4862,17 +4169,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "101book101947",
-    "date": "2026-12-08",
-    "time": "10:15 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "107book103380",
     "date": "2026-12-08",
     "time": "10:30 AM",
@@ -4970,39 +4266,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "101book63929",
-    "date": "2026-12-08",
-    "time": "11:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mia Hamilton",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book102039",
-    "date": "2026-12-08",
-    "time": "11:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book105288",
-    "date": "2026-12-08",
-    "time": "11:15 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "105book54814",
@@ -5192,28 +4455,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book64088",
-    "date": "2026-12-08",
-    "time": "12:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mia Hamilton",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book63027",
-    "date": "2026-12-08",
-    "time": "12:00 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book1079",
     "date": "2026-12-08",
     "time": "12:00 PM",
@@ -5245,28 +4486,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book105380",
-    "date": "2026-12-08",
-    "time": "12:15 PM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book102131",
-    "date": "2026-12-08",
-    "time": "12:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book5163",
@@ -5379,17 +4598,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book62374",
-    "date": "2026-12-08",
-    "time": "1:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "105book35883",
     "date": "2026-12-08",
     "time": "1:15 PM",
@@ -5410,28 +4618,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book101696",
-    "date": "2026-12-08",
-    "time": "1:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book105534",
-    "date": "2026-12-08",
-    "time": "1:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book5468",
@@ -5511,17 +4697,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "101book101788",
-    "date": "2026-12-08",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book67941",
     "date": "2026-12-08",
     "time": "4:00 PM",
@@ -5599,28 +4774,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book62268",
-    "date": "2026-12-08",
-    "time": "4:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book108321",
-    "date": "2026-12-08",
-    "time": "4:15 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book54479",
     "date": "2026-12-08",
     "time": "4:30 PM",
@@ -5665,17 +4818,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "101book63609",
-    "date": "2026-12-08",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kate Vose",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book33088",
     "date": "2026-12-08",
     "time": "4:30 PM",
@@ -5696,17 +4838,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book102480",
-    "date": "2026-12-08",
-    "time": "4:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book38360",
@@ -5874,28 +5005,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book59770",
-    "date": "2026-12-08",
-    "time": "5:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book108566",
-    "date": "2026-12-08",
-    "time": "5:15 PM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book25356",
     "date": "2026-12-08",
     "time": "5:15 PM",
@@ -5995,17 +5104,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book63290",
-    "date": "2026-12-08",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kate Vose",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book5284",
     "date": "2026-12-08",
     "time": "5:30 PM",
@@ -6048,17 +5146,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book102572",
-    "date": "2026-12-08",
-    "time": "5:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book34714",
@@ -6237,28 +5324,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book106552",
-    "date": "2026-12-08",
-    "time": "6:15 PM",
-    "name": "Yoga: Empower",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book61635",
-    "date": "2026-12-08",
-    "time": "6:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book1289",
     "date": "2026-12-08",
     "time": "6:15 PM",
@@ -6314,17 +5379,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book63502",
-    "date": "2026-12-08",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kate Vose",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book12058",
     "date": "2026-12-08",
     "time": "6:30 PM",
@@ -6356,17 +5410,6 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book102223",
-    "date": "2026-12-08",
-    "time": "6:35 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book39080",
@@ -6523,28 +5566,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book106844",
-    "date": "2026-12-08",
-    "time": "7:15 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book61423",
-    "date": "2026-12-08",
-    "time": "7:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book1394",
     "date": "2026-12-08",
     "time": "7:15 PM",
@@ -6598,17 +5619,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book63399",
-    "date": "2026-12-08",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kate Vose",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book5389",
@@ -6708,17 +5718,6 @@
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book102666",
-    "date": "2026-12-09",
-    "time": "5:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book34144",
@@ -6875,17 +5874,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book65947",
-    "date": "2026-12-09",
-    "time": "6:00 AM",
-    "name": "One Run Darling Harbour",
-    "class_type": "One Run",
-    "instructor": "OP Staff",
-    "location": "Surry Hills",
-    "remaining_spots": 50,
-    "capacity": 50
-  },
-  {
     "booking_id": "108book17895",
     "date": "2026-12-09",
     "time": "6:00 AM",
@@ -6950,28 +5938,6 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
-  },
-  {
-    "booking_id": "101book119607",
-    "date": "2026-12-09",
-    "time": "6:15 AM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book67108",
-    "date": "2026-12-09",
-    "time": "6:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
   },
   {
     "booking_id": "108book29570",
@@ -7040,17 +6006,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book66108",
-    "date": "2026-12-09",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Elaina Lentini",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book12319",
     "date": "2026-12-09",
     "time": "6:30 AM",
@@ -7093,17 +6048,6 @@
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book102758",
-    "date": "2026-12-09",
-    "time": "6:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "107book51556",
@@ -7315,28 +6259,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "101book119692",
-    "date": "2026-12-09",
-    "time": "7:15 AM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book66843",
-    "date": "2026-12-09",
-    "time": "7:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "105book40318",
     "date": "2026-12-09",
     "time": "7:30 AM",
@@ -7390,28 +6312,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book65844",
-    "date": "2026-12-09",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Elaina Lentini",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book102320",
-    "date": "2026-12-09",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book12520",
@@ -7579,39 +6479,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "101book105853",
-    "date": "2026-12-09",
-    "time": "8:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book67460",
-    "date": "2026-12-09",
-    "time": "8:15 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book103012",
-    "date": "2026-12-09",
-    "time": "8:15 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book79591",
     "date": "2026-12-09",
     "time": "8:30 AM",
@@ -7643,17 +6510,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book66265",
-    "date": "2026-12-09",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Elaina Lentini",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book11859",
@@ -7766,28 +6622,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book103104",
-    "date": "2026-12-09",
-    "time": "9:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book105750",
-    "date": "2026-12-09",
-    "time": "9:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Jasmin Salmon",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book55836",
     "date": "2026-12-09",
     "time": "9:30 AM",
@@ -7819,17 +6653,6 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book103203",
-    "date": "2026-12-09",
-    "time": "9:45 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book12606",
@@ -7975,17 +6798,6 @@
     "capacity": 35
   },
   {
-    "booking_id": "101book106012",
-    "date": "2026-12-09",
-    "time": "10:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Jasmin Salmon",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book56493",
     "date": "2026-12-09",
     "time": "10:30 AM",
@@ -8017,17 +6829,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book102888",
-    "date": "2026-12-09",
-    "time": "10:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "103book75152",
@@ -8129,17 +6930,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book105915",
-    "date": "2026-12-09",
-    "time": "11:15 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book41414",
     "date": "2026-12-09",
     "time": "11:30 AM",
@@ -8171,17 +6961,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book103295",
-    "date": "2026-12-09",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book18527",
@@ -8360,39 +7139,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book115621",
-    "date": "2026-12-09",
-    "time": "12:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book106074",
-    "date": "2026-12-09",
-    "time": "12:15 PM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book102980",
-    "date": "2026-12-09",
-    "time": "12:15 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book6088",
     "date": "2026-12-09",
     "time": "12:15 PM",
@@ -8503,17 +7249,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book103472",
-    "date": "2026-12-09",
-    "time": "1:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book40005",
     "date": "2026-12-09",
     "time": "1:15 PM",
@@ -8534,28 +7269,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book105977",
-    "date": "2026-12-09",
-    "time": "1:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book67513",
-    "date": "2026-12-09",
-    "time": "1:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
   },
   {
     "booking_id": "108book6304",
@@ -8657,17 +7370,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "101book103564",
-    "date": "2026-12-09",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book40370",
     "date": "2026-12-09",
     "time": "4:00 PM",
@@ -8745,17 +7447,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book65796",
-    "date": "2026-12-09",
-    "time": "4:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "103book56206",
     "date": "2026-12-09",
     "time": "4:30 PM",
@@ -8787,17 +7478,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book103656",
-    "date": "2026-12-09",
-    "time": "4:45 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "105book39979",
@@ -8899,17 +7579,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book66053",
-    "date": "2026-12-09",
-    "time": "5:00 PM",
-    "name": "Mobility",
-    "class_type": "Mat Series",
-    "instructor": "Ariel Comeau",
-    "location": "Surry Hills",
-    "remaining_spots": 25,
-    "capacity": 25
-  },
-  {
     "booking_id": "108book13416",
     "date": "2026-12-09",
     "time": "5:00 PM",
@@ -8974,28 +7643,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book65691",
-    "date": "2026-12-09",
-    "time": "5:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book106240",
-    "date": "2026-12-09",
-    "time": "5:15 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Elaina Lentini",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book18375",
@@ -9141,17 +7788,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book103748",
-    "date": "2026-12-09",
-    "time": "5:45 PM",
-    "name": "Reformer: Jump Board (Lower Body)",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book40789",
     "date": "2026-12-09",
     "time": "6:00 PM",
@@ -9240,17 +7876,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book64632",
-    "date": "2026-12-09",
-    "time": "6:00 PM",
-    "name": "Dynamic Mobility",
-    "class_type": "Mat Series",
-    "instructor": "Ariel Comeau",
-    "location": "Surry Hills",
-    "remaining_spots": 23,
-    "capacity": 23
-  },
-  {
     "booking_id": "108book12981",
     "date": "2026-12-09",
     "time": "6:00 PM",
@@ -9304,28 +7929,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book67355",
-    "date": "2026-12-09",
-    "time": "6:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book106394",
-    "date": "2026-12-09",
-    "time": "6:15 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Elaina Lentini",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book25056",
@@ -9471,17 +8074,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book103387",
-    "date": "2026-12-09",
-    "time": "6:35 PM",
-    "name": "Reformer: Jump Board (Lower Body)",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book41258",
     "date": "2026-12-09",
     "time": "6:45 PM",
@@ -9590,28 +8182,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book106490",
-    "date": "2026-12-09",
-    "time": "7:15 PM",
-    "name": "Breathwork: Deep Calm (Evening)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book67302",
-    "date": "2026-12-09",
-    "time": "7:15 PM",
-    "name": "Gunshow",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
   },
   {
     "booking_id": "108book24544",
@@ -9823,17 +8393,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book68270",
-    "date": "2026-12-10",
-    "time": "5:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "108book33881",
     "date": "2026-12-10",
     "time": "5:45 AM",
@@ -10032,28 +8591,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book69481",
-    "date": "2026-12-10",
-    "time": "6:15 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book98943",
-    "date": "2026-12-10",
-    "time": "6:15 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book21988",
     "date": "2026-12-10",
     "time": "6:15 AM",
@@ -10129,28 +8666,6 @@
     "location": "North Sydney",
     "remaining_spots": 40,
     "capacity": 40
-  },
-  {
-    "booking_id": "101book67568",
-    "date": "2026-12-10",
-    "time": "6:30 AM",
-    "name": "Reformer: Athletic",
-    "class_type": "Reformer Series",
-    "instructor": "Montana Cominos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book68532",
-    "date": "2026-12-10",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "108book15680",
@@ -10373,39 +8888,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book99140",
-    "date": "2026-12-10",
-    "time": "7:15 AM",
-    "name": "Yoga: Origins",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book69217",
-    "date": "2026-12-10",
-    "time": "7:15 AM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book80032",
-    "date": "2026-12-10",
-    "time": "7:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "105book33384",
     "date": "2026-12-10",
     "time": "7:30 AM",
@@ -10459,17 +8941,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book68430",
-    "date": "2026-12-10",
-    "time": "7:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Montana Cominos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book2109",
@@ -10637,39 +9108,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book69534",
-    "date": "2026-12-10",
-    "time": "8:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book99432",
-    "date": "2026-12-10",
-    "time": "8:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book68323",
-    "date": "2026-12-10",
-    "time": "8:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "108book36925",
     "date": "2026-12-10",
     "time": "8:15 AM",
@@ -10701,17 +9139,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book68587",
-    "date": "2026-12-10",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Montana Cominos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book32673",
@@ -10824,28 +9251,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book68637",
-    "date": "2026-12-10",
-    "time": "9:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
-    "booking_id": "101book116952",
-    "date": "2026-12-10",
-    "time": "9:15 AM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book57963",
     "date": "2026-12-10",
     "time": "9:30 AM",
@@ -10855,17 +9260,6 @@
     "location": "Marrickville",
     "remaining_spots": 26,
     "capacity": 26
-  },
-  {
-    "booking_id": "101book68690",
-    "date": "2026-12-10",
-    "time": "9:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book41390",
@@ -10989,28 +9383,6 @@
     "capacity": 33
   },
   {
-    "booking_id": "101book113801",
-    "date": "2026-12-10",
-    "time": "10:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Bettina Simbuerger",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book69058",
-    "date": "2026-12-10",
-    "time": "10:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "107book105520",
     "date": "2026-12-10",
     "time": "10:30 AM",
@@ -11020,17 +9392,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book69164",
-    "date": "2026-12-10",
-    "time": "10:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book41475",
@@ -11141,28 +9502,6 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book113888",
-    "date": "2026-12-10",
-    "time": "11:15 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Bettina Simbuerger",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book68795",
-    "date": "2026-12-10",
-    "time": "11:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "105book56032",
@@ -11363,39 +9702,6 @@
     "capacity": 38
   },
   {
-    "booking_id": "101book69587",
-    "date": "2026-12-10",
-    "time": "12:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book68955",
-    "date": "2026-12-10",
-    "time": "12:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
-    "booking_id": "101book67773",
-    "date": "2026-12-10",
-    "time": "12:15 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 34,
-    "capacity": 34
-  },
-  {
     "booking_id": "105book55371",
     "date": "2026-12-10",
     "time": "12:30 PM",
@@ -11506,39 +9812,6 @@
     "capacity": 38
   },
   {
-    "booking_id": "101book99557",
-    "date": "2026-12-10",
-    "time": "1:15 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book69270",
-    "date": "2026-12-10",
-    "time": "1:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book67932",
-    "date": "2026-12-10",
-    "time": "1:15 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 34,
-    "capacity": 34
-  },
-  {
     "booking_id": "105book64219",
     "date": "2026-12-10",
     "time": "1:30 PM",
@@ -11594,17 +9867,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book68903",
-    "date": "2026-12-10",
-    "time": "2:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "105book56135",
     "date": "2026-12-10",
     "time": "2:30 PM",
@@ -11647,17 +9909,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "101book99649",
-    "date": "2026-12-10",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book67639",
@@ -11715,28 +9966,6 @@
     "capacity": 38
   },
   {
-    "booking_id": "101book67614",
-    "date": "2026-12-10",
-    "time": "4:15 PM",
-    "name": "Fighting Fit",
-    "class_type": "Fight Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book115795",
-    "date": "2026-12-10",
-    "time": "4:15 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book58279",
     "date": "2026-12-10",
     "time": "4:30 PM",
@@ -11770,17 +9999,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book68198",
-    "date": "2026-12-10",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Melissa Passe-De Silva",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book33425",
     "date": "2026-12-10",
     "time": "4:30 PM",
@@ -11801,17 +10019,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book99328",
-    "date": "2026-12-10",
-    "time": "4:45 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book43205",
@@ -11946,28 +10153,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book114213",
-    "date": "2026-12-10",
-    "time": "5:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book115880",
-    "date": "2026-12-10",
-    "time": "5:15 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book3617",
     "date": "2026-12-10",
     "time": "5:15 PM",
@@ -12089,17 +10274,6 @@
     "capacity": 40
   },
   {
-    "booking_id": "101book70007",
-    "date": "2026-12-10",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Melissa Passe-De Silva",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book19236",
     "date": "2026-12-10",
     "time": "5:30 PM",
@@ -12153,17 +10327,6 @@
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
-  },
-  {
-    "booking_id": "101book99820",
-    "date": "2026-12-10",
-    "time": "5:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book34402",
@@ -12309,28 +10472,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book69640",
-    "date": "2026-12-10",
-    "time": "6:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book68220",
-    "date": "2026-12-10",
-    "time": "6:15 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 34,
-    "capacity": 34
-  },
-  {
     "booking_id": "108book2319",
     "date": "2026-12-10",
     "time": "6:15 PM",
@@ -12452,17 +10593,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book69848",
-    "date": "2026-12-10",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Melissa Passe-De Silva",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book17001",
     "date": "2026-12-10",
     "time": "6:30 PM",
@@ -12483,17 +10613,6 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book99745",
-    "date": "2026-12-10",
-    "time": "6:35 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Rashmi Kulkarni",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book55686",
@@ -12628,17 +10747,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book106696",
-    "date": "2026-12-10",
-    "time": "7:15 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "107book64047",
     "date": "2026-12-10",
     "time": "7:20 PM",
@@ -12648,17 +10756,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book99913",
-    "date": "2026-12-10",
-    "time": "7:20 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Rashmi Kulkarni",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "103book57862",
@@ -12738,17 +10835,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book69325",
-    "date": "2026-12-10",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Melissa Passe-De Silva",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book17088",
     "date": "2026-12-10",
     "time": "7:30 PM",
@@ -12824,17 +10910,6 @@
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book97874",
-    "date": "2026-12-11",
-    "time": "5:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book34657",
@@ -13002,28 +11077,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book96978",
-    "date": "2026-12-11",
-    "time": "6:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book70060",
-    "date": "2026-12-11",
-    "time": "6:15 AM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "105book45031",
     "date": "2026-12-11",
     "time": "6:30 AM",
@@ -13077,17 +11130,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book97524",
-    "date": "2026-12-11",
-    "time": "6:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book37822",
@@ -13319,39 +11361,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book70464",
-    "date": "2026-12-11",
-    "time": "7:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book97240",
-    "date": "2026-12-11",
-    "time": "7:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book97936",
-    "date": "2026-12-11",
-    "time": "7:15 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book36432",
@@ -13607,17 +11616,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book97075",
-    "date": "2026-12-11",
-    "time": "8:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book45135",
     "date": "2026-12-11",
     "time": "8:30 AM",
@@ -13638,17 +11636,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book77160",
-    "date": "2026-12-11",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book32312",
@@ -13783,17 +11770,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book97302",
-    "date": "2026-12-11",
-    "time": "9:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book60547",
     "date": "2026-12-11",
     "time": "9:30 AM",
@@ -13814,17 +11790,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "101book77262",
-    "date": "2026-12-11",
-    "time": "9:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book8248",
@@ -13981,17 +11946,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book97137",
-    "date": "2026-12-11",
-    "time": "10:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book80193",
     "date": "2026-12-11",
     "time": "10:30 AM",
@@ -14113,17 +12067,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book70782",
-    "date": "2026-12-11",
-    "time": "11:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book23723",
     "date": "2026-12-11",
     "time": "11:00 AM",
@@ -14144,17 +12087,6 @@
     "location": "Haymarket",
     "remaining_spots": 38,
     "capacity": 38
-  },
-  {
-    "booking_id": "101book97199",
-    "date": "2026-12-11",
-    "time": "11:15 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "105book44718",
@@ -14311,17 +12243,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book109893",
-    "date": "2026-12-11",
-    "time": "12:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book2634",
     "date": "2026-12-11",
     "time": "12:00 PM",
@@ -14342,28 +12263,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book97364",
-    "date": "2026-12-11",
-    "time": "12:15 PM",
-    "name": "Yoga: Empower",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book70517",
-    "date": "2026-12-11",
-    "time": "12:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Angela Aho",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
   },
   {
     "booking_id": "108book8442",
@@ -14476,39 +12375,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book97626",
-    "date": "2026-12-11",
-    "time": "1:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book69746",
-    "date": "2026-12-11",
-    "time": "1:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Angela Aho",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book98185",
-    "date": "2026-12-11",
-    "time": "1:15 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book8353",
     "date": "2026-12-11",
     "time": "1:15 PM",
@@ -14564,17 +12430,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book98447",
-    "date": "2026-12-11",
-    "time": "2:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book59504",
     "date": "2026-12-11",
     "time": "2:30 PM",
@@ -14606,17 +12461,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "101book98571",
-    "date": "2026-12-11",
-    "time": "3:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "103book59660",
@@ -14683,28 +12527,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "101book98634",
-    "date": "2026-12-11",
-    "time": "4:15 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
-    "booking_id": "101book97688",
-    "date": "2026-12-11",
-    "time": "4:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book7728",
@@ -14850,28 +12672,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "101book97750",
-    "date": "2026-12-11",
-    "time": "5:15 PM",
-    "name": "Yoga: Empower",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book71137",
-    "date": "2026-12-11",
-    "time": "5:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Rashmi Kulkarni",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book26303",
     "date": "2026-12-11",
     "time": "5:15 PM",
@@ -15015,17 +12815,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "101book70819",
-    "date": "2026-12-11",
-    "time": "6:05 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Rashmi Kulkarni",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book60498",
     "date": "2026-12-11",
     "time": "6:15 PM",
@@ -15035,17 +12824,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "101book97812",
-    "date": "2026-12-11",
-    "time": "6:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book23513",
@@ -15233,17 +13011,6 @@
     "location": "Newtown",
     "remaining_spots": 32,
     "capacity": 32
-  },
-  {
-    "booking_id": "101book95081",
-    "date": "2026-12-12",
-    "time": "7:00 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Monica Faundez",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book38001",
@@ -15497,39 +13264,6 @@
     "location": "North Sydney",
     "remaining_spots": 40,
     "capacity": 40
-  },
-  {
-    "booking_id": "101book72994",
-    "date": "2026-12-12",
-    "time": "8:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Carlos Oliveira",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book95397",
-    "date": "2026-12-12",
-    "time": "8:00 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book94943",
-    "date": "2026-12-12",
-    "time": "8:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Monica Faundez",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book8039",
@@ -15840,28 +13574,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book76754",
-    "date": "2026-12-12",
-    "time": "9:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book72183",
-    "date": "2026-12-12",
-    "time": "9:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Carlos Oliveira",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book20489",
     "date": "2026-12-12",
     "time": "9:00 AM",
@@ -15948,17 +13660,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book95659",
-    "date": "2026-12-12",
-    "time": "9:15 AM",
-    "name": "Yoga: Empower",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 35,
-    "capacity": 36
   },
   {
     "booking_id": "105book63986",
@@ -16157,28 +13858,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book73047",
-    "date": "2026-12-12",
-    "time": "10:00 AM",
-    "name": "Hour of Power",
-    "class_type": "S&C Series",
-    "instructor": "Carlos Oliveira",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book77457",
-    "date": "2026-12-12",
-    "time": "10:00 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book3829",
@@ -16423,17 +14102,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book77560",
-    "date": "2026-12-12",
-    "time": "11:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book3934",
     "date": "2026-12-12",
     "time": "11:00 AM",
@@ -16454,17 +14122,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "101book95597",
-    "date": "2026-12-12",
-    "time": "11:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book39370",
@@ -16599,17 +14256,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book95720",
-    "date": "2026-12-12",
-    "time": "12:15 PM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book52643",
     "date": "2026-12-12",
     "time": "12:30 PM",
@@ -16676,17 +14322,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book95859",
-    "date": "2026-12-12",
-    "time": "1:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book20803",
     "date": "2026-12-12",
     "time": "1:15 PM",
@@ -16718,17 +14353,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book112942",
-    "date": "2026-12-12",
-    "time": "1:30 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "103book61752",
@@ -16764,17 +14388,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "101book95468",
-    "date": "2026-12-12",
-    "time": "2:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book61489",
     "date": "2026-12-12",
     "time": "3:00 PM",
@@ -16797,28 +14410,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book95332",
-    "date": "2026-12-12",
-    "time": "3:30 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book95782",
-    "date": "2026-12-12",
-    "time": "3:30 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Laila Nawsheen",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "107book108225",
     "date": "2026-12-12",
     "time": "4:00 PM",
@@ -16839,28 +14430,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book96044",
-    "date": "2026-12-12",
-    "time": "4:30 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Laila Nawsheen",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book95530",
-    "date": "2026-12-12",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "107book55421",
@@ -16916,17 +14485,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "101book95921",
-    "date": "2026-12-13",
-    "time": "8:00 AM",
-    "name": "Meditation Soundscape",
-    "class_type": "Harmony Series",
-    "instructor": "Marie de Bella",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book35153",
@@ -17017,17 +14575,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "101book95982",
-    "date": "2026-12-13",
-    "time": "8:45 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Katie Jay",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book69526",
     "date": "2026-12-13",
     "time": "9:00 AM",
@@ -17070,17 +14617,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book96426",
-    "date": "2026-12-13",
-    "time": "9:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book398",
@@ -17193,17 +14729,6 @@
     "capacity": 40
   },
   {
-    "booking_id": "101book96243",
-    "date": "2026-12-13",
-    "time": "9:45 AM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Katie Jay",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book69423",
     "date": "2026-12-13",
     "time": "10:00 AM",
@@ -17235,17 +14760,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book96487",
-    "date": "2026-12-13",
-    "time": "10:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book182",
@@ -17369,17 +14883,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "101book96548",
-    "date": "2026-12-13",
-    "time": "11:00 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book46998",
     "date": "2026-12-13",
     "time": "11:30 AM",
@@ -17420,28 +14923,6 @@
     "class_type": "Yoga Series",
     "instructor": "Anton Anton",
     "location": "Marrickville",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book96628",
-    "date": "2026-12-13",
-    "time": "12:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book98831",
-    "date": "2026-12-13",
-    "time": "12:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
   },
@@ -17488,17 +14969,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book99018",
-    "date": "2026-12-13",
-    "time": "1:00 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book38769",
@@ -17688,17 +15158,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book100242",
-    "date": "2026-12-14",
-    "time": "5:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book40935",
     "date": "2026-12-14",
     "time": "5:45 AM",
@@ -17886,28 +15345,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book58826",
-    "date": "2026-12-14",
-    "time": "6:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennia Klimenkova",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book103843",
-    "date": "2026-12-14",
-    "time": "6:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book21355",
     "date": "2026-12-14",
     "time": "6:15 AM",
@@ -17961,28 +15398,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book61218",
-    "date": "2026-12-14",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book100334",
-    "date": "2026-12-14",
-    "time": "6:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book9302",
@@ -18216,39 +15631,6 @@
     "capacity": 22
   },
   {
-    "booking_id": "101book59037",
-    "date": "2026-12-14",
-    "time": "7:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennia Klimenkova",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book100053",
-    "date": "2026-12-14",
-    "time": "7:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book116865",
-    "date": "2026-12-14",
-    "time": "7:15 AM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book30015",
     "date": "2026-12-14",
     "time": "7:15 AM",
@@ -18313,17 +15695,6 @@
     "location": "North Sydney",
     "remaining_spots": 40,
     "capacity": 40
-  },
-  {
-    "booking_id": "101book61008",
-    "date": "2026-12-14",
-    "time": "7:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book27035",
@@ -18491,17 +15862,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "101book104227",
-    "date": "2026-12-14",
-    "time": "8:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "104book34714",
     "date": "2026-12-14",
     "time": "8:30 AM",
@@ -18522,28 +15882,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book100428",
-    "date": "2026-12-14",
-    "time": "8:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book59847",
-    "date": "2026-12-14",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "107book59449",
@@ -18645,17 +15983,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book104086",
-    "date": "2026-12-14",
-    "time": "9:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book21454",
     "date": "2026-12-14",
     "time": "9:15 AM",
@@ -18665,17 +15992,6 @@
     "location": "Zetland",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "101book100520",
-    "date": "2026-12-14",
-    "time": "9:20 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "103book49267",
@@ -18964,39 +16280,6 @@
     "capacity": 38
   },
   {
-    "booking_id": "101book58773",
-    "date": "2026-12-14",
-    "time": "11:15 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book104178",
-    "date": "2026-12-14",
-    "time": "11:15 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Joey Curcio",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book100704",
-    "date": "2026-12-14",
-    "time": "11:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book74592",
     "date": "2026-12-14",
     "time": "11:30 AM",
@@ -19206,39 +16489,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book104470",
-    "date": "2026-12-14",
-    "time": "12:15 PM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Joey Curcio",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book100796",
-    "date": "2026-12-14",
-    "time": "12:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book59089",
-    "date": "2026-12-14",
-    "time": "12:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book4144",
     "date": "2026-12-14",
     "time": "12:15 PM",
@@ -19371,28 +16621,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book58878",
-    "date": "2026-12-14",
-    "time": "1:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book100145",
-    "date": "2026-12-14",
-    "time": "1:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book4465",
     "date": "2026-12-14",
     "time": "1:15 PM",
@@ -19448,17 +16676,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book107563",
-    "date": "2026-12-14",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mari Hooper",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book37523",
     "date": "2026-12-14",
     "time": "4:00 PM",
@@ -19501,17 +16718,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "101book104319",
-    "date": "2026-12-14",
-    "time": "4:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Tim Fiorentino",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "105book34767",
@@ -19567,17 +16773,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book101129",
-    "date": "2026-12-14",
-    "time": "4:45 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mari Hooper",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book36965",
@@ -19712,28 +16907,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book58984",
-    "date": "2026-12-14",
-    "time": "5:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book104611",
-    "date": "2026-12-14",
-    "time": "5:15 PM",
-    "name": "Yoga: Origins",
-    "class_type": "Yoga Series",
-    "instructor": "Tim Fiorentino",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book759",
     "date": "2026-12-14",
     "time": "5:15 PM",
@@ -19833,17 +17006,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book59504",
-    "date": "2026-12-14",
-    "time": "5:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book4570",
     "date": "2026-12-14",
     "time": "5:30 PM",
@@ -19886,17 +17048,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book107373",
-    "date": "2026-12-14",
-    "time": "5:45 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mari Hooper",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book37069",
@@ -20009,17 +17160,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book104703",
-    "date": "2026-12-14",
-    "time": "6:05 PM",
-    "name": "Breathwork: Deep Calm (Evening)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book50062",
     "date": "2026-12-14",
     "time": "6:15 PM",
@@ -20062,17 +17202,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book59142",
-    "date": "2026-12-14",
-    "time": "6:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
   },
   {
     "booking_id": "108book864",
@@ -20185,17 +17314,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book58533",
-    "date": "2026-12-14",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book4649",
     "date": "2026-12-14",
     "time": "6:30 PM",
@@ -20216,17 +17334,6 @@
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "101book107663",
-    "date": "2026-12-14",
-    "time": "6:35 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mari Hooper",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book62790",
@@ -20394,28 +17501,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book104562",
-    "date": "2026-12-14",
-    "time": "7:15 PM",
-    "name": "Sound Bath",
-    "class_type": "Harmony Series",
-    "instructor": "Lihini Rose",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book58931",
-    "date": "2026-12-14",
-    "time": "7:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book26412",
     "date": "2026-12-14",
     "time": "7:15 PM",
@@ -20480,17 +17565,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "101book59292",
-    "date": "2026-12-14",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book4875",
@@ -20579,17 +17653,6 @@
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
-  },
-  {
-    "booking_id": "101book100980",
-    "date": "2026-12-15",
-    "time": "5:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book33368",
@@ -20790,28 +17853,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book62322",
-    "date": "2026-12-15",
-    "time": "6:15 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Angela Aho",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book104854",
-    "date": "2026-12-15",
-    "time": "6:15 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book27401",
     "date": "2026-12-15",
     "time": "6:15 AM",
@@ -20898,28 +17939,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book101313",
-    "date": "2026-12-15",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book64423",
-    "date": "2026-12-15",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book470",
@@ -21142,39 +18161,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book64194",
-    "date": "2026-12-15",
-    "time": "7:15 AM",
-    "name": "Fighting Fit",
-    "class_type": "Fight Series",
-    "instructor": "Angela Aho",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book101605",
-    "date": "2026-12-15",
-    "time": "7:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book104946",
-    "date": "2026-12-15",
-    "time": "7:15 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book31775",
     "date": "2026-12-15",
     "time": "7:30 AM",
@@ -21239,17 +18225,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book64476",
-    "date": "2026-12-15",
-    "time": "7:30 AM",
-    "name": "Reformer: Athletic",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book10677",
@@ -21395,28 +18370,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book101472",
-    "date": "2026-12-15",
-    "time": "8:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book63081",
-    "date": "2026-12-15",
-    "time": "8:15 AM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Angela Aho",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "106book40331",
     "date": "2026-12-15",
     "time": "8:30 AM",
@@ -21437,28 +18390,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book105038",
-    "date": "2026-12-15",
-    "time": "8:30 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book63665",
-    "date": "2026-12-15",
-    "time": "8:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book10764",
@@ -21582,17 +18513,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book101564",
-    "date": "2026-12-15",
-    "time": "9:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book22179",
     "date": "2026-12-15",
     "time": "9:15 AM",
@@ -21624,17 +18544,6 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
-  },
-  {
-    "booking_id": "101book113067",
-    "date": "2026-12-15",
-    "time": "9:30 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Julieanne Nicolas",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book39722",
@@ -21835,28 +18744,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "101book102040",
-    "date": "2026-12-15",
-    "time": "11:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book105289",
-    "date": "2026-12-15",
-    "time": "11:15 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book53897",
     "date": "2026-12-15",
     "time": "11:30 AM",
@@ -22033,17 +18920,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book63028",
-    "date": "2026-12-15",
-    "time": "12:00 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book1080",
     "date": "2026-12-15",
     "time": "12:00 PM",
@@ -22075,28 +18951,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book102132",
-    "date": "2026-12-15",
-    "time": "12:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book105381",
-    "date": "2026-12-15",
-    "time": "12:15 PM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book5164",
@@ -22198,17 +19052,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book62375",
-    "date": "2026-12-15",
-    "time": "1:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "105book35884",
     "date": "2026-12-15",
     "time": "1:15 PM",
@@ -22229,17 +19072,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book101697",
-    "date": "2026-12-15",
-    "time": "1:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book5469",
@@ -22297,17 +19129,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "101book101789",
-    "date": "2026-12-15",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book38204",
     "date": "2026-12-15",
     "time": "4:00 PM",
@@ -22350,28 +19171,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "101book62269",
-    "date": "2026-12-15",
-    "time": "4:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book108322",
-    "date": "2026-12-15",
-    "time": "4:15 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "103book54480",
@@ -22427,17 +19226,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book102481",
-    "date": "2026-12-15",
-    "time": "4:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book38361",
@@ -22594,28 +19382,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book108567",
-    "date": "2026-12-15",
-    "time": "5:15 PM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book59771",
-    "date": "2026-12-15",
-    "time": "5:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book25357",
     "date": "2026-12-15",
     "time": "5:15 PM",
@@ -22715,17 +19481,6 @@
     "capacity": 40
   },
   {
-    "booking_id": "101book63291",
-    "date": "2026-12-15",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kate Vose",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book16665",
     "date": "2026-12-15",
     "time": "5:30 PM",
@@ -22768,17 +19523,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book102573",
-    "date": "2026-12-15",
-    "time": "5:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book38098",
@@ -22957,28 +19701,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book61636",
-    "date": "2026-12-15",
-    "time": "6:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book106553",
-    "date": "2026-12-15",
-    "time": "6:15 PM",
-    "name": "Yoga: Empower",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book1290",
     "date": "2026-12-15",
     "time": "6:15 PM",
@@ -23034,17 +19756,6 @@
     "capacity": 40
   },
   {
-    "booking_id": "101book63503",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kate Vose",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book12059",
     "date": "2026-12-15",
     "time": "6:30 PM",
@@ -23076,17 +19787,6 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "101book102224",
-    "date": "2026-12-15",
-    "time": "6:35 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "105book39081",
@@ -23243,28 +19943,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book106845",
-    "date": "2026-12-15",
-    "time": "7:15 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "Surry Hills",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book61424",
-    "date": "2026-12-15",
-    "time": "7:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "108book1395",
     "date": "2026-12-15",
     "time": "7:15 PM",
@@ -23307,17 +19985,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "101book63400",
-    "date": "2026-12-15",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kate Vose",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "108book5390",
