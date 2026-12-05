@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "106book38955",
-    "date": "2026-12-07",
-    "time": "9:15 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Jonathan Krisnadi",
-    "location": "Merrylands",
-    "remaining_spots": 29,
-    "capacity": 30
-  },
-  {
-    "booking_id": "108book21453",
-    "date": "2026-12-07",
-    "time": "9:15 AM",
-    "name": "Heartbreak | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Zetland",
-    "remaining_spots": 13,
-    "capacity": 15
-  },
-  {
     "booking_id": "101book100519",
     "date": "2026-12-07",
     "time": "9:20 AM",
