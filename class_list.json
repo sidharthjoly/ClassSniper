@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book21663",
-    "date": "2026-12-07",
-    "time": "12:45 PM",
-    "name": "Race Pace | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Zetland",
-    "remaining_spots": 12,
-    "capacity": 15
-  },
-  {
     "booking_id": "106book67429",
     "date": "2026-12-07",
     "time": "1:00 PM",
@@ -4869,7 +4858,7 @@
     "class_type": "Reformer Series",
     "instructor": "Isabelle Ward",
     "location": "Surry Hills",
-    "remaining_spots": 18,
+    "remaining_spots": 16,
     "capacity": 18
   },
   {
