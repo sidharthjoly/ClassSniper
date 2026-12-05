@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book100611",
-    "date": "2026-12-07",
-    "time": "10:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Surry Hills",
-    "remaining_spots": 2,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book88044",
     "date": "2026-12-07",
     "time": "10:30 AM",
