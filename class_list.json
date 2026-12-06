@@ -1,60 +1,5 @@
 [
   {
-    "booking_id": "105book54814",
-    "date": "2026-12-08",
-    "time": "11:30 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Joey Curcio",
-    "location": "Haymarket",
-    "remaining_spots": 18,
-    "capacity": 24
-  },
-  {
-    "booking_id": "103book53896",
-    "date": "2026-12-08",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Ivan Barrios",
-    "location": "Marrickville",
-    "remaining_spots": 10,
-    "capacity": 15
-  },
-  {
-    "booking_id": "107book103485",
-    "date": "2026-12-08",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "North Sydney",
-    "remaining_spots": 10,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book10937",
-    "date": "2026-12-08",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
-    "location": "Zetland",
-    "remaining_spots": 21,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book14798",
-    "date": "2026-12-08",
-    "time": "11:30 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Hailey Ng",
-    "location": "Zetland",
-    "remaining_spots": 34,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book39959",
     "date": "2026-12-08",
     "time": "11:45 AM",
@@ -4748,7 +4693,7 @@
     "class_type": "Reformer Series",
     "instructor": "Sara Craighead",
     "location": "North Sydney",
-    "remaining_spots": 24,
+    "remaining_spots": 22,
     "capacity": 24
   },
   {
