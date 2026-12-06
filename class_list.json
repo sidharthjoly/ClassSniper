@@ -249,7 +249,7 @@
     "class_type": "Yoga Series",
     "instructor": "Tim Fiorentino",
     "location": "Marrickville",
-    "remaining_spots": 28,
+    "remaining_spots": 27,
     "capacity": 36
   },
   {
@@ -700,7 +700,7 @@
     "class_type": "Yoga Series",
     "instructor": "Tim Fiorentino",
     "location": "Marrickville",
-    "remaining_spots": 32,
+    "remaining_spots": 31,
     "capacity": 36
   },
   {
@@ -3736,7 +3736,7 @@
     "class_type": "Mat Series",
     "instructor": "Kim Hoffenberg",
     "location": "Haymarket",
-    "remaining_spots": 36,
+    "remaining_spots": 35,
     "capacity": 38
   },
   {
@@ -4363,7 +4363,7 @@
     "class_type": "Spin Series",
     "instructor": "Tasharni Jamieson",
     "location": "Haymarket",
-    "remaining_spots": 31,
+    "remaining_spots": 30,
     "capacity": 35
   },
   {
@@ -5551,7 +5551,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Charbel Tasipale",
     "location": "Merrylands",
-    "remaining_spots": 28,
+    "remaining_spots": 27,
     "capacity": 33
   },
   {
@@ -7238,6 +7238,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "108book29672",
+    "date": "2026-12-10",
+    "time": "9:30 AM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Tara McCarthy",
+    "location": "Zetland",
+    "remaining_spots": 30,
+    "capacity": 30
+  },
+  {
     "booking_id": "108book41390",
     "date": "2026-12-10",
     "time": "9:30 AM",
@@ -7500,17 +7511,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "108book29672",
-    "date": "2026-12-10",
-    "time": "11:00 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Tara McCarthy",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book113888",
@@ -7808,17 +7808,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "108book25788",
-    "date": "2026-12-10",
-    "time": "12:30 PM",
-    "name": "Sub60 | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Tara McCarthy",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "108book19071",
@@ -10668,17 +10657,6 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "107book52941",
-    "date": "2026-12-11",
-    "time": "12:00 PM",
-    "name": "Total Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book109893",
@@ -14283,7 +14261,7 @@
     "time": "6:15 AM",
     "name": "Sub60 | Hybrid",
     "class_type": "Apex Series",
-    "instructor": "Jennifer Irvine",
+    "instructor": "Shehan Dhanapala",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -14624,7 +14602,7 @@
     "time": "7:15 AM",
     "name": "Race Pace | Run Only",
     "class_type": "Apex Series",
-    "instructor": "Jennifer Irvine",
+    "instructor": "Shehan Dhanapala",
     "location": "Zetland",
     "remaining_spots": 15,
     "capacity": 15
@@ -18469,17 +18447,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "108book5164",
-    "date": "2026-12-15",
-    "time": "12:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "103book73235",
     "date": "2026-12-15",
     "time": "12:30 PM",
@@ -18610,17 +18577,6 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
-  },
-  {
-    "booking_id": "108book5469",
-    "date": "2026-12-15",
-    "time": "1:15 PM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "103book53685",
@@ -19589,17 +19545,6 @@
     "location": "Merrylands",
     "remaining_spots": 34,
     "capacity": 34
-  },
-  {
-    "booking_id": "104book67542",
-    "date": "2026-12-15",
-    "time": "7:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jack Bowen",
-    "location": "Newtown",
-    "remaining_spots": 32,
-    "capacity": 32
   },
   {
     "booking_id": "107book47172",
@@ -21285,17 +21230,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book24743",
-    "date": "2026-12-16",
-    "time": "12:00 PM",
-    "name": "Heartbreak | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Jennifer Webb",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 15
-  },
-  {
     "booking_id": "108book1674",
     "date": "2026-12-16",
     "time": "12:00 PM",
@@ -21437,17 +21371,6 @@
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "108book24847",
-    "date": "2026-12-16",
-    "time": "12:45 PM",
-    "name": "Race Pace | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Jennifer Webb",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 15
   },
   {
     "booking_id": "106book42797",
