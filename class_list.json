@@ -953,7 +953,7 @@
     "class_type": "S&C Series",
     "instructor": "Joey Bowling",
     "location": "Surry Hills",
-    "remaining_spots": 7,
+    "remaining_spots": 6,
     "capacity": 26
   },
   {
@@ -1129,7 +1129,7 @@
     "class_type": "Reformer Series",
     "instructor": "Isabelle Ward",
     "location": "Surry Hills",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 18
   },
   {
@@ -2163,7 +2163,7 @@
     "class_type": "Mat Series",
     "instructor": "Eva Baonza",
     "location": "Marrickville",
-    "remaining_spots": 10,
+    "remaining_spots": 11,
     "capacity": 20
   },
   {
@@ -2812,7 +2812,7 @@
     "class_type": "Reformer Series",
     "instructor": "Carlos Gallo",
     "location": "Surry Hills",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 18
   },
   {
@@ -4000,7 +4000,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jordanna Chapman",
     "location": "Surry Hills",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 20
   },
   {
@@ -5023,7 +5023,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jaclyn Bogdanovic",
     "location": "Newtown",
-    "remaining_spots": 13,
+    "remaining_spots": 12,
     "capacity": 20
   },
   {
@@ -6919,17 +6919,6 @@
     "capacity": 18
   },
   {
-    "booking_id": "108book32312",
-    "date": "2026-12-11",
-    "time": "8:30 AM",
-    "name": "Reformer: Athletic",
-    "class_type": "Reformer Series",
-    "instructor": "Tamar Hirschberg",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book14962",
     "date": "2026-12-11",
     "time": "8:30 AM",
@@ -7876,17 +7865,6 @@
     "capacity": 18
   },
   {
-    "booking_id": "103book59660",
-    "date": "2026-12-11",
-    "time": "3:30 PM",
-    "name": "Reformer: Athletic",
-    "class_type": "Reformer Series",
-    "instructor": "Jovana Subotic",
-    "location": "Marrickville",
-    "remaining_spots": 15,
-    "capacity": 15
-  },
-  {
     "booking_id": "105book44874",
     "date": "2026-12-11",
     "time": "4:00 PM",
@@ -8327,17 +8305,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "107book107500",
-    "date": "2026-12-11",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "107book86120",
     "date": "2026-12-11",
     "time": "6:30 PM",
@@ -8380,17 +8347,6 @@
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "107book107805",
-    "date": "2026-12-11",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book24026",
@@ -8930,17 +8886,6 @@
     "location": "Haymarket",
     "remaining_spots": 35,
     "capacity": 35
-  },
-  {
-    "booking_id": "105book45604",
-    "date": "2026-12-12",
-    "time": "9:00 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
-    "location": "Haymarket",
-    "remaining_spots": 32,
-    "capacity": 32
   },
   {
     "booking_id": "105book45500",
@@ -10307,17 +10252,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book55842",
-    "date": "2026-12-13",
-    "time": "9:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "107book55947",
     "date": "2026-12-13",
     "time": "9:00 AM",
@@ -10379,17 +10313,6 @@
     "name": "Beatbox",
     "class_type": "Spin Series",
     "instructor": "Lily Jones",
-    "location": "Haymarket",
-    "remaining_spots": 35,
-    "capacity": 35
-  },
-  {
-    "booking_id": "105book64511",
-    "date": "2026-12-13",
-    "time": "9:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Honor Mills",
     "location": "Haymarket",
     "remaining_spots": 35,
     "capacity": 35
@@ -10483,17 +10406,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book56054",
-    "date": "2026-12-13",
-    "time": "10:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book96487",
     "date": "2026-12-13",
     "time": "10:00 AM",
@@ -10527,17 +10439,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "105book64359",
-    "date": "2026-12-13",
-    "time": "10:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Honor Mills",
-    "location": "Haymarket",
-    "remaining_spots": 35,
-    "capacity": 35
-  },
-  {
     "booking_id": "105book30378",
     "date": "2026-12-13",
     "time": "10:15 AM",
@@ -10558,17 +10459,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "105book47206",
-    "date": "2026-12-13",
-    "time": "10:30 AM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Ahlex Leyva",
-    "location": "Haymarket",
-    "remaining_spots": 38,
-    "capacity": 38
   },
   {
     "booking_id": "103book65782",
@@ -10635,17 +10525,6 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
-  },
-  {
-    "booking_id": "105book46998",
-    "date": "2026-12-13",
-    "time": "11:30 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Sinead Chabowski",
-    "location": "Haymarket",
-    "remaining_spots": 38,
-    "capacity": 38
   },
   {
     "booking_id": "103book66088",
@@ -12298,17 +12177,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book9842",
-    "date": "2026-12-14",
-    "time": "11:30 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lilly Williams",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book37575",
     "date": "2026-12-14",
     "time": "12:00 PM",
@@ -12560,17 +12428,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "108book10389",
-    "date": "2026-12-14",
-    "time": "12:30 PM",
-    "name": "Mat Pilates Origins",
-    "class_type": "Mat Series",
-    "instructor": "Lilly Williams",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book21664",
@@ -14019,7 +13876,7 @@
     "time": "6:15 AM",
     "name": "Yoga: Flowstate",
     "class_type": "Yoga Series",
-    "instructor": "Tim Fiorentino",
+    "instructor": "Sol Ulbrich",
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
@@ -14204,7 +14061,7 @@
     "booking_id": "108book11111",
     "date": "2026-12-15",
     "time": "6:30 AM",
-    "name": "Reformer: Athletic",
+    "name": "Reformer: Signature",
     "class_type": "Reformer Series",
     "instructor": "Shaylen Griffith",
     "location": "Zetland",
@@ -14459,7 +14316,7 @@
     "time": "7:30 AM",
     "name": "Yoga: Origins",
     "class_type": "Yoga Series",
-    "instructor": "Tim Fiorentino",
+    "instructor": "Sol Ulbrich",
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
@@ -14980,6 +14837,17 @@
     "location": "Merrylands",
     "remaining_spots": 8,
     "capacity": 8
+  },
+  {
+    "booking_id": "104book74430",
+    "date": "2026-12-15",
+    "time": "10:00 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Michael Roache",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
   },
   {
     "booking_id": "104book36108",
@@ -16896,17 +16764,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "105book40215",
-    "date": "2026-12-16",
-    "time": "6:30 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Haymarket",
-    "remaining_spots": 38,
-    "capacity": 38
-  },
-  {
     "booking_id": "105book32699",
     "date": "2026-12-16",
     "time": "6:30 AM",
@@ -16916,6 +16773,17 @@
     "location": "Haymarket",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book84078",
+    "date": "2026-12-16",
+    "time": "6:30 AM",
+    "name": "Ritual",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
   },
   {
     "booking_id": "104book36465",
@@ -20042,10 +19910,10 @@
     "capacity": 20
   },
   {
-    "booking_id": "105book40527",
+    "booking_id": "105book83766",
     "date": "2026-12-17",
     "time": "7:30 AM",
-    "name": "Mat Pilates",
+    "name": "Ritual",
     "class_type": "Mat Series",
     "instructor": "Kim Hoffenberg",
     "location": "Haymarket",
@@ -20922,17 +20790,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "105book40475",
-    "date": "2026-12-17",
-    "time": "12:15 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Carlos Gallo",
-    "location": "Haymarket",
-    "remaining_spots": 38,
-    "capacity": 38
-  },
-  {
     "booking_id": "101book67774",
     "date": "2026-12-17",
     "time": "12:15 PM",
@@ -21052,17 +20909,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "105book41936",
-    "date": "2026-12-17",
-    "time": "1:15 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Carlos Gallo",
-    "location": "Haymarket",
-    "remaining_spots": 38,
-    "capacity": 38
   },
   {
     "booking_id": "101book67933",
@@ -21549,17 +21395,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "104book58255",
-    "date": "2026-12-17",
-    "time": "5:30 PM",
-    "name": "Calisthenics",
-    "class_type": "S&C Series",
-    "instructor": "Nathan Newman",
-    "location": "Newtown",
-    "remaining_spots": 28,
-    "capacity": 28
-  },
-  {
     "booking_id": "107book114688",
     "date": "2026-12-17",
     "time": "5:30 PM",
@@ -21901,17 +21736,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "104book30816",
-    "date": "2026-12-17",
-    "time": "6:30 PM",
-    "name": "Calisthenics",
-    "class_type": "S&C Series",
-    "instructor": "Nathan Newman",
-    "location": "Newtown",
-    "remaining_spots": 28,
-    "capacity": 28
-  },
-  {
     "booking_id": "107book114573",
     "date": "2026-12-17",
     "time": "6:30 PM",
@@ -22174,17 +21998,6 @@
     "location": "Merrylands",
     "remaining_spots": 34,
     "capacity": 34
-  },
-  {
-    "booking_id": "104book38588",
-    "date": "2026-12-17",
-    "time": "7:30 PM",
-    "name": "Mobility",
-    "class_type": "Mat Series",
-    "instructor": "Nathan Newman",
-    "location": "Newtown",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book69326",
