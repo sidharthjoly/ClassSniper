@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "103book56206",
-    "date": "2026-12-09",
-    "time": "4:30 PM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Monica Faundez",
-    "location": "Marrickville",
-    "remaining_spots": 0,
-    "capacity": 15
-  },
-  {
-    "booking_id": "107book104630",
-    "date": "2026-12-09",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jessica Caetano",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
     "booking_id": "105book73447",
     "date": "2026-12-09",
     "time": "4:45 PM",
@@ -3173,7 +3151,7 @@
     "time": "5:15 PM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
+    "instructor": "Samantha Smolens",
     "location": "North Sydney",
     "remaining_spots": 18,
     "capacity": 30
@@ -3525,7 +3503,7 @@
     "time": "6:15 PM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
+    "instructor": "Samantha Smolens",
     "location": "North Sydney",
     "remaining_spots": 13,
     "capacity": 30
@@ -3582,7 +3560,7 @@
     "class_type": "S&C Series",
     "instructor": "Alek Leyland",
     "location": "Marrickville",
-    "remaining_spots": 12,
+    "remaining_spots": 11,
     "capacity": 26
   },
   {
@@ -3833,7 +3811,7 @@
     "time": "7:15 PM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
+    "instructor": "Samantha Smolens",
     "location": "North Sydney",
     "remaining_spots": 9,
     "capacity": 30
@@ -4649,7 +4627,7 @@
     "class_type": "Reformer Series",
     "instructor": "Natasia Phimister",
     "location": "Zetland",
-    "remaining_spots": 21,
+    "remaining_spots": 22,
     "capacity": 24
   },
   {
