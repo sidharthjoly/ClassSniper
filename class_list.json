@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "106book44841",
-    "date": "2026-12-10",
-    "time": "9:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Paulo Lole",
-    "location": "Merrylands",
-    "remaining_spots": 29,
-    "capacity": 30
-  },
-  {
-    "booking_id": "101book68637",
-    "date": "2026-12-10",
-    "time": "9:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 20
-  },
-  {
-    "booking_id": "101book116952",
-    "date": "2026-12-10",
-    "time": "9:15 AM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Surry Hills",
-    "remaining_spots": 31,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book57963",
     "date": "2026-12-10",
     "time": "9:30 AM",
