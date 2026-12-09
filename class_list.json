@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book97302",
-    "date": "2026-12-11",
-    "time": "9:15 AM",
-    "name": "Hot Mat",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book60547",
     "date": "2026-12-11",
     "time": "9:30 AM",
