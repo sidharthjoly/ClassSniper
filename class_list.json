@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "105book48711",
-    "date": "2026-12-11",
-    "time": "11:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Vanessa Liu",
-    "location": "Haymarket",
-    "remaining_spots": 29,
-    "capacity": 38
-  },
-  {
-    "booking_id": "101book97199",
-    "date": "2026-12-11",
-    "time": "11:15 AM",
-    "name": "Hot Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 22,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book44718",
     "date": "2026-12-11",
     "time": "11:30 AM",
@@ -777,7 +755,7 @@
     "class_type": "Reformer Series",
     "instructor": "Nikki Rubbi-Clarke",
     "location": "North Sydney",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 24
   },
   {
