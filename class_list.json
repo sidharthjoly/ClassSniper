@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "103book59608",
-    "date": "2026-12-11",
-    "time": "10:45 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Marrickville",
-    "remaining_spots": 4,
-    "capacity": 15
-  },
-  {
-    "booking_id": "108book15048",
-    "date": "2026-12-11",
-    "time": "10:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Natasia Phimister",
-    "location": "Zetland",
-    "remaining_spots": 22,
-    "capacity": 24
-  },
-  {
     "booking_id": "103book95475",
     "date": "2026-12-11",
     "time": "11:00 AM",
