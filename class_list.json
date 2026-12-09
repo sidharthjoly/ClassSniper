@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "104book40895",
-    "date": "2026-12-11",
-    "time": "1:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sienna Egan",
-    "location": "Newtown",
-    "remaining_spots": 4,
-    "capacity": 20
-  },
-  {
     "booking_id": "107book53470",
     "date": "2026-12-11",
     "time": "1:15 PM",
@@ -1228,7 +1217,7 @@
     "class_type": "Spin Series",
     "instructor": "Colleen Antony",
     "location": "Marrickville",
-    "remaining_spots": 2,
+    "remaining_spots": 1,
     "capacity": 20
   },
   {
