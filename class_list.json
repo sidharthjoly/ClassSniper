@@ -1327,7 +1327,7 @@
     "class_type": "Reformer Series",
     "instructor": "Alison Bruton",
     "location": "Surry Hills",
-    "remaining_spots": 6,
+    "remaining_spots": 5,
     "capacity": 18
   },
   {
@@ -2482,7 +2482,7 @@
     "class_type": "Apex Series",
     "instructor": "Flyn Woodward",
     "location": "Zetland",
-    "remaining_spots": 14,
+    "remaining_spots": 15,
     "capacity": 30
   },
   {
@@ -3109,7 +3109,7 @@
     "class_type": "Reformer Series",
     "instructor": "Mily Ochoa",
     "location": "Haymarket",
-    "remaining_spots": 5,
+    "remaining_spots": 4,
     "capacity": 24
   },
   {
@@ -3615,7 +3615,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jordanna Chapman",
     "location": "Zetland",
-    "remaining_spots": 9,
+    "remaining_spots": 8,
     "capacity": 24
   },
   {
@@ -4202,17 +4202,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book96426",
-    "date": "2026-12-13",
-    "time": "9:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book398",
     "date": "2026-12-13",
     "time": "9:00 AM",
@@ -4345,17 +4334,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "101book96487",
-    "date": "2026-12-13",
-    "time": "10:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book182",
     "date": "2026-12-13",
     "time": "10:00 AM",
@@ -4455,17 +4433,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "101book96548",
-    "date": "2026-12-13",
-    "time": "11:00 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book66088",
     "date": "2026-12-13",
     "time": "11:30 AM",
@@ -4497,17 +4464,6 @@
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "101book96628",
-    "date": "2026-12-13",
-    "time": "12:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
   },
   {
     "booking_id": "101book98831",
@@ -10010,6 +9966,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "104book74678",
+    "date": "2026-12-15",
+    "time": "6:30 PM",
+    "name": "Yoga: Flowstate",
+    "class_type": "Yoga Series",
+    "instructor": "Sunil Tailor",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
+  },
+  {
     "booking_id": "107book110639",
     "date": "2026-12-15",
     "time": "6:30 PM",
@@ -10283,6 +10250,17 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
+  },
+  {
+    "booking_id": "104book74679",
+    "date": "2026-12-15",
+    "time": "7:30 PM",
+    "name": "Yoga: Yin & Calm",
+    "class_type": "Yoga Series",
+    "instructor": "Sunil Tailor",
+    "location": "Newtown",
+    "remaining_spots": 23,
+    "capacity": 23
   },
   {
     "booking_id": "107book110732",
@@ -11781,17 +11759,6 @@
     "capacity": 18
   },
   {
-    "booking_id": "108book18528",
-    "date": "2026-12-16",
-    "time": "11:30 AM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Vanessa Liu",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book13243",
     "date": "2026-12-16",
     "time": "11:45 AM",
@@ -12032,17 +11999,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "108book18206",
-    "date": "2026-12-16",
-    "time": "12:30 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Vanessa Liu",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "106book42797",
@@ -14047,17 +14003,6 @@
     "capacity": 26
   },
   {
-    "booking_id": "108book36926",
-    "date": "2026-12-17",
-    "time": "8:15 AM",
-    "name": "Breathwork: Dynamic Release (Morning)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "107book105651",
     "date": "2026-12-17",
     "time": "8:30 AM",
@@ -14377,6 +14322,17 @@
     "capacity": 23
   },
   {
+    "booking_id": "108book18950",
+    "date": "2026-12-17",
+    "time": "10:30 AM",
+    "name": "Ritual",
+    "class_type": "Mat Series",
+    "instructor": "Jessy Franks",
+    "location": "Zetland",
+    "remaining_spots": 36,
+    "capacity": 36
+  },
+  {
     "booking_id": "108book41476",
     "date": "2026-12-17",
     "time": "10:30 AM",
@@ -14520,11 +14476,11 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book18950",
+    "booking_id": "108book19072",
     "date": "2026-12-17",
-    "time": "11:30 AM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
+    "time": "11:40 AM",
+    "name": "Yoga: Flowstate",
+    "class_type": "Yoga Series",
     "instructor": "Jessy Franks",
     "location": "Zetland",
     "remaining_spots": 36,
@@ -14749,17 +14705,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "108book19072",
-    "date": "2026-12-17",
-    "time": "12:40 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Franks",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "106book45206",
@@ -15383,7 +15328,7 @@
     "time": "5:45 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Franzmann",
+    "instructor": "Raimely Bojo",
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
@@ -15612,9 +15557,9 @@
     "booking_id": "106book54634",
     "date": "2026-12-17",
     "time": "6:30 PM",
-    "name": "Reformer: Strong",
+    "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Franzmann",
+    "instructor": "Raimely Bojo",
     "location": "Merrylands",
     "remaining_spots": 23,
     "capacity": 23
@@ -15904,6 +15849,17 @@
     "location": "Merrylands",
     "remaining_spots": 34,
     "capacity": 34
+  },
+  {
+    "booking_id": "106book93552",
+    "date": "2026-12-17",
+    "time": "7:30 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Raimely Bojo",
+    "location": "Merrylands",
+    "remaining_spots": 22,
+    "capacity": 22
   },
   {
     "booking_id": "101book69326",
@@ -17347,17 +17303,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book19159",
-    "date": "2026-12-18",
-    "time": "11:30 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book17438",
     "date": "2026-12-18",
     "time": "11:30 AM",
@@ -17565,17 +17510,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "108book19845",
-    "date": "2026-12-18",
-    "time": "12:30 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Zetland",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "108book17348",
@@ -18694,7 +18628,7 @@
     "time": "9:00 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Jonathon Balzanelli",
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
@@ -19673,7 +19607,7 @@
     "time": "4:00 PM",
     "name": "Yoga: Flowstate",
     "class_type": "Yoga Series",
-    "instructor": "Sunil Tailor",
+    "instructor": "Katie Jay",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -19695,7 +19629,7 @@
     "time": "5:00 PM",
     "name": "Yoga: Restore",
     "class_type": "Yoga Series",
-    "instructor": "Sunil Tailor",
+    "instructor": "Katie Jay",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
