@@ -1,49 +1,5 @@
 [
   {
-    "booking_id": "105book46525",
-    "date": "2026-12-12",
-    "time": "7:30 AM",
-    "name": "Hour of Power",
-    "class_type": "S&C Series",
-    "instructor": "Jorge Garcia Rodriguez",
-    "location": "Haymarket",
-    "remaining_spots": 29,
-    "capacity": 35
-  },
-  {
-    "booking_id": "105book46081",
-    "date": "2026-12-12",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "Haymarket",
-    "remaining_spots": 1,
-    "capacity": 24
-  },
-  {
-    "booking_id": "106book76948",
-    "date": "2026-12-12",
-    "time": "7:30 AM",
-    "name": "One Run Merrylands",
-    "class_type": "One Run",
-    "instructor": "Matty Mccormick",
-    "location": "Merrylands",
-    "remaining_spots": 50,
-    "capacity": 50
-  },
-  {
-    "booking_id": "108book23924",
-    "date": "2026-12-12",
-    "time": "7:30 AM",
-    "name": "Sub60 | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Flyn Woodward",
-    "location": "Zetland",
-    "remaining_spots": 6,
-    "capacity": 30
-  },
-  {
     "booking_id": "107book113437",
     "date": "2026-12-12",
     "time": "7:45 AM",
