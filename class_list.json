@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "107book113437",
-    "date": "2026-12-12",
-    "time": "7:45 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Irene Dang",
-    "location": "North Sydney",
-    "remaining_spots": 19,
-    "capacity": 30
-  },
-  {
     "booking_id": "105book45865",
     "date": "2026-12-12",
     "time": "8:00 AM",
