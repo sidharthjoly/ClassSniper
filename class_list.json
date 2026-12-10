@@ -447,7 +447,7 @@
     "class_type": "Spin Series",
     "instructor": "Hayley van Stom",
     "location": "Haymarket",
-    "remaining_spots": 19,
+    "remaining_spots": 18,
     "capacity": 35
   },
   {
@@ -2152,7 +2152,7 @@
     "class_type": "Reformer Series",
     "instructor": "Bethany Rumore",
     "location": "Marrickville",
-    "remaining_spots": 10,
+    "remaining_spots": 9,
     "capacity": 15
   },
   {
@@ -2590,7 +2590,7 @@
     "time": "6:00 AM",
     "name": "Mat Pilates",
     "class_type": "Mat Series",
-    "instructor": "Leah Ferguson",
+    "instructor": "Bronte Carrington",
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
@@ -2909,7 +2909,7 @@
     "time": "7:00 AM",
     "name": "BodySculpt",
     "class_type": "Mat Series",
-    "instructor": "Leah Ferguson",
+    "instructor": "Bronte Carrington",
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
@@ -3914,17 +3914,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book90814",
-    "date": "2026-12-14",
-    "time": "12:15 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
   },
   {
     "booking_id": "107book59712",
@@ -7342,7 +7331,7 @@
     "time": "5:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Charbel Tasipale",
+    "instructor": "Luke Lavender",
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
@@ -7672,7 +7661,7 @@
     "time": "6:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Charbel Tasipale",
+    "instructor": "Luke Lavender",
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
@@ -8299,7 +8288,7 @@
     "time": "6:15 AM",
     "name": "Reformer: Strong",
     "class_type": "Reformer Series",
-    "instructor": "Samantha Smolens",
+    "instructor": "Amelia Gartner",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -8508,7 +8497,7 @@
     "time": "7:00 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Samantha Smolens",
+    "instructor": "Amelia Gartner",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -8849,7 +8838,7 @@
     "time": "8:00 AM",
     "name": "Reformer: Strong",
     "class_type": "Reformer Series",
-    "instructor": "Samantha Smolens",
+    "instructor": "Amelia Gartner",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -9069,7 +9058,7 @@
     "time": "9:00 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Amelia Gartner",
+    "instructor": "Samantha Smolens",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -9190,7 +9179,7 @@
     "time": "10:00 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Amelia Gartner",
+    "instructor": "Samantha Smolens",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -9267,7 +9256,7 @@
     "time": "10:00 AM",
     "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
+    "instructor": "Eleni Vlahos",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -9322,7 +9311,7 @@
     "time": "10:45 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Amelia Gartner",
+    "instructor": "Samantha Smolens",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -9850,7 +9839,7 @@
     "time": "2:30 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Michael Roache",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -9861,7 +9850,7 @@
     "time": "3:30 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Michael Roache",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -10301,7 +10290,7 @@
     "time": "5:30 PM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Maeve O'Keeffe",
+    "instructor": "Elizabeth Chun",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -10631,7 +10620,7 @@
     "time": "6:30 PM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Maeve O'Keeffe",
+    "instructor": "Elizabeth Chun",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -10829,7 +10818,7 @@
     "time": "7:30 PM",
     "name": "Lower Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Maeve O'Keeffe",
+    "instructor": "Elizabeth Chun",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -10965,17 +10954,6 @@
     "location": "Marrickville",
     "remaining_spots": 26,
     "capacity": 26
-  },
-  {
-    "booking_id": "106book45674",
-    "date": "2026-12-17",
-    "time": "6:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Hanna Sadek",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "106book63325",
@@ -11148,21 +11126,10 @@
     "time": "6:30 AM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Honor Mills",
+    "instructor": "Jorge Garcia Rodriguez",
     "location": "Haymarket",
     "remaining_spots": 35,
     "capacity": 35
-  },
-  {
-    "booking_id": "106book71080",
-    "date": "2026-12-17",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "107book105346",
@@ -11240,17 +11207,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "106book45622",
-    "date": "2026-12-17",
-    "time": "6:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Hanna Sadek",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "105book42595",
@@ -11407,17 +11363,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "106book71215",
-    "date": "2026-12-17",
-    "time": "7:15 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "107book65636",
     "date": "2026-12-17",
     "time": "7:15 AM",
@@ -11478,21 +11423,10 @@
     "time": "7:30 AM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Honor Mills",
+    "instructor": "Jorge Garcia Rodriguez",
     "location": "Haymarket",
     "remaining_spots": 35,
     "capacity": 35
-  },
-  {
-    "booking_id": "106book45830",
-    "date": "2026-12-17",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Hanna Sadek",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "107book105416",
@@ -11592,17 +11526,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "106book71320",
-    "date": "2026-12-17",
-    "time": "8:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "106book80431",
@@ -11803,17 +11726,6 @@
     "capacity": 8
   },
   {
-    "booking_id": "106book70565",
-    "date": "2026-12-17",
-    "time": "9:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "104book39070",
     "date": "2026-12-17",
     "time": "9:00 AM",
@@ -11955,17 +11867,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "106book70805",
-    "date": "2026-12-17",
-    "time": "10:00 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "106book90519",
@@ -12276,17 +12177,6 @@
     "capacity": 4
   },
   {
-    "booking_id": "106book85292",
-    "date": "2026-12-17",
-    "time": "12:00 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Wood",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "104book39278",
     "date": "2026-12-17",
     "time": "12:00 PM",
@@ -12419,17 +12309,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "106book45206",
-    "date": "2026-12-17",
-    "time": "1:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Wood",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "104book39018",
     "date": "2026-12-17",
     "time": "1:00 PM",
@@ -12516,17 +12395,6 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "106book71530",
-    "date": "2026-12-17",
-    "time": "2:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Wood",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "101book68904",
@@ -12815,17 +12683,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "106book70670",
-    "date": "2026-12-17",
-    "time": "5:15 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Mandy Moussa",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "107book65741",
     "date": "2026-12-17",
     "time": "5:15 PM",
@@ -12919,7 +12776,7 @@
     "time": "5:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Charbel Tasipale",
+    "instructor": "Luke Lavender",
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
@@ -13035,17 +12892,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "106book80635",
-    "date": "2026-12-17",
-    "time": "5:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Raimely Bojo",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "101book99821",
     "date": "2026-12-17",
     "time": "5:45 PM",
@@ -13121,17 +12967,6 @@
     "location": "Merrylands",
     "remaining_spots": 33,
     "capacity": 33
-  },
-  {
-    "booking_id": "106book70775",
-    "date": "2026-12-17",
-    "time": "6:00 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Mandy Moussa",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
   },
   {
     "booking_id": "104book38914",
@@ -13266,23 +13101,12 @@
     "capacity": 34
   },
   {
-    "booking_id": "106book54634",
-    "date": "2026-12-17",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Raimely Bojo",
-    "location": "Merrylands",
-    "remaining_spots": 23,
-    "capacity": 23
-  },
-  {
     "booking_id": "106book44736",
     "date": "2026-12-17",
     "time": "6:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Charbel Tasipale",
+    "instructor": "Luke Lavender",
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
@@ -13396,17 +13220,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "106book52092",
-    "date": "2026-12-17",
-    "time": "6:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mandy Moussa",
-    "location": "Merrylands",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "108book19411",
@@ -13563,17 +13376,6 @@
     "capacity": 34
   },
   {
-    "booking_id": "106book93552",
-    "date": "2026-12-17",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Raimely Bojo",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "101book69326",
     "date": "2026-12-17",
     "time": "7:30 PM",
@@ -13715,17 +13517,6 @@
     "location": "Merrylands",
     "remaining_spots": 33,
     "capacity": 33
-  },
-  {
-    "booking_id": "106book72034",
-    "date": "2026-12-18",
-    "time": "6:00 AM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Maria Sahyoun",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "104book60255",
@@ -13871,17 +13662,6 @@
     "capacity": 38
   },
   {
-    "booking_id": "103book60604",
-    "date": "2026-12-18",
-    "time": "6:30 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Evie Bird",
-    "location": "Marrickville",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "104book39798",
     "date": "2026-12-18",
     "time": "6:30 AM",
@@ -13979,17 +13759,6 @@
     "location": "Zetland",
     "remaining_spots": 25,
     "capacity": 25
-  },
-  {
-    "booking_id": "106book47289",
-    "date": "2026-12-18",
-    "time": "6:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Maria Sahyoun",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "106book46160",
@@ -14234,17 +14003,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "106book47757",
-    "date": "2026-12-18",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Maria Sahyoun",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "104book39902",
     "date": "2026-12-18",
     "time": "7:30 AM",
@@ -14386,17 +14144,6 @@
     "location": "Merrylands",
     "remaining_spots": 34,
     "capacity": 34
-  },
-  {
-    "booking_id": "106book73442",
-    "date": "2026-12-18",
-    "time": "8:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "104book39951",
@@ -14542,17 +14289,6 @@
     "capacity": 18
   },
   {
-    "booking_id": "106book74019",
-    "date": "2026-12-18",
-    "time": "8:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "105book82137",
     "date": "2026-12-18",
     "time": "9:00 AM",
@@ -14628,17 +14364,6 @@
     "location": "Merrylands",
     "remaining_spots": 8,
     "capacity": 8
-  },
-  {
-    "booking_id": "106book47705",
-    "date": "2026-12-18",
-    "time": "9:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mandy Moussa",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "104book40480",
@@ -14784,17 +14509,6 @@
     "capacity": 33
   },
   {
-    "booking_id": "106book48417",
-    "date": "2026-12-18",
-    "time": "10:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mandy Moussa",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "106book89971",
     "date": "2026-12-18",
     "time": "10:00 AM",
@@ -14822,7 +14536,7 @@
     "time": "10:00 AM",
     "name": "Mat Pilates",
     "class_type": "Mat Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Danielle Panayi",
     "location": "Merrylands",
     "remaining_spots": 34,
     "capacity": 34
@@ -15444,17 +15158,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "106book71880",
-    "date": "2026-12-18",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "107book107396",
     "date": "2026-12-18",
     "time": "4:30 PM",
@@ -15565,17 +15268,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "106book71985",
-    "date": "2026-12-18",
-    "time": "5:15 PM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "101book97751",
     "date": "2026-12-18",
     "time": "5:15 PM",
@@ -15607,17 +15299,6 @@
     "location": "Haymarket",
     "remaining_spots": 38,
     "capacity": 38
-  },
-  {
-    "booking_id": "103book60289",
-    "date": "2026-12-18",
-    "time": "5:30 PM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Evie Bird",
-    "location": "Marrickville",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "107book106961",
@@ -15684,17 +15365,6 @@
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "106book72490",
-    "date": "2026-12-18",
-    "time": "6:00 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
   },
   {
     "booking_id": "106book82579",
@@ -15849,17 +15519,6 @@
     "location": "Marrickville",
     "remaining_spots": 26,
     "capacity": 26
-  },
-  {
-    "booking_id": "106book48877",
-    "date": "2026-12-19",
-    "time": "7:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Areeba Talpur",
-    "location": "Merrylands",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "106book63432",
@@ -16082,17 +15741,6 @@
     "capacity": 8
   },
   {
-    "booking_id": "106book72700",
-    "date": "2026-12-19",
-    "time": "8:00 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Areeba Talpur",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "106book56827",
     "date": "2026-12-19",
     "time": "8:00 AM",
@@ -16175,7 +15823,7 @@
     "time": "8:00 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
+    "instructor": "Jonathon Balzanelli",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -16280,17 +15928,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "106book73005",
-    "date": "2026-12-19",
-    "time": "8:30 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "101book94944",
     "date": "2026-12-19",
     "time": "8:30 AM",
@@ -16333,17 +15970,6 @@
     "location": "Haymarket",
     "remaining_spots": 38,
     "capacity": 38
-  },
-  {
-    "booking_id": "105book45605",
-    "date": "2026-12-19",
-    "time": "9:00 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "Haymarket",
-    "remaining_spots": 32,
-    "capacity": 32
   },
   {
     "booking_id": "103book61697",
@@ -16399,17 +16025,6 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "106book49764",
-    "date": "2026-12-19",
-    "time": "9:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
   },
   {
     "booking_id": "106book49189",
@@ -16516,7 +16131,7 @@
     "time": "9:00 AM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
+    "instructor": "Jonathon Balzanelli",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -16619,17 +16234,6 @@
     "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "106book73110",
-    "date": "2026-12-19",
-    "time": "9:30 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
   },
   {
     "booking_id": "107book111515",
@@ -16742,17 +16346,6 @@
     "capacity": 8
   },
   {
-    "booking_id": "106book49920",
-    "date": "2026-12-19",
-    "time": "10:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "106book90470",
     "date": "2026-12-19",
     "time": "10:00 AM",
@@ -16813,7 +16406,7 @@
     "time": "10:00 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
+    "instructor": "Jonathon Balzanelli",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -16874,17 +16467,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "106book49972",
-    "date": "2026-12-19",
-    "time": "10:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Eleni Vlahos",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 22
-  },
-  {
     "booking_id": "104book42390",
     "date": "2026-12-19",
     "time": "10:30 AM",
@@ -16905,17 +16487,6 @@
     "location": "Surry Hills",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "106book84077",
-    "date": "2026-12-19",
-    "time": "10:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
   },
   {
     "booking_id": "105book45657",
@@ -17110,7 +16681,7 @@
     "time": "12:00 PM",
     "name": "Yoga: Flowstate",
     "class_type": "Yoga Series",
-    "instructor": "Nick Gross",
+    "instructor": "Jessy Patterson",
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
@@ -17198,7 +16769,7 @@
     "time": "1:15 PM",
     "name": "Yoga: Restore",
     "class_type": "Yoga Series",
-    "instructor": "Nick Gross",
+    "instructor": "Jessy Patterson",
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
@@ -17369,17 +16940,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "106book73320",
-    "date": "2026-12-20",
-    "time": "8:00 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "104book65535",
     "date": "2026-12-20",
     "time": "8:00 AM",
@@ -17440,7 +17000,7 @@
     "time": "8:30 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
+    "instructor": "Monica Faundez",
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
@@ -17466,17 +17026,6 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "106book61872",
-    "date": "2026-12-20",
-    "time": "8:45 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
   },
   {
     "booking_id": "101book95983",
@@ -17567,17 +17116,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "105book64512",
-    "date": "2026-12-20",
-    "time": "9:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Honor Mills",
-    "location": "Haymarket",
-    "remaining_spots": 35,
-    "capacity": 35
-  },
-  {
     "booking_id": "105book46842",
     "date": "2026-12-20",
     "time": "9:15 AM",
@@ -17611,23 +17149,12 @@
     "capacity": 15
   },
   {
-    "booking_id": "106book50336",
-    "date": "2026-12-20",
-    "time": "9:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "104book43595",
     "date": "2026-12-20",
     "time": "9:30 AM",
     "name": "Reformer: Athletic",
     "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
+    "instructor": "Monica Faundez",
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
@@ -17732,17 +17259,6 @@
     "capacity": 35
   },
   {
-    "booking_id": "105book64360",
-    "date": "2026-12-20",
-    "time": "10:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Honor Mills",
-    "location": "Haymarket",
-    "remaining_spots": 35,
-    "capacity": 35
-  },
-  {
     "booking_id": "105book47051",
     "date": "2026-12-20",
     "time": "10:30 AM",
@@ -17765,17 +17281,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "106book48780",
-    "date": "2026-12-20",
-    "time": "10:30 AM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 21,
-    "capacity": 21
-  },
-  {
     "booking_id": "106book48676",
     "date": "2026-12-20",
     "time": "10:30 AM",
@@ -17792,7 +17297,7 @@
     "time": "10:30 AM",
     "name": "Reformer: Athletic",
     "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
+    "instructor": "Monica Faundez",
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
@@ -17847,7 +17352,7 @@
     "time": "11:30 AM",
     "name": "Reformer: Origins",
     "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
+    "instructor": "Monica Faundez",
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
@@ -17913,7 +17418,7 @@
     "time": "12:30 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
+    "instructor": "Monica Faundez",
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
