@@ -1,49 +1,5 @@
 [
   {
-    "booking_id": "106book73319",
-    "date": "2026-12-13",
-    "time": "8:00 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 0,
-    "capacity": 21
-  },
-  {
-    "booking_id": "104book65534",
-    "date": "2026-12-13",
-    "time": "8:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "Newtown",
-    "remaining_spots": 0,
-    "capacity": 23
-  },
-  {
-    "booking_id": "101book95921",
-    "date": "2026-12-13",
-    "time": "8:00 AM",
-    "name": "Meditation Soundscape",
-    "class_type": "Harmony Series",
-    "instructor": "Marie de Bella",
-    "location": "Surry Hills",
-    "remaining_spots": 22,
-    "capacity": 36
-  },
-  {
-    "booking_id": "108book35153",
-    "date": "2026-12-13",
-    "time": "8:00 AM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Ana Lievano",
-    "location": "Zetland",
-    "remaining_spots": 22,
-    "capacity": 36
-  },
-  {
     "booking_id": "106book30775",
     "date": "2026-12-13",
     "time": "8:10 AM",
