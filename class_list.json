@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book35033",
-    "date": "2026-12-13",
-    "time": "4:45 PM",
-    "name": "Yoga: Origins",
-    "class_type": "Yoga Series",
-    "instructor": "Sol Ulbrich",
-    "location": "Zetland",
-    "remaining_spots": 12,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book34925",
     "date": "2026-12-13",
     "time": "6:00 PM",
@@ -3692,7 +3681,7 @@
     "class_type": "Reformer Series",
     "instructor": "Sienna Lopez",
     "location": "Newtown",
-    "remaining_spots": 14,
+    "remaining_spots": 13,
     "capacity": 20
   },
   {
@@ -4000,7 +3989,7 @@
     "class_type": "Reformer Series",
     "instructor": "Isabelle Franzmann",
     "location": "Zetland",
-    "remaining_spots": 22,
+    "remaining_spots": 21,
     "capacity": 24
   },
   {
