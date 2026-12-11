@@ -502,7 +502,7 @@
     "class_type": "Reformer Series",
     "instructor": "Nikki Rubbi-Clarke",
     "location": "North Sydney",
-    "remaining_spots": 0,
+    "remaining_spots": 1,
     "capacity": 24
   },
   {
@@ -612,7 +612,7 @@
     "class_type": "Reformer Series",
     "instructor": "Michael Roache",
     "location": "Zetland",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 24
   },
   {
@@ -689,7 +689,7 @@
     "class_type": "S&C Series",
     "instructor": "Aaron Fiveash",
     "location": "Zetland",
-    "remaining_spots": 5,
+    "remaining_spots": 4,
     "capacity": 25
   },
   {
@@ -744,7 +744,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Marcus Parkin",
     "location": "Haymarket",
-    "remaining_spots": 11,
+    "remaining_spots": 12,
     "capacity": 32
   },
   {
@@ -2878,7 +2878,7 @@
     "class_type": "Reformer Series",
     "instructor": "Mari Hooper",
     "location": "Surry Hills",
-    "remaining_spots": 9,
+    "remaining_spots": 8,
     "capacity": 18
   },
   {
@@ -2900,7 +2900,7 @@
     "class_type": "Barre Series",
     "instructor": "Michael Roache",
     "location": "Marrickville",
-    "remaining_spots": 9,
+    "remaining_spots": 8,
     "capacity": 20
   },
   {
@@ -2911,7 +2911,7 @@
     "class_type": "Reformer Series",
     "instructor": "Monica Faundez",
     "location": "Marrickville",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 15
   },
   {
@@ -7474,7 +7474,7 @@
     "time": "10:00 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Mason Battiato",
+    "instructor": "Mitra Alizadeh",
     "location": "Merrylands",
     "remaining_spots": 33,
     "capacity": 33
@@ -8971,17 +8971,6 @@
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
     "instructor": "Robynne Henry",
-    "location": "Newtown",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
-    "booking_id": "104book37650",
-    "date": "2026-12-16",
-    "time": "7:00 PM",
-    "name": "Breathwork: Deep Calm (Evening)",
-    "class_type": "Harmony Series",
-    "instructor": "Daniel Augustine",
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
@@ -11016,7 +11005,7 @@
     "time": "5:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Honor Mills",
+    "instructor": "Sean Grosvenor",
     "location": "Haymarket",
     "remaining_spots": 35,
     "capacity": 35
@@ -11335,7 +11324,7 @@
     "time": "6:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Honor Mills",
+    "instructor": "Sean Grosvenor",
     "location": "Haymarket",
     "remaining_spots": 35,
     "capacity": 35
@@ -11665,7 +11654,7 @@
     "time": "7:30 PM",
     "name": "Upper Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Elizabeth Chun",
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
@@ -14894,17 +14883,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "104book41863",
-    "date": "2026-12-19",
-    "time": "11:15 AM",
-    "name": "Calisthenics",
-    "class_type": "S&C Series",
-    "instructor": "Nathan Newman",
-    "location": "Newtown",
-    "remaining_spots": 28,
-    "capacity": 28
-  },
-  {
     "booking_id": "101book95271",
     "date": "2026-12-19",
     "time": "11:30 AM",
@@ -14958,17 +14936,6 @@
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "104book25586",
-    "date": "2026-12-19",
-    "time": "12:15 PM",
-    "name": "Mobility",
-    "class_type": "Mat Series",
-    "instructor": "Nathan Newman",
-    "location": "Newtown",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book95721",
@@ -15702,7 +15669,7 @@
     "time": "1:00 PM",
     "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
+    "instructor": "Elizabeth Chun",
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
@@ -15757,7 +15724,7 @@
     "time": "2:00 PM",
     "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
+    "instructor": "Elizabeth Chun",
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
@@ -16665,6 +16632,17 @@
     "capacity": 4
   },
   {
+    "booking_id": "106book93961",
+    "date": "2026-12-21",
+    "time": "9:00 AM",
+    "name": "Mat Pilates Origins",
+    "class_type": "Mat Series",
+    "instructor": "Danielle Panayi",
+    "location": "Merrylands",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
     "booking_id": "104book73056",
     "date": "2026-12-21",
     "time": "9:00 AM",
@@ -16841,6 +16819,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "106book94262",
+    "date": "2026-12-21",
+    "time": "11:00 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Hanna Sadek",
+    "location": "Merrylands",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
     "booking_id": "106book89454",
     "date": "2026-12-21",
     "time": "11:00 AM",
@@ -16982,6 +16971,17 @@
     "location": "Merrylands",
     "remaining_spots": 8,
     "capacity": 8
+  },
+  {
+    "booking_id": "106book94263",
+    "date": "2026-12-21",
+    "time": "12:00 PM",
+    "name": "Mat Pilates Origins",
+    "class_type": "Mat Series",
+    "instructor": "Hanna Sadek",
+    "location": "Merrylands",
+    "remaining_spots": 34,
+    "capacity": 34
   },
   {
     "booking_id": "104book45594",
