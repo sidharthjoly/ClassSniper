@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "103book64965",
-    "date": "2026-12-13",
-    "time": "11:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Tess Williams",
-    "location": "Marrickville",
-    "remaining_spots": 13,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book66088",
     "date": "2026-12-13",
     "time": "11:30 AM",
