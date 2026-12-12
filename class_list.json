@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "103book88045",
-    "date": "2026-12-14",
-    "time": "10:30 AM",
-    "name": "Pump\u2019d",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Elizabeth Topfer",
-    "location": "Marrickville",
-    "remaining_spots": 8,
-    "capacity": 26
-  },
-  {
-    "booking_id": "108book41305",
-    "date": "2026-12-14",
-    "time": "10:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jessica Caetano",
-    "location": "Zetland",
-    "remaining_spots": 19,
-    "capacity": 24
-  },
-  {
     "booking_id": "103book49579",
     "date": "2026-12-14",
     "time": "10:45 AM",
