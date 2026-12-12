@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book104227",
-    "date": "2026-12-14",
-    "time": "8:15 AM",
-    "name": "Hot Mat",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
     "booking_id": "104book34714",
     "date": "2026-12-14",
     "time": "8:30 AM",
@@ -766,7 +755,7 @@
     "class_type": "Reformer Series",
     "instructor": "Mily Ochoa",
     "location": "North Sydney",
-    "remaining_spots": 14,
+    "remaining_spots": 13,
     "capacity": 24
   },
   {
