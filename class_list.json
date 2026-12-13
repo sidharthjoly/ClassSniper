@@ -1,49 +1,5 @@
 [
   {
-    "booking_id": "107book123463",
-    "date": "2026-12-15",
-    "time": "5:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 4,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book71433",
-    "date": "2026-12-15",
-    "time": "5:30 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Frances Lee",
-    "location": "North Sydney",
-    "remaining_spots": 37,
-    "capacity": 40
-  },
-  {
-    "booking_id": "108book35457",
-    "date": "2026-12-15",
-    "time": "5:30 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
-    "location": "Zetland",
-    "remaining_spots": 2,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book35754",
-    "date": "2026-12-15",
-    "time": "5:30 AM",
-    "name": "Race Pace | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Flyn Woodward",
-    "location": "Zetland",
-    "remaining_spots": 5,
-    "capacity": 15
-  },
-  {
     "booking_id": "106book40119",
     "date": "2026-12-15",
     "time": "5:45 AM",
@@ -1998,7 +1954,7 @@
     "class_type": "S&C Series",
     "instructor": "Jack Bowen",
     "location": "Newtown",
-    "remaining_spots": 24,
+    "remaining_spots": 23,
     "capacity": 28
   },
   {
@@ -2933,7 +2889,7 @@
     "class_type": "S&C Series",
     "instructor": "Enif Alvarez",
     "location": "Newtown",
-    "remaining_spots": 16,
+    "remaining_spots": 15,
     "capacity": 28
   },
   {
@@ -3571,7 +3527,7 @@
     "class_type": "Reformer Series",
     "instructor": "Bethany Rumore",
     "location": "Haymarket",
-    "remaining_spots": 14,
+    "remaining_spots": 13,
     "capacity": 24
   },
   {
