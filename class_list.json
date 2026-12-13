@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "103book53579",
-    "date": "2026-12-15",
-    "time": "10:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Ivan Barrios",
-    "location": "Marrickville",
-    "remaining_spots": 15,
-    "capacity": 15
-  },
-  {
-    "booking_id": "108book39874",
-    "date": "2026-12-15",
-    "time": "10:45 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Franzmann",
-    "location": "Zetland",
-    "remaining_spots": 20,
-    "capacity": 24
-  },
-  {
     "booking_id": "103book95477",
     "date": "2026-12-15",
     "time": "11:00 AM",
