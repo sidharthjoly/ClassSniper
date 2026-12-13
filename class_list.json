@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "103book49840",
-    "date": "2026-12-15",
-    "time": "10:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "Marrickville",
-    "remaining_spots": 14,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book53579",
     "date": "2026-12-15",
     "time": "10:45 AM",
