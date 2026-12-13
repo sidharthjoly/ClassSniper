@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book39960",
-    "date": "2026-12-15",
-    "time": "11:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Franzmann",
-    "location": "Zetland",
-    "remaining_spots": 21,
-    "capacity": 24
-  },
-  {
     "booking_id": "105book38469",
     "date": "2026-12-15",
     "time": "12:00 PM",
@@ -4231,7 +4220,7 @@
     "class_type": "Reformer Series",
     "instructor": "Vanessa Liu",
     "location": "Zetland",
-    "remaining_spots": 24,
+    "remaining_spots": 23,
     "capacity": 24
   },
   {
