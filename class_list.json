@@ -1,115 +1,5 @@
 [
   {
-    "booking_id": "105book40319",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Haymarket",
-    "remaining_spots": 21,
-    "capacity": 38
-  },
-  {
-    "booking_id": "105book33183",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Marcus Parkin",
-    "location": "Haymarket",
-    "remaining_spots": 22,
-    "capacity": 30
-  },
-  {
-    "booking_id": "104book72047",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Newtown",
-    "remaining_spots": 13,
-    "capacity": 20
-  },
-  {
-    "booking_id": "107book104316",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book42281",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
-    "location": "North Sydney",
-    "remaining_spots": 26,
-    "capacity": 40
-  },
-  {
-    "booking_id": "101book65845",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Elaina Lentini",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book102321",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
-    "booking_id": "108book1500",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Aaron Fiveash",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 25
-  },
-  {
-    "booking_id": "108book11572",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sienna Lopez",
-    "location": "Zetland",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book12521",
-    "date": "2026-12-16",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Elizabeth Chun",
-    "location": "Zetland",
-    "remaining_spots": 14,
-    "capacity": 24
-  },
-  {
     "booking_id": "107book51137",
     "date": "2026-12-16",
     "time": "7:40 AM",
@@ -579,8 +469,8 @@
     "class_type": "Spin Series",
     "instructor": "Tasharni Jamieson",
     "location": "Haymarket",
-    "remaining_spots": 25,
-    "capacity": 35
+    "remaining_spots": 24,
+    "capacity": 34
   },
   {
     "booking_id": "103book56494",
@@ -1393,8 +1283,8 @@
     "class_type": "Spin Series",
     "instructor": "David Mitchell",
     "location": "Haymarket",
-    "remaining_spots": 15,
-    "capacity": 35
+    "remaining_spots": 14,
+    "capacity": 34
   },
   {
     "booking_id": "103book56103",
@@ -1558,8 +1448,8 @@
     "class_type": "Spin Series",
     "instructor": "Mark Brinker",
     "location": "North Sydney",
-    "remaining_spots": 7,
-    "capacity": 40
+    "remaining_spots": 6,
+    "capacity": 39
   },
   {
     "booking_id": "107book105006",
@@ -1723,8 +1613,8 @@
     "class_type": "Spin Series",
     "instructor": "David Mitchell",
     "location": "Haymarket",
-    "remaining_spots": 9,
-    "capacity": 35
+    "remaining_spots": 8,
+    "capacity": 34
   },
   {
     "booking_id": "103book52341",
@@ -1899,8 +1789,8 @@
     "class_type": "Spin Series",
     "instructor": "Mark Brinker",
     "location": "North Sydney",
-    "remaining_spots": 13,
-    "capacity": 40
+    "remaining_spots": 12,
+    "capacity": 39
   },
   {
     "booking_id": "108book13330",
@@ -2009,8 +1899,8 @@
     "class_type": "Spin Series",
     "instructor": "Benjamin Young",
     "location": "Haymarket",
-    "remaining_spots": 22,
-    "capacity": 35
+    "remaining_spots": 21,
+    "capacity": 34
   },
   {
     "booking_id": "107book49644",
@@ -2141,8 +2031,8 @@
     "class_type": "Spin Series",
     "instructor": "Alexandra Doddridge",
     "location": "North Sydney",
-    "remaining_spots": 37,
-    "capacity": 40
+    "remaining_spots": 36,
+    "capacity": 39
   },
   {
     "booking_id": "107book123464",
@@ -2438,8 +2328,8 @@
     "class_type": "Spin Series",
     "instructor": "Alexandra Doddridge",
     "location": "North Sydney",
-    "remaining_spots": 33,
-    "capacity": 40
+    "remaining_spots": 32,
+    "capacity": 39
   },
   {
     "booking_id": "101book67569",
@@ -3957,7 +3847,7 @@
     "instructor": "Jonathon Balzanelli",
     "location": "Haymarket",
     "remaining_spots": 0,
-    "capacity": 35
+    "capacity": 34
   },
   {
     "booking_id": "103book67093",
@@ -4099,8 +3989,8 @@
     "class_type": "Spin Series",
     "instructor": "Lily Jones",
     "location": "North Sydney",
-    "remaining_spots": 38,
-    "capacity": 40
+    "remaining_spots": 37,
+    "capacity": 39
   },
   {
     "booking_id": "107book105931",
@@ -4287,7 +4177,7 @@
     "instructor": "Jonathon Balzanelli",
     "location": "Haymarket",
     "remaining_spots": 0,
-    "capacity": 35
+    "capacity": 34
   },
   {
     "booking_id": "107book65584",
@@ -4418,8 +4308,8 @@
     "class_type": "Spin Series",
     "instructor": "Lily Jones",
     "location": "North Sydney",
-    "remaining_spots": 35,
-    "capacity": 40
+    "remaining_spots": 34,
+    "capacity": 39
   },
   {
     "booking_id": "101book69849",
@@ -5144,8 +5034,8 @@
     "class_type": "Spin Series",
     "instructor": "Tasharni Jamieson",
     "location": "Haymarket",
-    "remaining_spots": 35,
-    "capacity": 35
+    "remaining_spots": 34,
+    "capacity": 34
   },
   {
     "booking_id": "103book74528",
@@ -5265,8 +5155,8 @@
     "class_type": "Spin Series",
     "instructor": "Grace Clark",
     "location": "North Sydney",
-    "remaining_spots": 35,
-    "capacity": 35
+    "remaining_spots": 39,
+    "capacity": 39
   },
   {
     "booking_id": "107book106751",
@@ -5441,8 +5331,8 @@
     "class_type": "Spin Series",
     "instructor": "Tasharni Jamieson",
     "location": "Haymarket",
-    "remaining_spots": 35,
-    "capacity": 35
+    "remaining_spots": 34,
+    "capacity": 34
   },
   {
     "booking_id": "103book74629",
