@@ -1,104 +1,5 @@
 [
   {
-    "booking_id": "105book31875",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
-    "location": "Haymarket",
-    "remaining_spots": 19,
-    "capacity": 35
-  },
-  {
-    "booking_id": "106book39168",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Luke Lavender",
-    "location": "Merrylands",
-    "remaining_spots": 27,
-    "capacity": 30
-  },
-  {
-    "booking_id": "104book74678",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Sunil Tailor",
-    "location": "Newtown",
-    "remaining_spots": 16,
-    "capacity": 23
-  },
-  {
-    "booking_id": "107book110639",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book41790",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "The Zone",
-    "class_type": "Spin Series",
-    "instructor": "Hayley van Stom",
-    "location": "North Sydney",
-    "remaining_spots": 33,
-    "capacity": 40
-  },
-  {
-    "booking_id": "101book63503",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kate Vose",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
-    "booking_id": "108book12059",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Reformer: Athletic",
-    "class_type": "Reformer Series",
-    "instructor": "Vanessa Liu",
-    "location": "Zetland",
-    "remaining_spots": 18,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book16828",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Yoga: Yin & Calm",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Zetland",
-    "remaining_spots": 26,
-    "capacity": 36
-  },
-  {
-    "booking_id": "108book5574",
-    "date": "2026-12-15",
-    "time": "6:30 PM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "Zetland",
-    "remaining_spots": 7,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book102224",
     "date": "2026-12-15",
     "time": "6:35 PM",
@@ -282,7 +183,7 @@
     "class_type": "S&C Series",
     "instructor": "Jose Da Rocha",
     "location": "Zetland",
-    "remaining_spots": 12,
+    "remaining_spots": 11,
     "capacity": 24
   },
   {
@@ -513,7 +414,7 @@
     "class_type": "Mat Series",
     "instructor": "Hanna Sadek",
     "location": "Merrylands",
-    "remaining_spots": 18,
+    "remaining_spots": 17,
     "capacity": 34
   },
   {
@@ -1943,7 +1844,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Eisha Liyanage",
     "location": "North Sydney",
-    "remaining_spots": 3,
+    "remaining_spots": 2,
     "capacity": 30
   },
   {
@@ -2592,7 +2493,7 @@
     "class_type": "Spin Series",
     "instructor": "Mark Brinker",
     "location": "North Sydney",
-    "remaining_spots": 16,
+    "remaining_spots": 15,
     "capacity": 40
   },
   {
@@ -3483,7 +3384,7 @@
     "class_type": "Reformer Series",
     "instructor": "Mily Ochoa",
     "location": "Surry Hills",
-    "remaining_spots": 5,
+    "remaining_spots": 4,
     "capacity": 18
   },
   {
@@ -3967,7 +3868,7 @@
     "class_type": "Reformer Series",
     "instructor": "Sara Craighead",
     "location": "North Sydney",
-    "remaining_spots": 16,
+    "remaining_spots": 15,
     "capacity": 24
   },
   {
@@ -4033,8 +3934,8 @@
     "class_type": "Creche",
     "instructor": "Georgia Dame",
     "location": "Merrylands",
-    "remaining_spots": 3,
-    "capacity": 4
+    "remaining_spots": 2,
+    "capacity": 3
   },
   {
     "booking_id": "106book89808",
@@ -4044,8 +3945,8 @@
     "class_type": "Creche",
     "instructor": "Chloe Burns",
     "location": "Merrylands",
-    "remaining_spots": 2,
-    "capacity": 8
+    "remaining_spots": 0,
+    "capacity": 6
   },
   {
     "booking_id": "104book39070",
@@ -4198,8 +4099,8 @@
     "class_type": "Creche",
     "instructor": "Georgia Dame",
     "location": "Merrylands",
-    "remaining_spots": 4,
-    "capacity": 4
+    "remaining_spots": 3,
+    "capacity": 3
   },
   {
     "booking_id": "106book89970",
@@ -4209,8 +4110,8 @@
     "class_type": "Creche",
     "instructor": "Chloe Burns",
     "location": "Merrylands",
-    "remaining_spots": 4,
-    "capacity": 8
+    "remaining_spots": 0,
+    "capacity": 4
   },
   {
     "booking_id": "104book39330",
@@ -4319,8 +4220,8 @@
     "class_type": "Creche",
     "instructor": "Georgia Dame",
     "location": "Merrylands",
-    "remaining_spots": 4,
-    "capacity": 4
+    "remaining_spots": 3,
+    "capacity": 3
   },
   {
     "booking_id": "106book89452",
@@ -4330,8 +4231,8 @@
     "class_type": "Creche",
     "instructor": "Chloe Burns",
     "location": "Merrylands",
-    "remaining_spots": 8,
-    "capacity": 8
+    "remaining_spots": 6,
+    "capacity": 6
   },
   {
     "booking_id": "104book39122",
@@ -4484,8 +4385,8 @@
     "class_type": "Creche",
     "instructor": "Chloe Burns",
     "location": "Merrylands",
-    "remaining_spots": 8,
-    "capacity": 8
+    "remaining_spots": 4,
+    "capacity": 4
   },
   {
     "booking_id": "106book90261",
@@ -4495,8 +4396,8 @@
     "class_type": "Creche",
     "instructor": "Georgia Dame",
     "location": "Merrylands",
-    "remaining_spots": 4,
-    "capacity": 4
+    "remaining_spots": 3,
+    "capacity": 3
   },
   {
     "booking_id": "104book39278",
