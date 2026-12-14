@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "107book51137",
-    "date": "2026-12-16",
-    "time": "7:40 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Taniesha Walker",
-    "location": "North Sydney",
-    "remaining_spots": 9,
-    "capacity": 30
-  },
-  {
     "booking_id": "105book63472",
     "date": "2026-12-16",
     "time": "8:00 AM",
@@ -656,7 +645,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jaclyn Bogdanovic",
     "location": "Surry Hills",
-    "remaining_spots": 6,
+    "remaining_spots": 5,
     "capacity": 18
   },
   {
