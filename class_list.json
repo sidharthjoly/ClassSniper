@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book103565",
-    "date": "2026-12-16",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 4,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book73379",
     "date": "2026-12-16",
     "time": "4:00 PM",
@@ -4407,7 +4396,7 @@
     "class_type": "Barre Series",
     "instructor": "Michael Roache",
     "location": "Marrickville",
-    "remaining_spots": 15,
+    "remaining_spots": 14,
     "capacity": 20
   },
   {
