@@ -1,104 +1,5 @@
 [
   {
-    "booking_id": "105book38361",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Karol Karg",
-    "location": "Haymarket",
-    "remaining_spots": 0,
-    "capacity": 32
-  },
-  {
-    "booking_id": "105book66508",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Haymarket",
-    "remaining_spots": 22,
-    "capacity": 38
-  },
-  {
-    "booking_id": "103book52183",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Barre Signature",
-    "class_type": "Barre Series",
-    "instructor": "Michael Roache",
-    "location": "Marrickville",
-    "remaining_spots": 0,
-    "capacity": 20
-  },
-  {
-    "booking_id": "103book63765",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Nick Gross",
-    "location": "Marrickville",
-    "remaining_spots": 30,
-    "capacity": 36
-  },
-  {
-    "booking_id": "106book64470",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Legacy",
-    "class_type": "Fight Series",
-    "instructor": "Bridget Surdich",
-    "location": "Merrylands",
-    "remaining_spots": 27,
-    "capacity": 31
-  },
-  {
-    "booking_id": "104book50664",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Jaclyn Bogdanovic",
-    "location": "Newtown",
-    "remaining_spots": 0,
-    "capacity": 20
-  },
-  {
-    "booking_id": "107book62283",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 15,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book50206",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennia Klimenkova",
-    "location": "North Sydney",
-    "remaining_spots": 10,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book11225",
-    "date": "2026-12-15",
-    "time": "5:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Aly Turska",
-    "location": "Zetland",
-    "remaining_spots": 10,
-    "capacity": 24
-  },
-  {
     "booking_id": "105book79093",
     "date": "2026-12-15",
     "time": "5:15 PM",
@@ -203,7 +104,7 @@
     "time": "5:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
+    "instructor": "Sean Grosvenor",
     "location": "Haymarket",
     "remaining_spots": 17,
     "capacity": 35
@@ -304,7 +205,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Jonathon Balzanelli",
     "location": "Zetland",
-    "remaining_spots": 11,
+    "remaining_spots": 10,
     "capacity": 30
   },
   {
@@ -555,7 +456,7 @@
     "time": "6:30 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
+    "instructor": "Sean Grosvenor",
     "location": "Haymarket",
     "remaining_spots": 20,
     "capacity": 35
@@ -1448,7 +1349,7 @@
     "class_type": "Reformer Series",
     "instructor": "Shaylen Griffith",
     "location": "Newtown",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 20
   },
   {
@@ -1998,7 +1899,7 @@
     "class_type": "Reformer Series",
     "instructor": "Isabelle Ward",
     "location": "Surry Hills",
-    "remaining_spots": 3,
+    "remaining_spots": 4,
     "capacity": 18
   },
   {
@@ -2845,7 +2746,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jessica Caetano",
     "location": "North Sydney",
-    "remaining_spots": 2,
+    "remaining_spots": 1,
     "capacity": 24
   },
   {
@@ -3142,7 +3043,7 @@
     "class_type": "Spin Series",
     "instructor": "Mark Brinker",
     "location": "North Sydney",
-    "remaining_spots": 18,
+    "remaining_spots": 17,
     "capacity": 40
   },
   {
@@ -3252,7 +3153,7 @@
     "class_type": "Reformer Series",
     "instructor": "Robynne Henry",
     "location": "Newtown",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 20
   },
   {
@@ -3263,7 +3164,7 @@
     "class_type": "Mat Series",
     "instructor": "Michael Roache",
     "location": "Newtown",
-    "remaining_spots": 8,
+    "remaining_spots": 7,
     "capacity": 23
   },
   {
@@ -3879,7 +3780,7 @@
     "class_type": "Mat Series",
     "instructor": "Simon Corfield",
     "location": "North Sydney",
-    "remaining_spots": 13,
+    "remaining_spots": 12,
     "capacity": 30
   },
   {
@@ -3943,7 +3844,7 @@
     "time": "6:15 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
+    "instructor": "Jonathon Balzanelli",
     "location": "North Sydney",
     "remaining_spots": 0,
     "capacity": 30
@@ -3978,7 +3879,7 @@
     "class_type": "Apex Series",
     "instructor": "Stephanie Conlin",
     "location": "Zetland",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 15
   },
   {
@@ -4240,7 +4141,7 @@
     "time": "7:15 AM",
     "name": "Lower Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
+    "instructor": "Jonathon Balzanelli",
     "location": "North Sydney",
     "remaining_spots": 0,
     "capacity": 30
@@ -4471,7 +4372,7 @@
     "time": "8:15 AM",
     "name": "Lower Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
+    "instructor": "Jonathon Balzanelli",
     "location": "North Sydney",
     "remaining_spots": 18,
     "capacity": 30
@@ -4891,7 +4792,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jaclyn Bogdanovic",
     "location": "Newtown",
-    "remaining_spots": 20,
+    "remaining_spots": 19,
     "capacity": 20
   },
   {
