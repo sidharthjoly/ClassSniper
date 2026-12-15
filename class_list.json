@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "106book43990",
-    "date": "2026-12-17",
-    "time": "10:15 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Charbel Tasipale",
-    "location": "Merrylands",
-    "remaining_spots": 32,
-    "capacity": 33
-  },
-  {
-    "booking_id": "101book113802",
-    "date": "2026-12-17",
-    "time": "10:15 AM",
-    "name": "Hot Mat",
-    "class_type": "Mat Series",
-    "instructor": "Bettina Simbuerger",
-    "location": "Surry Hills",
-    "remaining_spots": 12,
-    "capacity": 36
-  },
-  {
     "booking_id": "104book38539",
     "date": "2026-12-17",
     "time": "10:30 AM",
