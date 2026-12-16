@@ -1,71 +1,5 @@
 [
   {
-    "booking_id": "105book42908",
-    "date": "2026-12-17",
-    "time": "7:00 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "Haymarket",
-    "remaining_spots": 15,
-    "capacity": 32
-  },
-  {
-    "booking_id": "103book98050",
-    "date": "2026-12-17",
-    "time": "7:00 PM",
-    "name": "Yoga: Yin & Calm",
-    "class_type": "Yoga Series",
-    "instructor": "Bethany Rumore",
-    "location": "Marrickville",
-    "remaining_spots": 30,
-    "capacity": 36
-  },
-  {
-    "booking_id": "106book77453",
-    "date": "2026-12-17",
-    "time": "7:00 PM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Luke Lavender",
-    "location": "Merrylands",
-    "remaining_spots": 28,
-    "capacity": 33
-  },
-  {
-    "booking_id": "104book38966",
-    "date": "2026-12-17",
-    "time": "7:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Simon Corfield",
-    "location": "Newtown",
-    "remaining_spots": 8,
-    "capacity": 20
-  },
-  {
-    "booking_id": "107book63542",
-    "date": "2026-12-17",
-    "time": "7:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "North Sydney",
-    "remaining_spots": 20,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book23409",
-    "date": "2026-12-17",
-    "time": "7:00 PM",
-    "name": "Race Pace | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "James Wood",
-    "location": "Zetland",
-    "remaining_spots": 12,
-    "capacity": 15
-  },
-  {
     "booking_id": "107book66059",
     "date": "2026-12-17",
     "time": "7:15 PM",
@@ -2768,7 +2702,7 @@
     "class_type": "Yoga Series",
     "instructor": "Irene Dang",
     "location": "North Sydney",
-    "remaining_spots": 21,
+    "remaining_spots": 20,
     "capacity": 30
   },
   {
@@ -3164,7 +3098,7 @@
     "class_type": "Creche",
     "instructor": "Casey Taylor",
     "location": "Marrickville",
-    "remaining_spots": 8,
+    "remaining_spots": 7,
     "capacity": 8
   },
   {
@@ -3175,7 +3109,7 @@
     "class_type": "Reformer Series",
     "instructor": "Robynne Henry",
     "location": "Marrickville",
-    "remaining_spots": 3,
+    "remaining_spots": 2,
     "capacity": 15
   },
   {
@@ -3186,7 +3120,7 @@
     "class_type": "Fight Series",
     "instructor": "John Purnell",
     "location": "Marrickville",
-    "remaining_spots": 22,
+    "remaining_spots": 21,
     "capacity": 24
   },
   {
@@ -3362,7 +3296,7 @@
     "class_type": "Reformer Series",
     "instructor": "Bethany Rumore",
     "location": "Marrickville",
-    "remaining_spots": 15,
+    "remaining_spots": 12,
     "capacity": 15
   },
   {
