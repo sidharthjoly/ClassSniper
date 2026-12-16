@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "103book58332",
-    "date": "2026-12-18",
-    "time": "4:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jovana Subotic",
-    "location": "Marrickville",
-    "remaining_spots": 9,
-    "capacity": 15
-  },
-  {
-    "booking_id": "101book97689",
-    "date": "2026-12-18",
-    "time": "4:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 25,
-    "capacity": 36
-  },
-  {
-    "booking_id": "108book7729",
-    "date": "2026-12-18",
-    "time": "4:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "Zetland",
-    "remaining_spots": 24,
-    "capacity": 30
-  },
-  {
     "booking_id": "107book107396",
     "date": "2026-12-18",
     "time": "4:30 PM",
@@ -106,7 +73,7 @@
     "class_type": "Mat Series",
     "instructor": "Anton Anton",
     "location": "Marrickville",
-    "remaining_spots": 29,
+    "remaining_spots": 28,
     "capacity": 36
   },
   {
