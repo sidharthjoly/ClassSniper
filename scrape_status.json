@@ -1,17 +1,14 @@
 {
   "result": "refused",
-  "detail": "Refusing to overwrite class_list.json: scraped only 273 classes against 949 already on file. Keeping the old list \u2014 check whether the sessions API changed shape or a fetch half-failed.",
-  "scraped_at": "2026-12-17T08:16:20.069808+11:00",
-  "class_count": 273,
+  "detail": "Refusing to overwrite class_list.json: scraped only 405 classes against 949 already on file. Keeping the old list \u2014 check whether the sessions API changed shape or a fetch half-failed.",
+  "scraped_at": "2026-12-17T08:17:23.626706+11:00",
+  "class_count": 405,
   "centers_total": 10,
   "centers_failed": [
     "Rockdale",
     "Newtown",
-    "Bunker",
     "Marrickville",
-    "Haymarket",
     "Surry Hills",
-    "Chatswood",
     "North Sydney"
   ],
   "contract_breaks": {},
