@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book98759",
-    "date": "2026-12-18",
-    "time": "6:40 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 7,
-    "capacity": 20
-  },
-  {
     "booking_id": "103book60813",
     "date": "2026-12-18",
     "time": "7:00 PM",
@@ -766,7 +755,7 @@
     "class_type": "Yoga Series",
     "instructor": "Luka Cubrilo",
     "location": "Surry Hills",
-    "remaining_spots": 3,
+    "remaining_spots": 2,
     "capacity": 36
   },
   {
