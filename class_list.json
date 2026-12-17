@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "105book63987",
-    "date": "2026-12-19",
-    "time": "9:30 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "Haymarket",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book111515",
-    "date": "2026-12-19",
-    "time": "9:30 AM",
-    "name": "Surge",
-    "class_type": "Spin Series",
-    "instructor": "Eisha Liyanage",
-    "location": "North Sydney",
-    "remaining_spots": 31,
-    "capacity": 39
-  },
-  {
-    "booking_id": "101book95144",
-    "date": "2026-12-19",
-    "time": "9:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Monica Faundez",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 20
-  },
-  {
     "booking_id": "105book75687",
     "date": "2026-12-19",
     "time": "10:00 AM",
