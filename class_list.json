@@ -513,7 +513,7 @@
     "class_type": "S&C Series",
     "instructor": "Inge Schmidt",
     "location": "Marrickville",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 26
   },
   {
@@ -2002,17 +2002,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "108book35239",
-    "date": "2026-12-21",
-    "time": "5:30 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Aaron Fiveash",
-    "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
-  },
-  {
     "booking_id": "106book38591",
     "date": "2026-12-21",
     "time": "5:45 AM",
@@ -2250,17 +2239,6 @@
     "name": "Reformer: Strong",
     "class_type": "Reformer Series",
     "instructor": "Simon Corfield",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
-    "booking_id": "101book61219",
-    "date": "2026-12-21",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -2563,17 +2541,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book61009",
-    "date": "2026-12-21",
-    "time": "7:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
-  },
-  {
     "booking_id": "108book8747",
     "date": "2026-12-21",
     "time": "7:30 AM",
@@ -2761,15 +2728,15 @@
     "capacity": 18
   },
   {
-    "booking_id": "101book59848",
+    "booking_id": "108book47125",
     "date": "2026-12-21",
     "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 18,
-    "capacity": 18
+    "name": "Lower Force",
+    "class_type": "S&C Series",
+    "instructor": "Aaron Fiveash",
+    "location": "Zetland",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "105book37330",
@@ -6237,17 +6204,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "108book37306",
-    "date": "2026-12-23",
-    "time": "5:30 AM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Aaron Fiveash",
-    "location": "Zetland",
-    "remaining_spots": 25,
-    "capacity": 25
-  },
-  {
     "booking_id": "106book43260",
     "date": "2026-12-23",
     "time": "5:45 AM",
@@ -6528,7 +6484,7 @@
     "time": "6:45 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
+    "instructor": "Monica Faundez",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -6781,7 +6737,7 @@
     "time": "7:30 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
+    "instructor": "Monica Faundez",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -6851,6 +6807,17 @@
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
+  },
+  {
+    "booking_id": "104book76103",
+    "date": "2026-12-23",
+    "time": "8:00 AM",
+    "name": "Gunshow",
+    "class_type": "S&C Series",
+    "instructor": "Enif Alvarez",
+    "location": "Newtown",
+    "remaining_spots": 28,
+    "capacity": 28
   },
   {
     "booking_id": "104book67614",
@@ -6924,7 +6891,7 @@
     "time": "8:15 AM",
     "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
+    "instructor": "Monica Faundez",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -6974,6 +6941,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "108book37306",
+    "date": "2026-12-23",
+    "time": "8:30 AM",
+    "name": "Upper Force",
+    "class_type": "S&C Series",
+    "instructor": "Aaron Fiveash",
+    "location": "Zetland",
+    "remaining_spots": 25,
+    "capacity": 25
+  },
+  {
     "booking_id": "105book63578",
     "date": "2026-12-23",
     "time": "9:00 AM",
@@ -6990,7 +6968,7 @@
     "time": "9:00 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
+    "instructor": "Monica Faundez",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -8222,7 +8200,7 @@
     "time": "5:30 AM",
     "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
+    "instructor": "Monica Faundez",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -8519,7 +8497,7 @@
     "time": "6:30 AM",
     "name": "Reformer: Athletic",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
+    "instructor": "Monica Faundez",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -8849,7 +8827,7 @@
     "time": "7:30 AM",
     "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
-    "instructor": "Isabelle Ward",
+    "instructor": "Monica Faundez",
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
@@ -9724,17 +9702,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "101book96489",
-    "date": "2026-12-27",
-    "time": "10:00 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "108book184",
     "date": "2026-12-27",
     "time": "10:00 AM",
@@ -9812,17 +9779,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "101book96550",
-    "date": "2026-12-27",
-    "time": "11:00 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
-  },
-  {
     "booking_id": "103book66090",
     "date": "2026-12-27",
     "time": "11:30 AM",
@@ -9854,17 +9810,6 @@
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "101book96630",
-    "date": "2026-12-27",
-    "time": "12:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Janet Lapprathana",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 20
   },
   {
     "booking_id": "101book98833",
