@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book95721",
-    "date": "2026-12-19",
-    "time": "12:15 PM",
-    "name": "Hot Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 14,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book46238",
     "date": "2026-12-19",
     "time": "12:30 PM",
@@ -953,7 +942,7 @@
     "class_type": "Reformer Series",
     "instructor": "Monica Faundez",
     "location": "Marrickville",
-    "remaining_spots": 15,
+    "remaining_spots": 12,
     "capacity": 15
   },
   {
@@ -964,7 +953,7 @@
     "class_type": "Mat Series",
     "instructor": "Eleni Vlahos",
     "location": "Marrickville",
-    "remaining_spots": 20,
+    "remaining_spots": 17,
     "capacity": 20
   },
   {
