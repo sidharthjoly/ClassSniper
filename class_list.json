@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "107book55422",
-    "date": "2026-12-19",
-    "time": "5:00 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Katie Jay",
-    "location": "North Sydney",
-    "remaining_spots": 13,
-    "capacity": 30
-  },
-  {
     "booking_id": "106book65484",
     "date": "2026-12-20",
     "time": "7:00 AM",
@@ -1272,7 +1261,7 @@
     "class_type": "Reformer Series",
     "instructor": "Eleni Vlahos",
     "location": "Marrickville",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 15
   },
   {
