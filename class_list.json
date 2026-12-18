@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "104book44011",
-    "date": "2026-12-20",
-    "time": "2:30 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Ivan Iglesias Garcia",
-    "location": "Newtown",
-    "remaining_spots": 13,
-    "capacity": 23
-  },
-  {
     "booking_id": "105book47259",
     "date": "2026-12-20",
     "time": "3:00 PM",
@@ -1591,7 +1580,7 @@
     "class_type": "S&C Series",
     "instructor": "Jose Da Rocha",
     "location": "Newtown",
-    "remaining_spots": 23,
+    "remaining_spots": 22,
     "capacity": 28
   },
   {
@@ -2889,7 +2878,7 @@
     "class_type": "Reformer Series",
     "instructor": "Monica Faundez",
     "location": "North Sydney",
-    "remaining_spots": 24,
+    "remaining_spots": 23,
     "capacity": 24
   },
   {
