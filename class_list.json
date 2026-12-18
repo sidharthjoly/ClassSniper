@@ -2706,6 +2706,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "106book94773",
+    "date": "2026-12-22",
+    "time": "5:15 AM",
+    "name": "Athletica",
+    "class_type": "S&C Series",
+    "instructor": "Paulo Lole",
+    "location": "Merrylands",
+    "remaining_spots": 30,
+    "capacity": 30
+  },
+  {
     "booking_id": "108book35458",
     "date": "2026-12-22",
     "time": "5:30 AM",
@@ -6470,7 +6481,7 @@
   {
     "booking_id": "105book76696",
     "date": "2026-12-23",
-    "time": "6:05 PM",
+    "time": "6:15 PM",
     "name": "Themed Cycle | Christmas Special",
     "class_type": "Events",
     "instructor": "Elizabeth Chun, Tasharni Jamieson",
@@ -9806,7 +9817,7 @@
     "time": "5:15 PM",
     "name": "Badass",
     "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
+    "instructor": "Kristen Marconi",
     "location": "Surry Hills",
     "remaining_spots": 26,
     "capacity": 26
@@ -10092,7 +10103,7 @@
     "time": "6:15 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
+    "instructor": "Kristen Marconi",
     "location": "Surry Hills",
     "remaining_spots": 26,
     "capacity": 26
@@ -10334,7 +10345,7 @@
     "time": "7:15 PM",
     "name": "Athletica",
     "class_type": "S&C Series",
-    "instructor": "Sean Grosvenor",
+    "instructor": "Kristen Marconi",
     "location": "Surry Hills",
     "remaining_spots": 26,
     "capacity": 26
