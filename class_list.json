@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book42083",
-    "date": "2026-12-20",
-    "time": "7:30 AM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Colleen Antony",
-    "location": "Zetland",
-    "remaining_spots": 14,
-    "capacity": 30
-  },
-  {
     "booking_id": "104book65535",
     "date": "2026-12-20",
     "time": "8:00 AM",
@@ -183,7 +172,7 @@
     "class_type": "Spin Series",
     "instructor": "Lily Jones",
     "location": "Haymarket",
-    "remaining_spots": 14,
+    "remaining_spots": 13,
     "capacity": 34
   },
   {
