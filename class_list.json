@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book35034",
-    "date": "2026-12-20",
-    "time": "4:45 PM",
-    "name": "Yoga: Origins",
-    "class_type": "Yoga Series",
-    "instructor": "Sunil Tailor",
-    "location": "Zetland",
-    "remaining_spots": 13,
-    "capacity": 36
-  },
-  {
     "booking_id": "108book34926",
     "date": "2026-12-20",
     "time": "6:00 PM",
@@ -216,7 +205,7 @@
     "class_type": "Apex Series",
     "instructor": "James Wood",
     "location": "Zetland",
-    "remaining_spots": 22,
+    "remaining_spots": 21,
     "capacity": 30
   },
   {
