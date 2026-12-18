@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book95983",
-    "date": "2026-12-20",
-    "time": "8:45 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Laila Nawsheen",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
     "booking_id": "104book65704",
     "date": "2026-12-20",
     "time": "9:00 AM",
