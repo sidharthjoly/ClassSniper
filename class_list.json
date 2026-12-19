@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "103book49580",
-    "date": "2026-12-21",
-    "time": "10:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Bethany Rumore",
-    "location": "Marrickville",
-    "remaining_spots": 0,
-    "capacity": 15
-  },
-  {
-    "booking_id": "108book8834",
-    "date": "2026-12-21",
-    "time": "10:45 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Aly Turska",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 24
-  },
-  {
     "booking_id": "106book94262",
     "date": "2026-12-21",
     "time": "11:00 AM",
