@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "103book50952",
-    "date": "2026-12-21",
-    "time": "9:30 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Alek Leyland",
-    "location": "Marrickville",
-    "remaining_spots": 23,
-    "capacity": 26
-  },
-  {
-    "booking_id": "108book4361",
-    "date": "2026-12-21",
-    "time": "9:30 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "Zetland",
-    "remaining_spots": 5,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book9041",
     "date": "2026-12-21",
     "time": "9:45 AM",
