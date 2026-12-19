@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "101book122010",
-    "date": "2026-12-21",
-    "time": "9:15 AM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
-    "booking_id": "108book21455",
-    "date": "2026-12-21",
-    "time": "9:15 AM",
-    "name": "Heartbreak | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "James Wood",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 15
-  },
-  {
     "booking_id": "103book50952",
     "date": "2026-12-21",
     "time": "9:30 AM",
