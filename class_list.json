@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "101book105290",
-    "date": "2026-12-22",
-    "time": "11:15 AM",
-    "name": "Hot Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "Surry Hills",
-    "remaining_spots": 20,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book102041",
-    "date": "2026-12-22",
-    "time": "11:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book53898",
     "date": "2026-12-22",
     "time": "11:30 AM",
