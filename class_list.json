@@ -2680,7 +2680,7 @@
     "class_type": "Apex Series",
     "instructor": "Stephanie Conlin",
     "location": "Zetland",
-    "remaining_spots": 22,
+    "remaining_spots": 21,
     "capacity": 30
   },
   {
@@ -2977,7 +2977,7 @@
     "class_type": "Reformer Series",
     "instructor": "Tamar Hirschberg",
     "location": "Zetland",
-    "remaining_spots": 19,
+    "remaining_spots": 18,
     "capacity": 24
   },
   {
@@ -3740,17 +3740,6 @@
     "capacity": 33
   },
   {
-    "booking_id": "104book33504",
-    "date": "2026-12-28",
-    "time": "6:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Enif Alvarez",
-    "location": "Newtown",
-    "remaining_spots": 32,
-    "capacity": 32
-  },
-  {
     "booking_id": "107book59610",
     "date": "2026-12-28",
     "time": "6:00 AM",
@@ -3804,17 +3793,6 @@
     "location": "Surry Hills",
     "remaining_spots": 26,
     "capacity": 26
-  },
-  {
-    "booking_id": "108book21357",
-    "date": "2026-12-28",
-    "time": "6:15 AM",
-    "name": "Sub60 | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book35674",
@@ -4070,17 +4048,6 @@
     "capacity": 26
   },
   {
-    "booking_id": "108book27818",
-    "date": "2026-12-28",
-    "time": "7:15 AM",
-    "name": "Race Pace | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 15
-  },
-  {
     "booking_id": "105book35725",
     "date": "2026-12-28",
     "time": "7:30 AM",
@@ -4235,17 +4202,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "108book25682",
-    "date": "2026-12-28",
-    "time": "8:00 AM",
-    "name": "Double Down | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "103book48853",
     "date": "2026-12-28",
     "time": "8:10 AM",
@@ -4376,17 +4332,6 @@
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "108book21456",
-    "date": "2026-12-28",
-    "time": "9:15 AM",
-    "name": "Heartbreak | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Jennifer Irvine",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 15
   },
   {
     "booking_id": "103book50953",
@@ -4851,17 +4796,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "106book37545",
-    "date": "2026-12-28",
-    "time": "5:00 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Luke Lavender",
-    "location": "Merrylands",
-    "remaining_spots": 33,
-    "capacity": 33
-  },
-  {
     "booking_id": "106book36066",
     "date": "2026-12-28",
     "time": "5:00 PM",
@@ -4961,17 +4895,6 @@
     "capacity": 26
   },
   {
-    "booking_id": "108book25254",
-    "date": "2026-12-28",
-    "time": "5:15 PM",
-    "name": "Double Down | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Laura Pailleux-Hanon",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book761",
     "date": "2026-12-28",
     "time": "5:15 PM",
@@ -4992,17 +4915,6 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "106book38905",
-    "date": "2026-12-28",
-    "time": "5:30 PM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Mary Mikhail",
-    "location": "Merrylands",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "104book70271",
@@ -5137,17 +5049,6 @@
     "capacity": 34
   },
   {
-    "booking_id": "106book37492",
-    "date": "2026-12-28",
-    "time": "6:00 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Luke Lavender",
-    "location": "Merrylands",
-    "remaining_spots": 33,
-    "capacity": 33
-  },
-  {
     "booking_id": "104book34089",
     "date": "2026-12-28",
     "time": "6:00 PM",
@@ -5258,17 +5159,6 @@
     "capacity": 25
   },
   {
-    "booking_id": "108book21381",
-    "date": "2026-12-28",
-    "time": "6:15 PM",
-    "name": "Race Pace | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Laura Pailleux-Hanon",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 15
-  },
-  {
     "booking_id": "103book50899",
     "date": "2026-12-28",
     "time": "6:30 PM",
@@ -5289,17 +5179,6 @@
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
-  },
-  {
-    "booking_id": "106book39011",
-    "date": "2026-12-28",
-    "time": "6:30 PM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Mary Mikhail",
-    "location": "Merrylands",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "107book102673",
@@ -5401,17 +5280,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "106book37963",
-    "date": "2026-12-28",
-    "time": "7:00 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Luke Lavender",
-    "location": "Merrylands",
-    "remaining_spots": 33,
-    "capacity": 33
-  },
-  {
     "booking_id": "106book66677",
     "date": "2026-12-28",
     "time": "7:00 PM",
@@ -5421,17 +5289,6 @@
     "location": "Merrylands",
     "remaining_spots": 34,
     "capacity": 34
-  },
-  {
-    "booking_id": "108book21886",
-    "date": "2026-12-28",
-    "time": "7:00 PM",
-    "name": "Sub60 | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Laura Pailleux-Hanon",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "107book116303",
@@ -6809,17 +6666,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "106book64472",
-    "date": "2026-12-29",
-    "time": "5:00 PM",
-    "name": "Legacy",
-    "class_type": "Fight Series",
-    "instructor": "Bridget Surdich",
-    "location": "Merrylands",
-    "remaining_spots": 31,
-    "capacity": 31
-  },
-  {
     "booking_id": "104book50666",
     "date": "2026-12-29",
     "time": "5:00 PM",
@@ -6873,17 +6719,6 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
-  },
-  {
-    "booking_id": "104book35562",
-    "date": "2026-12-29",
-    "time": "5:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Carlos Oliveira",
-    "location": "Newtown",
-    "remaining_spots": 28,
-    "capacity": 28
   },
   {
     "booking_id": "107book126327",
@@ -7106,17 +6941,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "106book83213",
-    "date": "2026-12-29",
-    "time": "6:00 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Bridget Surdich",
-    "location": "Merrylands",
-    "remaining_spots": 33,
-    "capacity": 33
-  },
-  {
     "booking_id": "106book54795",
     "date": "2026-12-29",
     "time": "6:00 PM",
@@ -7194,17 +7018,6 @@
     "capacity": 34
   },
   {
-    "booking_id": "104book35138",
-    "date": "2026-12-29",
-    "time": "6:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Carlos Oliveira",
-    "location": "Newtown",
-    "remaining_spots": 28,
-    "capacity": 28
-  },
-  {
     "booking_id": "107book126432",
     "date": "2026-12-29",
     "time": "6:15 PM",
@@ -7252,7 +7065,7 @@
     "booking_id": "107book41792",
     "date": "2026-12-29",
     "time": "6:30 PM",
-    "name": "The Zone",
+    "name": "Squad",
     "class_type": "Spin Series",
     "instructor": "Elizabeth Chun",
     "location": "North Sydney",
@@ -7357,17 +7170,6 @@
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
-  },
-  {
-    "booking_id": "106book83318",
-    "date": "2026-12-29",
-    "time": "7:00 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Bridget Surdich",
-    "location": "Merrylands",
-    "remaining_spots": 33,
-    "capacity": 33
   },
   {
     "booking_id": "104book36220",
@@ -8294,17 +8096,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "105book40684",
-    "date": "2026-12-30",
-    "time": "10:00 AM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "Haymarket",
-    "remaining_spots": 32,
-    "capacity": 32
-  },
-  {
     "booking_id": "103book55373",
     "date": "2026-12-30",
     "time": "10:00 AM",
@@ -8468,17 +8259,6 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
-  },
-  {
-    "booking_id": "105book40737",
-    "date": "2026-12-30",
-    "time": "12:00 PM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "Haymarket",
-    "remaining_spots": 32,
-    "capacity": 32
   },
   {
     "booking_id": "106book42695",
@@ -8858,7 +8638,7 @@
     "booking_id": "105book29202",
     "date": "2026-12-30",
     "time": "5:15 PM",
-    "name": "The Zone",
+    "name": "Squad",
     "class_type": "Spin Series",
     "instructor": "Elizabeth Chun",
     "location": "Haymarket",
@@ -9089,7 +8869,7 @@
     "booking_id": "105book48364",
     "date": "2026-12-30",
     "time": "6:15 PM",
-    "name": "The Zone.",
+    "name": "Squad",
     "class_type": "Spin Series",
     "instructor": "Elizabeth Chun",
     "location": "Haymarket",
@@ -9438,15 +9218,15 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book69484",
+    "booking_id": "101book123648",
     "date": "2026-12-31",
     "time": "6:15 AM",
-    "name": "Badass",
+    "name": "OUTSIDE THE BOX",
     "class_type": "S&C Series",
     "instructor": "Jose Da Rocha",
     "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
+    "remaining_spots": 35,
+    "capacity": 35
   },
   {
     "booking_id": "108book21991",
@@ -9469,17 +9249,6 @@
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
-  },
-  {
-    "booking_id": "107book42577",
-    "date": "2026-12-31",
-    "time": "6:30 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Alexandra Doddridge",
-    "location": "North Sydney",
-    "remaining_spots": 39,
-    "capacity": 39
   },
   {
     "booking_id": "107book105348",
@@ -9570,6 +9339,17 @@
     "capacity": 26
   },
   {
+    "booking_id": "103book103614",
+    "date": "2026-12-31",
+    "time": "7:00 AM",
+    "name": "Yoga: Flowstate",
+    "class_type": "Yoga Series",
+    "instructor": "Jessy Franks",
+    "location": "Marrickville",
+    "remaining_spots": 36,
+    "capacity": 36
+  },
+  {
     "booking_id": "106book80113",
     "date": "2026-12-31",
     "time": "7:00 AM",
@@ -9647,17 +9427,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "103book78993",
-    "date": "2026-12-31",
-    "time": "7:15 AM",
-    "name": "Yoga: Origins",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Franks",
-    "location": "Marrickville",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "106book71217",
     "date": "2026-12-31",
     "time": "7:15 AM",
@@ -9680,15 +9449,15 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book69220",
+    "booking_id": "101book123898",
     "date": "2026-12-31",
     "time": "7:15 AM",
-    "name": "Strong",
+    "name": "OUTSIDE THE BOX",
     "class_type": "S&C Series",
     "instructor": "Jose Da Rocha",
     "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
+    "remaining_spots": 35,
+    "capacity": 35
   },
   {
     "booking_id": "101book80035",
@@ -9878,17 +9647,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book69537",
-    "date": "2026-12-31",
-    "time": "8:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "101book99435",
     "date": "2026-12-31",
     "time": "8:15 AM",
@@ -9909,6 +9667,17 @@
     "location": "Surry Hills",
     "remaining_spots": 20,
     "capacity": 20
+  },
+  {
+    "booking_id": "101book123649",
+    "date": "2026-12-31",
+    "time": "8:15 AM",
+    "name": "OUTSIDE THE BOX",
+    "class_type": "S&C Series",
+    "instructor": "Jose Da Rocha",
+    "location": "Surry Hills",
+    "remaining_spots": 35,
+    "capacity": 35
   },
   {
     "booking_id": "105book41886",
@@ -10175,17 +9944,6 @@
     "capacity": 24
   },
   {
-    "booking_id": "105book42198",
-    "date": "2026-12-31",
-    "time": "12:00 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "Haymarket",
-    "remaining_spots": 32,
-    "capacity": 32
-  },
-  {
     "booking_id": "104book39280",
     "date": "2026-12-31",
     "time": "12:00 PM",
@@ -10239,38 +9997,5 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
-  },
-  {
-    "booking_id": "101book67617",
-    "date": "2026-12-31",
-    "time": "4:15 PM",
-    "name": "Fighting Fit",
-    "class_type": "Fight Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book114216",
-    "date": "2026-12-31",
-    "time": "5:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book69643",
-    "date": "2026-12-31",
-    "time": "6:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Joey Bowling",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
   }
 ]
