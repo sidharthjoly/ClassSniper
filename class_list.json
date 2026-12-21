@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "105book40007",
-    "date": "2026-12-23",
-    "time": "1:15 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Bethany Rumore",
-    "location": "Haymarket",
-    "remaining_spots": 28,
-    "capacity": 38
-  },
-  {
-    "booking_id": "108book6306",
-    "date": "2026-12-23",
-    "time": "1:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Emanuele Troise",
-    "location": "Zetland",
-    "remaining_spots": 28,
-    "capacity": 30
-  },
-  {
     "booking_id": "105book64011",
     "date": "2026-12-23",
     "time": "1:30 PM",
