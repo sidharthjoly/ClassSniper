@@ -236,7 +236,7 @@
     "time": "6:30 AM",
     "name": "Beatbox",
     "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
+    "instructor": "Frances Lee",
     "location": "North Sydney",
     "remaining_spots": 7,
     "capacity": 39
@@ -522,7 +522,7 @@
     "time": "7:30 AM",
     "name": "Beatbox",
     "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
+    "instructor": "Frances Lee",
     "location": "North Sydney",
     "remaining_spots": 5,
     "capacity": 39
@@ -909,7 +909,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jaclyn Bogdanovic",
     "location": "Surry Hills",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 18
   },
   {
@@ -1556,7 +1556,7 @@
     "time": "5:30 PM",
     "name": "Beatbox",
     "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
+    "instructor": "Frances Lee",
     "location": "North Sydney",
     "remaining_spots": 22,
     "capacity": 39
@@ -1580,7 +1580,7 @@
     "class_type": "Reformer Series",
     "instructor": "Janet Lapprathana",
     "location": "Haymarket",
-    "remaining_spots": 0,
+    "remaining_spots": 1,
     "capacity": 24
   },
   {
@@ -1831,7 +1831,7 @@
     "time": "6:30 PM",
     "name": "Beatbox",
     "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
+    "instructor": "Frances Lee",
     "location": "North Sydney",
     "remaining_spots": 27,
     "capacity": 39
@@ -2493,7 +2493,7 @@
     "class_type": "Yoga Series",
     "instructor": "Luka Cubrilo",
     "location": "Surry Hills",
-    "remaining_spots": 10,
+    "remaining_spots": 8,
     "capacity": 36
   },
   {
