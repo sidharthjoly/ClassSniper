@@ -1078,17 +1078,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "101book115623",
-    "date": "2026-12-23",
-    "time": "12:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
-  },
-  {
     "booking_id": "101book102982",
     "date": "2026-12-23",
     "time": "12:15 PM",
@@ -1186,17 +1175,6 @@
     "location": "Haymarket",
     "remaining_spots": 29,
     "capacity": 38
-  },
-  {
-    "booking_id": "101book67515",
-    "date": "2026-12-23",
-    "time": "1:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Surry Hills",
-    "remaining_spots": 26,
-    "capacity": 26
   },
   {
     "booking_id": "108book6306",
@@ -2812,7 +2790,7 @@
     "class_type": "Reformer Series",
     "instructor": "Vivien Nguyen",
     "location": "Merrylands",
-    "remaining_spots": 19,
+    "remaining_spots": 18,
     "capacity": 22
   },
   {
