@@ -1,5 +1,16 @@
 [
   {
+    "booking_id": "105book31876",
+    "date": "2026-12-22",
+    "time": "6:30 PM",
+    "name": "Athletica",
+    "class_type": "S&C Series",
+    "instructor": "Joey Bowling",
+    "location": "Haymarket",
+    "remaining_spots": 27,
+    "capacity": 35
+  },
+  {
     "booking_id": "106book39169",
     "date": "2026-12-22",
     "time": "6:30 PM",
@@ -66,6 +77,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book39082",
+    "date": "2026-12-22",
+    "time": "6:45 PM",
+    "name": "Reformer: Jump Board (Lower Body)",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 18,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book54322",
     "date": "2026-12-22",
     "time": "6:45 PM",
@@ -75,6 +97,28 @@
     "location": "Marrickville",
     "remaining_spots": 0,
     "capacity": 15
+  },
+  {
+    "booking_id": "105book34611",
+    "date": "2026-12-22",
+    "time": "7:00 PM",
+    "name": "Heels",
+    "class_type": "Dance Series",
+    "instructor": "Lauren Buck",
+    "location": "Haymarket",
+    "remaining_spots": 28,
+    "capacity": 38
+  },
+  {
+    "booking_id": "105book38152",
+    "date": "2026-12-22",
+    "time": "7:00 PM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Benjamin Young",
+    "location": "Haymarket",
+    "remaining_spots": 2,
+    "capacity": 32
   },
   {
     "booking_id": "106book83317",
@@ -185,6 +229,17 @@
     "location": "Zetland",
     "remaining_spots": 18,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book39294",
+    "date": "2026-12-22",
+    "time": "7:45 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 0,
+    "capacity": 24
   },
   {
     "booking_id": "106book43260",
@@ -374,6 +429,28 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book32700",
+    "date": "2026-12-23",
+    "time": "6:30 AM",
+    "name": "Upper Force",
+    "class_type": "S&C Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 25,
+    "capacity": 30
+  },
+  {
+    "booking_id": "105book84079",
+    "date": "2026-12-23",
+    "time": "6:30 AM",
+    "name": "Ritual",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 35,
+    "capacity": 38
+  },
+  {
     "booking_id": "104book36466",
     "date": "2026-12-23",
     "time": "6:30 AM",
@@ -460,6 +537,17 @@
     "location": "North Sydney",
     "remaining_spots": 0,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book41624",
+    "date": "2026-12-23",
+    "time": "7:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Bethany Rumore",
+    "location": "Haymarket",
+    "remaining_spots": 0,
+    "capacity": 24
   },
   {
     "booking_id": "103book55995",
@@ -627,6 +715,28 @@
     "capacity": 15
   },
   {
+    "booking_id": "105book33184",
+    "date": "2026-12-23",
+    "time": "7:30 AM",
+    "name": "Upper Force",
+    "class_type": "S&C Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 22,
+    "capacity": 30
+  },
+  {
+    "booking_id": "105book40320",
+    "date": "2026-12-23",
+    "time": "7:30 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 28,
+    "capacity": 38
+  },
+  {
     "booking_id": "104book72048",
     "date": "2026-12-23",
     "time": "7:30 AM",
@@ -702,6 +812,17 @@
     "location": "Zetland",
     "remaining_spots": 16,
     "capacity": 25
+  },
+  {
+    "booking_id": "105book63473",
+    "date": "2026-12-23",
+    "time": "8:00 AM",
+    "name": "Reformer: Sculpt",
+    "class_type": "Reformer Series",
+    "instructor": "Bethany Rumore",
+    "location": "Haymarket",
+    "remaining_spots": 9,
+    "capacity": 24
   },
   {
     "booking_id": "103book55528",
@@ -854,7 +975,7 @@
     "class_type": "Reformer Series",
     "instructor": "Elaina Lentini",
     "location": "Surry Hills",
-    "remaining_spots": 9,
+    "remaining_spots": 8,
     "capacity": 18
   },
   {
@@ -867,6 +988,17 @@
     "location": "Zetland",
     "remaining_spots": 14,
     "capacity": 25
+  },
+  {
+    "booking_id": "105book63578",
+    "date": "2026-12-23",
+    "time": "9:00 AM",
+    "name": "Reformer: Sculpt",
+    "class_type": "Reformer Series",
+    "instructor": "Bethany Rumore",
+    "location": "Haymarket",
+    "remaining_spots": 3,
+    "capacity": 24
   },
   {
     "booking_id": "101book103106",
@@ -922,6 +1054,17 @@
     "location": "Zetland",
     "remaining_spots": 12,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book40683",
+    "date": "2026-12-23",
+    "time": "10:00 AM",
+    "name": "Upper Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 0,
+    "capacity": 32
   },
   {
     "booking_id": "103book55372",
@@ -1089,6 +1232,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "105book41416",
+    "date": "2026-12-23",
+    "time": "11:30 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Mackenzie Sengotta",
+    "location": "Haymarket",
+    "remaining_spots": 11,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book55424",
     "date": "2026-12-23",
     "time": "11:30 AM",
@@ -1122,6 +1276,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "105book40736",
+    "date": "2026-12-23",
+    "time": "12:00 PM",
+    "name": "Lower Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 5,
+    "capacity": 32
+  },
+  {
     "booking_id": "106book42694",
     "date": "2026-12-23",
     "time": "12:00 PM",
@@ -1142,6 +1307,17 @@
     "location": "Newtown",
     "remaining_spots": 0,
     "capacity": 20
+  },
+  {
+    "booking_id": "105book40112",
+    "date": "2026-12-23",
+    "time": "12:15 PM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Bethany Rumore",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 38
   },
   {
     "booking_id": "107book49542",
@@ -1199,6 +1375,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book41104",
+    "date": "2026-12-23",
+    "time": "12:30 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Mackenzie Sengotta",
+    "location": "Haymarket",
+    "remaining_spots": 15,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book55320",
     "date": "2026-12-23",
     "time": "12:30 PM",
@@ -1243,6 +1430,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "105book40007",
+    "date": "2026-12-23",
+    "time": "1:15 PM",
+    "name": "BodySculpt",
+    "class_type": "Mat Series",
+    "instructor": "Bethany Rumore",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 38
+  },
+  {
     "booking_id": "101book67515",
     "date": "2026-12-23",
     "time": "1:15 PM",
@@ -1265,6 +1463,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book64011",
+    "date": "2026-12-23",
+    "time": "1:30 PM",
+    "name": "Reformer: Strong",
+    "class_type": "Reformer Series",
+    "instructor": "Mackenzie Sengotta",
+    "location": "Haymarket",
+    "remaining_spots": 18,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book55632",
     "date": "2026-12-23",
     "time": "2:30 PM",
@@ -1285,6 +1494,28 @@
     "location": "Surry Hills",
     "remaining_spots": 7,
     "capacity": 18
+  },
+  {
+    "booking_id": "105book39824",
+    "date": "2026-12-23",
+    "time": "4:00 PM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Samantha Smolens",
+    "location": "Haymarket",
+    "remaining_spots": 23,
+    "capacity": 32
+  },
+  {
+    "booking_id": "105book73380",
+    "date": "2026-12-23",
+    "time": "4:00 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Vanessa Liu",
+    "location": "Haymarket",
+    "remaining_spots": 20,
+    "capacity": 24
   },
   {
     "booking_id": "103book55060",
@@ -1342,6 +1573,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book73449",
+    "date": "2026-12-23",
+    "time": "4:45 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Vanessa Liu",
+    "location": "Haymarket",
+    "remaining_spots": 20,
+    "capacity": 24
+  },
+  {
     "booking_id": "101book103658",
     "date": "2026-12-23",
     "time": "4:45 PM",
@@ -1351,6 +1593,17 @@
     "location": "Surry Hills",
     "remaining_spots": 8,
     "capacity": 20
+  },
+  {
+    "booking_id": "105book39981",
+    "date": "2026-12-23",
+    "time": "5:00 PM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Samantha Smolens",
+    "location": "Haymarket",
+    "remaining_spots": 7,
+    "capacity": 32
   },
   {
     "booking_id": "103book55164",
@@ -1417,6 +1670,17 @@
     "location": "North Sydney",
     "remaining_spots": 17,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book29201",
+    "date": "2026-12-23",
+    "time": "5:15 PM",
+    "name": "The Zone",
+    "class_type": "Spin Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 27,
+    "capacity": 34
   },
   {
     "booking_id": "103book56104",
@@ -1496,6 +1760,17 @@
     "capacity": 25
   },
   {
+    "booking_id": "105book32882",
+    "date": "2026-12-23",
+    "time": "5:30 PM",
+    "name": "Lower Force",
+    "class_type": "S&C Series",
+    "instructor": "James Wood",
+    "location": "Haymarket",
+    "remaining_spots": 29,
+    "capacity": 30
+  },
+  {
     "booking_id": "103book56551",
     "date": "2026-12-23",
     "time": "5:30 PM",
@@ -1573,6 +1848,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book40896",
+    "date": "2026-12-23",
+    "time": "5:45 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 1,
+    "capacity": 24
+  },
+  {
     "booking_id": "101book103750",
     "date": "2026-12-23",
     "time": "5:45 PM",
@@ -1582,6 +1868,17 @@
     "location": "Surry Hills",
     "remaining_spots": 12,
     "capacity": 18
+  },
+  {
+    "booking_id": "105book40791",
+    "date": "2026-12-23",
+    "time": "6:00 PM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Samantha Smolens",
+    "location": "Haymarket",
+    "remaining_spots": 12,
+    "capacity": 32
   },
   {
     "booking_id": "103book55736",
@@ -1661,6 +1958,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book76696",
+    "date": "2026-12-23",
+    "time": "6:15 PM",
+    "name": "Themed Cycle | Christmas Special",
+    "class_type": "Events",
+    "instructor": "Elizabeth Chun, Tasharni Jamieson",
+    "location": "Haymarket",
+    "remaining_spots": 0,
+    "capacity": 35
+  },
+  {
     "booking_id": "103book52342",
     "date": "2026-12-23",
     "time": "6:15 PM",
@@ -1725,6 +2033,17 @@
     "location": "Zetland",
     "remaining_spots": 31,
     "capacity": 36
+  },
+  {
+    "booking_id": "105book32580",
+    "date": "2026-12-23",
+    "time": "6:30 PM",
+    "name": "Lower Force",
+    "class_type": "S&C Series",
+    "instructor": "James Wood",
+    "location": "Haymarket",
+    "remaining_spots": 25,
+    "capacity": 30
   },
   {
     "booking_id": "103book54847",
@@ -1801,6 +2120,17 @@
     "instructor": "Aly Turska",
     "location": "Zetland",
     "remaining_spots": 23,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book41260",
+    "date": "2026-12-23",
+    "time": "6:45 PM",
+    "name": "Reformer: Athletic",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 19,
     "capacity": 24
   },
   {
@@ -1934,6 +2264,17 @@
     "location": "Zetland",
     "remaining_spots": 21,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book41833",
+    "date": "2026-12-24",
+    "time": "6:00 AM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 18,
+    "capacity": 32
   },
   {
     "booking_id": "103book58881",
@@ -2112,6 +2453,28 @@
     "capacity": 15
   },
   {
+    "booking_id": "105book41885",
+    "date": "2026-12-24",
+    "time": "6:30 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 35,
+    "capacity": 38
+  },
+  {
+    "booking_id": "105book33285",
+    "date": "2026-12-24",
+    "time": "6:30 AM",
+    "name": "Athletica",
+    "class_type": "S&C Series",
+    "instructor": "Honor Mills",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 35
+  },
+  {
     "booking_id": "106book71081",
     "date": "2026-12-24",
     "time": "6:30 AM",
@@ -2211,6 +2574,17 @@
     "capacity": 22
   },
   {
+    "booking_id": "105book40424",
+    "date": "2026-12-24",
+    "time": "7:00 AM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 19,
+    "capacity": 32
+  },
+  {
     "booking_id": "103book91143",
     "date": "2026-12-24",
     "time": "7:00 AM",
@@ -2306,7 +2680,7 @@
     "class_type": "Apex Series",
     "instructor": "Stephanie Conlin",
     "location": "Zetland",
-    "remaining_spots": 29,
+    "remaining_spots": 28,
     "capacity": 30
   },
   {
@@ -2398,6 +2772,28 @@
     "capacity": 36
   },
   {
+    "booking_id": "105book83767",
+    "date": "2026-12-24",
+    "time": "7:30 AM",
+    "name": "Ritual",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 36,
+    "capacity": 38
+  },
+  {
+    "booking_id": "105book33386",
+    "date": "2026-12-24",
+    "time": "7:30 AM",
+    "name": "Athletica",
+    "class_type": "S&C Series",
+    "instructor": "Honor Mills",
+    "location": "Haymarket",
+    "remaining_spots": 31,
+    "capacity": 35
+  },
+  {
     "booking_id": "106book45831",
     "date": "2026-12-24",
     "time": "7:30 AM",
@@ -2473,6 +2869,28 @@
     "location": "Zetland",
     "remaining_spots": 21,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book42544",
+    "date": "2026-12-24",
+    "time": "8:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Robynne Henry",
+    "location": "Haymarket",
+    "remaining_spots": 21,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book42041",
+    "date": "2026-12-24",
+    "time": "8:00 AM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 5,
+    "capacity": 32
   },
   {
     "booking_id": "103book91415",
@@ -2618,6 +3036,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "105book42648",
+    "date": "2026-12-24",
+    "time": "9:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Robynne Henry",
+    "location": "Haymarket",
+    "remaining_spots": 22,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book57337",
     "date": "2026-12-24",
     "time": "9:00 AM",
@@ -2706,6 +3135,28 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book43099",
+    "date": "2026-12-24",
+    "time": "10:00 AM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 29,
+    "capacity": 32
+  },
+  {
+    "booking_id": "105book64116",
+    "date": "2026-12-24",
+    "time": "10:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Robynne Henry",
+    "location": "Haymarket",
+    "remaining_spots": 20,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book57598",
     "date": "2026-12-24",
     "time": "10:00 AM",
@@ -2757,7 +3208,7 @@
     "class_type": "Mat Series",
     "instructor": "Bettina Simbuerger",
     "location": "Surry Hills",
-    "remaining_spots": 22,
+    "remaining_spots": 23,
     "capacity": 36
   },
   {
@@ -2856,7 +3307,7 @@
     "class_type": "Yoga Series",
     "instructor": "Bettina Simbuerger",
     "location": "Surry Hills",
-    "remaining_spots": 33,
+    "remaining_spots": 32,
     "capacity": 36
   },
   {
@@ -2891,6 +3342,17 @@
     "location": "North Sydney",
     "remaining_spots": 19,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book42197",
+    "date": "2026-12-24",
+    "time": "12:00 PM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 29,
+    "capacity": 32
   },
   {
     "booking_id": "104book39279",
@@ -3036,6 +3498,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book46686",
+    "date": "2026-12-27",
+    "time": "8:30 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Samantha Smolens",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "104book43648",
     "date": "2026-12-27",
     "time": "8:30 AM",
@@ -3146,6 +3619,28 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book46843",
+    "date": "2026-12-27",
+    "time": "9:15 AM",
+    "name": "Beatbox",
+    "class_type": "Spin Series",
+    "instructor": "Lily Jones",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
+    "booking_id": "105book46895",
+    "date": "2026-12-27",
+    "time": "9:30 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Samantha Smolens",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book65375",
     "date": "2026-12-27",
     "time": "9:30 AM",
@@ -3231,6 +3726,28 @@
     "instructor": "Jorge Garcia Rodriguez",
     "location": "Zetland",
     "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book30380",
+    "date": "2026-12-27",
+    "time": "10:15 AM",
+    "name": "Beatbox",
+    "class_type": "Spin Series",
+    "instructor": "Lily Jones",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
+    "booking_id": "105book47052",
+    "date": "2026-12-27",
+    "time": "10:30 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Samantha Smolens",
+    "location": "Haymarket",
+    "remaining_spots": 22,
     "capacity": 24
   },
   {
@@ -3421,6 +3938,17 @@
     "capacity": 23
   },
   {
+    "booking_id": "105book47260",
+    "date": "2026-12-27",
+    "time": "3:00 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "107book108677",
     "date": "2026-12-27",
     "time": "3:00 PM",
@@ -3428,6 +3956,17 @@
     "class_type": "Reformer Series",
     "instructor": "Nikki Rubbi-Clarke",
     "location": "North Sydney",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book47156",
+    "date": "2026-12-27",
+    "time": "4:00 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
   },
@@ -3597,6 +4136,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book35674",
+    "date": "2026-12-28",
+    "time": "6:30 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "107book101738",
     "date": "2026-12-28",
     "time": "6:30 AM",
@@ -3683,6 +4233,17 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book37471",
+    "date": "2026-12-28",
+    "time": "7:00 AM",
+    "name": "Upper Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book50688",
@@ -3839,6 +4400,17 @@
     "capacity": 15
   },
   {
+    "booking_id": "105book35725",
+    "date": "2026-12-28",
+    "time": "7:30 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "104book34559",
     "date": "2026-12-28",
     "time": "7:30 AM",
@@ -3914,6 +4486,17 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book36168",
+    "date": "2026-12-28",
+    "time": "8:00 AM",
+    "name": "Lower Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book50530",
@@ -4059,6 +4642,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book37331",
+    "date": "2026-12-28",
+    "time": "9:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book48749",
     "date": "2026-12-28",
     "time": "9:00 AM",
@@ -4134,6 +4728,17 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book37629",
+    "date": "2026-12-28",
+    "time": "10:00 AM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book73038",
@@ -4224,6 +4829,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "105book74594",
+    "date": "2026-12-28",
+    "time": "11:30 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Shaylen Griffith",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book72732",
     "date": "2026-12-28",
     "time": "11:30 AM",
@@ -4255,6 +4871,17 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book37577",
+    "date": "2026-12-28",
+    "time": "12:00 PM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "106book38170",
@@ -4310,6 +4937,17 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book78737",
+    "date": "2026-12-28",
+    "time": "12:30 PM",
+    "name": "Reformer: Strong",
+    "class_type": "Reformer Series",
+    "instructor": "Shaylen Griffith",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "103book49685",
@@ -4387,6 +5025,17 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book36652",
+    "date": "2026-12-28",
+    "time": "1:30 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Shaylen Griffith",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "103book49321",
@@ -4486,6 +5135,17 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
+  },
+  {
+    "booking_id": "105book63169",
+    "date": "2026-12-28",
+    "time": "4:45 PM",
+    "name": "Reformer: Sculpt",
+    "class_type": "Reformer Series",
+    "instructor": "Simon Corfield",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "101book101131",
@@ -4728,6 +5388,17 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book36601",
+    "date": "2026-12-28",
+    "time": "5:45 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Simon Corfield",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "106book74120",
@@ -5016,6 +5687,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "105book62792",
+    "date": "2026-12-28",
+    "time": "6:45 PM",
+    "name": "Reformer: Strong",
+    "class_type": "Reformer Series",
+    "instructor": "Simon Corfield",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "106book38850",
     "date": "2026-12-28",
     "time": "6:45 PM",
@@ -5225,6 +5907,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book38418",
+    "date": "2026-12-29",
+    "time": "6:00 AM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
+  },
+  {
     "booking_id": "103book87837",
     "date": "2026-12-29",
     "time": "6:00 AM",
@@ -5300,6 +5993,17 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book50086",
+    "date": "2026-12-29",
+    "time": "6:15 AM",
+    "name": "Squad",
+    "class_type": "Spin Series",
+    "instructor": "Colleen Antony",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 34
   },
   {
     "booking_id": "103book51708",
@@ -5390,6 +6094,28 @@
     "capacity": 15
   },
   {
+    "booking_id": "105book31677",
+    "date": "2026-12-29",
+    "time": "6:30 AM",
+    "name": "Athletica",
+    "class_type": "S&C Series",
+    "instructor": "Aaron Fiveash",
+    "location": "Haymarket",
+    "remaining_spots": 35,
+    "capacity": 35
+  },
+  {
+    "booking_id": "105book35622",
+    "date": "2026-12-29",
+    "time": "6:30 AM",
+    "name": "BodySculpt",
+    "class_type": "Mat Series",
+    "instructor": "Eleni Vlahos",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "106book40280",
     "date": "2026-12-29",
     "time": "6:30 AM",
@@ -5474,6 +6200,28 @@
     "class_type": "Reformer Series",
     "instructor": "Vanessa Liu",
     "location": "Zetland",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book38524",
+    "date": "2026-12-29",
+    "time": "7:00 AM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
+  },
+  {
+    "booking_id": "105book39613",
+    "date": "2026-12-29",
+    "time": "7:00 AM",
+    "name": "Reformer: Strong",
+    "class_type": "Reformer Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
   },
@@ -5588,6 +6336,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book49771",
+    "date": "2026-12-29",
+    "time": "7:15 AM",
+    "name": "Squad",
+    "class_type": "Spin Series",
+    "instructor": "Colleen Antony",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
     "booking_id": "103book51920",
     "date": "2026-12-29",
     "time": "7:15 AM",
@@ -5641,6 +6400,28 @@
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
+  },
+  {
+    "booking_id": "105book31777",
+    "date": "2026-12-29",
+    "time": "7:30 AM",
+    "name": "Athletica",
+    "class_type": "S&C Series",
+    "instructor": "Aaron Fiveash",
+    "location": "Haymarket",
+    "remaining_spots": 35,
+    "capacity": 35
+  },
+  {
+    "booking_id": "105book58136",
+    "date": "2026-12-29",
+    "time": "7:30 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Eleni Vlahos",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
   },
   {
     "booking_id": "103book53793",
@@ -5718,6 +6499,28 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book39507",
+    "date": "2026-12-29",
+    "time": "8:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book38259",
+    "date": "2026-12-29",
+    "time": "8:00 AM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book52401",
@@ -5815,6 +6618,17 @@
     "class_type": "Reformer Series",
     "instructor": "Nikki Rubbi-Clarke",
     "location": "North Sydney",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book39719",
+    "date": "2026-12-29",
+    "time": "9:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
     "remaining_spots": 24,
     "capacity": 24
   },
@@ -6039,6 +6853,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book36044",
+    "date": "2026-12-29",
+    "time": "12:15 PM",
+    "name": "BodySculpt",
+    "class_type": "Mat Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "101book102134",
     "date": "2026-12-29",
     "time": "12:15 PM",
@@ -6103,6 +6928,17 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book35886",
+    "date": "2026-12-29",
+    "time": "1:15 PM",
+    "name": "BodySculpt",
+    "class_type": "Mat Series",
+    "instructor": "Zennah Chaudri",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
   },
   {
     "booking_id": "107book50105",
@@ -6248,6 +7084,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book39242",
+    "date": "2026-12-29",
+    "time": "4:45 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "101book102483",
     "date": "2026-12-29",
     "time": "4:45 PM",
@@ -6325,6 +7172,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book79095",
+    "date": "2026-12-29",
+    "time": "5:15 PM",
+    "name": "Beatbox",
+    "class_type": "Spin Series",
+    "instructor": "Montse Miranda",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
     "booking_id": "106book67947",
     "date": "2026-12-29",
     "time": "5:15 PM",
@@ -6400,6 +7258,17 @@
     "location": "Zetland",
     "remaining_spots": 15,
     "capacity": 15
+  },
+  {
+    "booking_id": "105book31598",
+    "date": "2026-12-29",
+    "time": "5:30 PM",
+    "name": "Athletica",
+    "class_type": "S&C Series",
+    "instructor": "Joey Bowling",
+    "location": "Haymarket",
+    "remaining_spots": 35,
+    "capacity": 35
   },
   {
     "booking_id": "103book51652",
@@ -6490,6 +7359,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "105book39030",
+    "date": "2026-12-29",
+    "time": "5:45 PM",
+    "name": "Reformer: Jump Board (Lower Body)",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "101book102575",
     "date": "2026-12-29",
     "time": "5:45 PM",
@@ -6499,6 +7379,28 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
+  },
+  {
+    "booking_id": "105book34717",
+    "date": "2026-12-29",
+    "time": "6:00 PM",
+    "name": "Dancehall",
+    "class_type": "Dance Series",
+    "instructor": "Whitney Bertrand",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
+    "booking_id": "105book38100",
+    "date": "2026-12-29",
+    "time": "6:00 PM",
+    "name": "Lower Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Benjamin Young",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book63922",
@@ -6589,6 +7491,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book79200",
+    "date": "2026-12-29",
+    "time": "6:15 PM",
+    "name": "Beatbox",
+    "class_type": "Spin Series",
+    "instructor": "Montse Miranda",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
     "booking_id": "106book41050",
     "date": "2026-12-29",
     "time": "6:15 PM",
@@ -6642,6 +7555,17 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book31877",
+    "date": "2026-12-29",
+    "time": "6:30 PM",
+    "name": "Athletica",
+    "class_type": "S&C Series",
+    "instructor": "Joey Bowling",
+    "location": "Haymarket",
+    "remaining_spots": 35,
+    "capacity": 35
   },
   {
     "booking_id": "107book41792",
@@ -6721,6 +7645,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "105book39083",
+    "date": "2026-12-29",
+    "time": "6:45 PM",
+    "name": "Reformer: Jump Board (Lower Body)",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "106book68252",
     "date": "2026-12-29",
     "time": "6:45 PM",
@@ -6730,6 +7665,17 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
+  },
+  {
+    "booking_id": "105book38153",
+    "date": "2026-12-29",
+    "time": "7:00 PM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Benjamin Young",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "106book83318",
@@ -6829,6 +7775,17 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book40058",
+    "date": "2026-12-30",
+    "time": "6:00 AM",
+    "name": "Upper Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Kelly Medina",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book94801",
@@ -6996,6 +7953,28 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book84080",
+    "date": "2026-12-30",
+    "time": "6:30 AM",
+    "name": "Ritual",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
+    "booking_id": "105book32701",
+    "date": "2026-12-30",
+    "time": "6:30 AM",
+    "name": "Upper Force",
+    "class_type": "S&C Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 30,
+    "capacity": 30
+  },
+  {
     "booking_id": "104book36467",
     "date": "2026-12-30",
     "time": "6:30 AM",
@@ -7093,6 +8072,28 @@
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book41625",
+    "date": "2026-12-30",
+    "time": "7:00 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Bethany Rumore",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book40842",
+    "date": "2026-12-30",
+    "time": "7:00 AM",
+    "name": "Lower Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Kelly Medina",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book76398",
@@ -7249,6 +8250,28 @@
     "capacity": 15
   },
   {
+    "booking_id": "105book33185",
+    "date": "2026-12-30",
+    "time": "7:30 AM",
+    "name": "Upper Force",
+    "class_type": "S&C Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 30,
+    "capacity": 30
+  },
+  {
+    "booking_id": "105book40321",
+    "date": "2026-12-30",
+    "time": "7:30 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "104book72049",
     "date": "2026-12-30",
     "time": "7:30 AM",
@@ -7324,6 +8347,28 @@
     "location": "Zetland",
     "remaining_spots": 25,
     "capacity": 25
+  },
+  {
+    "booking_id": "105book39927",
+    "date": "2026-12-30",
+    "time": "8:00 AM",
+    "name": "Upper Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Kelly Medina",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
+  },
+  {
+    "booking_id": "105book63474",
+    "date": "2026-12-30",
+    "time": "8:00 AM",
+    "name": "Reformer: Sculpt",
+    "class_type": "Reformer Series",
+    "instructor": "Bethany Rumore",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "106book42227",
@@ -7491,6 +8536,17 @@
     "capacity": 22
   },
   {
+    "booking_id": "105book63579",
+    "date": "2026-12-30",
+    "time": "9:00 AM",
+    "name": "Reformer: Sculpt",
+    "class_type": "Reformer Series",
+    "instructor": "Bethany Rumore",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book55477",
     "date": "2026-12-30",
     "time": "9:00 AM",
@@ -7555,6 +8611,17 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book40684",
+    "date": "2026-12-30",
+    "time": "10:00 AM",
+    "name": "Upper Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book55373",
@@ -7678,6 +8745,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "105book41417",
+    "date": "2026-12-30",
+    "time": "11:30 AM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Mackenzie Sengotta",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book55425",
     "date": "2026-12-30",
     "time": "11:30 AM",
@@ -7711,6 +8789,17 @@
     "capacity": 18
   },
   {
+    "booking_id": "105book40737",
+    "date": "2026-12-30",
+    "time": "12:00 PM",
+    "name": "Lower Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
+  },
+  {
     "booking_id": "106book42695",
     "date": "2026-12-30",
     "time": "12:00 PM",
@@ -7731,6 +8820,17 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
+  },
+  {
+    "booking_id": "105book40113",
+    "date": "2026-12-30",
+    "time": "12:15 PM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Eva Baonza",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
   },
   {
     "booking_id": "107book49543",
@@ -7777,6 +8877,17 @@
     "capacity": 30
   },
   {
+    "booking_id": "105book41105",
+    "date": "2026-12-30",
+    "time": "12:30 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Mackenzie Sengotta",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "103book55321",
     "date": "2026-12-30",
     "time": "12:30 PM",
@@ -7810,6 +8921,17 @@
     "capacity": 20
   },
   {
+    "booking_id": "105book40008",
+    "date": "2026-12-30",
+    "time": "1:15 PM",
+    "name": "BodySculpt",
+    "class_type": "Mat Series",
+    "instructor": "Eva Baonza",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "108book6307",
     "date": "2026-12-30",
     "time": "1:15 PM",
@@ -7819,6 +8941,17 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book64012",
+    "date": "2026-12-30",
+    "time": "1:30 PM",
+    "name": "Reformer: Strong",
+    "class_type": "Reformer Series",
+    "instructor": "Mackenzie Sengotta",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "103book55217",
@@ -7863,6 +8996,28 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
+  },
+  {
+    "booking_id": "105book73381",
+    "date": "2026-12-30",
+    "time": "4:00 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Vanessa Liu",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
+    "booking_id": "105book39825",
+    "date": "2026-12-30",
+    "time": "4:00 PM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Jonathon Balzanelli",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book55061",
@@ -7920,6 +9075,17 @@
     "capacity": 15
   },
   {
+    "booking_id": "105book73450",
+    "date": "2026-12-30",
+    "time": "4:45 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Vanessa Liu",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "101book103659",
     "date": "2026-12-30",
     "time": "4:45 PM",
@@ -7929,6 +9095,17 @@
     "location": "Surry Hills",
     "remaining_spots": 20,
     "capacity": 20
+  },
+  {
+    "booking_id": "105book39982",
+    "date": "2026-12-30",
+    "time": "5:00 PM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Jonathon Balzanelli",
+    "location": "Haymarket",
+    "remaining_spots": 31,
+    "capacity": 32
   },
   {
     "booking_id": "103book55165",
@@ -7997,6 +9174,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book29202",
+    "date": "2026-12-30",
+    "time": "5:15 PM",
+    "name": "The Zone",
+    "class_type": "Spin Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
     "booking_id": "103book56105",
     "date": "2026-12-30",
     "time": "5:15 PM",
@@ -8052,6 +9240,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "105book32883",
+    "date": "2026-12-30",
+    "time": "5:30 PM",
+    "name": "Lower Force",
+    "class_type": "S&C Series",
+    "instructor": "James Wood",
+    "location": "Haymarket",
+    "remaining_spots": 30,
+    "capacity": 30
+  },
+  {
     "booking_id": "103book56552",
     "date": "2026-12-30",
     "time": "5:30 PM",
@@ -8096,6 +9295,17 @@
     "capacity": 39
   },
   {
+    "booking_id": "105book40897",
+    "date": "2026-12-30",
+    "time": "5:45 PM",
+    "name": "Reformer: Signature",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
+  },
+  {
     "booking_id": "101book103751",
     "date": "2026-12-30",
     "time": "5:45 PM",
@@ -8105,6 +9315,17 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
+  },
+  {
+    "booking_id": "105book40792",
+    "date": "2026-12-30",
+    "time": "6:00 PM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Jonathon Balzanelli",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book55737",
@@ -8184,6 +9405,17 @@
     "capacity": 24
   },
   {
+    "booking_id": "105book48364",
+    "date": "2026-12-30",
+    "time": "6:15 PM",
+    "name": "The Zone.",
+    "class_type": "Spin Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 34,
+    "capacity": 34
+  },
+  {
     "booking_id": "103book52343",
     "date": "2026-12-30",
     "time": "6:15 PM",
@@ -8239,6 +9471,17 @@
     "capacity": 36
   },
   {
+    "booking_id": "105book32581",
+    "date": "2026-12-30",
+    "time": "6:30 PM",
+    "name": "Lower Force",
+    "class_type": "S&C Series",
+    "instructor": "James Wood",
+    "location": "Haymarket",
+    "remaining_spots": 30,
+    "capacity": 30
+  },
+  {
     "booking_id": "103book54848",
     "date": "2026-12-30",
     "time": "6:30 PM",
@@ -8281,6 +9524,17 @@
     "location": "North Sydney",
     "remaining_spots": 39,
     "capacity": 39
+  },
+  {
+    "booking_id": "105book41261",
+    "date": "2026-12-30",
+    "time": "6:45 PM",
+    "name": "Reformer: Athletic",
+    "class_type": "Reformer Series",
+    "instructor": "Janet Lapprathana",
+    "location": "Haymarket",
+    "remaining_spots": 24,
+    "capacity": 24
   },
   {
     "booking_id": "103book55895",
@@ -8391,6 +9645,17 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book41834",
+    "date": "2026-12-31",
+    "time": "6:00 AM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book57230",
@@ -8602,6 +9867,17 @@
     "capacity": 22
   },
   {
+    "booking_id": "105book40425",
+    "date": "2026-12-31",
+    "time": "7:00 AM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
+  },
+  {
     "booking_id": "103book57648",
     "date": "2026-12-31",
     "time": "7:00 AM",
@@ -8745,6 +10021,17 @@
     "capacity": 20
   },
   {
+    "booking_id": "105book83768",
+    "date": "2026-12-31",
+    "time": "7:30 AM",
+    "name": "Ritual",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "106book45832",
     "date": "2026-12-31",
     "time": "7:30 AM",
@@ -8809,6 +10096,17 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book42042",
+    "date": "2026-12-31",
+    "time": "8:00 AM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "106book94246",
@@ -8932,6 +10230,17 @@
     "capacity": 20
   },
   {
+    "booking_id": "105book41886",
+    "date": "2026-12-31",
+    "time": "8:30 AM",
+    "name": "Mat Pilates",
+    "class_type": "Mat Series",
+    "instructor": "Kim Hoffenberg",
+    "location": "Haymarket",
+    "remaining_spots": 38,
+    "capacity": 38
+  },
+  {
     "booking_id": "107book105653",
     "date": "2026-12-31",
     "time": "8:30 AM",
@@ -9029,6 +10338,17 @@
     "location": "Zetland",
     "remaining_spots": 30,
     "capacity": 30
+  },
+  {
+    "booking_id": "105book43100",
+    "date": "2026-12-31",
+    "time": "10:00 AM",
+    "name": "Pulse",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Elizabeth Chun",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "103book57599",
@@ -9172,6 +10492,17 @@
     "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
+  },
+  {
+    "booking_id": "105book42198",
+    "date": "2026-12-31",
+    "time": "12:00 PM",
+    "name": "Total Build",
+    "class_type": "Pulse & Build Series",
+    "instructor": "Marcus Parkin",
+    "location": "Haymarket",
+    "remaining_spots": 32,
+    "capacity": 32
   },
   {
     "booking_id": "104book39280",
