@@ -1,93 +1,5 @@
 [
   {
-    "booking_id": "105book79094",
-    "date": "2026-12-22",
-    "time": "5:15 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Montse Miranda",
-    "location": "Haymarket",
-    "remaining_spots": 7,
-    "capacity": 34
-  },
-  {
-    "booking_id": "103book54640",
-    "date": "2026-12-22",
-    "time": "5:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Bethany Rumore",
-    "location": "Marrickville",
-    "remaining_spots": 0,
-    "capacity": 15
-  },
-  {
-    "booking_id": "104book35561",
-    "date": "2026-12-22",
-    "time": "5:15 PM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Jack Bowen",
-    "location": "Newtown",
-    "remaining_spots": 19,
-    "capacity": 28
-  },
-  {
-    "booking_id": "107book47387",
-    "date": "2026-12-22",
-    "time": "5:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 30
-  },
-  {
-    "booking_id": "101book108568",
-    "date": "2026-12-22",
-    "time": "5:15 PM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "Surry Hills",
-    "remaining_spots": 32,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book59772",
-    "date": "2026-12-22",
-    "time": "5:15 PM",
-    "name": "Strong",
-    "class_type": "S&C Series",
-    "instructor": "Matthew Gardner",
-    "location": "Surry Hills",
-    "remaining_spots": 15,
-    "capacity": 26
-  },
-  {
-    "booking_id": "108book25358",
-    "date": "2026-12-22",
-    "time": "5:15 PM",
-    "name": "Race Pace | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Zetland",
-    "remaining_spots": 12,
-    "capacity": 15
-  },
-  {
-    "booking_id": "108book1186",
-    "date": "2026-12-22",
-    "time": "5:15 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Zetland",
-    "remaining_spots": 15,
-    "capacity": 24
-  },
-  {
     "booking_id": "105book31597",
     "date": "2026-12-22",
     "time": "5:30 PM",
@@ -3604,7 +3516,7 @@
     "class_type": "Mat Series",
     "instructor": "Bettina Simbuerger",
     "location": "Surry Hills",
-    "remaining_spots": 27,
+    "remaining_spots": 26,
     "capacity": 36
   },
   {
@@ -3714,7 +3626,7 @@
     "class_type": "Reformer Series",
     "instructor": "Alison Bruton",
     "location": "Surry Hills",
-    "remaining_spots": 20,
+    "remaining_spots": 19,
     "capacity": 20
   },
   {
