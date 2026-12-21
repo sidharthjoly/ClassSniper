@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "103book55632",
-    "date": "2026-12-23",
-    "time": "2:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
-    "location": "Marrickville",
-    "remaining_spots": 0,
-    "capacity": 15
-  },
-  {
     "booking_id": "101book103566",
     "date": "2026-12-23",
     "time": "3:45 PM",
@@ -304,7 +293,7 @@
     "class_type": "Spin Series",
     "instructor": "Colleen Antony",
     "location": "Marrickville",
-    "remaining_spots": 7,
+    "remaining_spots": 6,
     "capacity": 20
   },
   {
