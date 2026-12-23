@@ -1,10 +1,12 @@
 {
   "result": "ok",
   "detail": null,
-  "scraped_at": "2026-12-24T03:32:22.308439+11:00",
-  "class_count": 725,
+  "scraped_at": "2026-12-24T03:33:22.141130+11:00",
+  "class_count": 630,
   "centers_total": 10,
-  "centers_failed": [],
+  "centers_failed": [
+    "Merrylands"
+  ],
   "contract_breaks": {},
   "unmapped_locations": []
 }
