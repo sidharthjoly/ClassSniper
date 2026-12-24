@@ -1677,7 +1677,7 @@
     "time": "5:15 PM",
     "name": "Reformer: Origins",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Vivien Nguyen",
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
@@ -1875,7 +1875,7 @@
     "time": "6:00 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Vivien Nguyen",
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
@@ -2106,7 +2106,7 @@
     "time": "6:45 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Vivien Nguyen",
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
@@ -2216,7 +2216,7 @@
     "time": "7:30 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Vivien Nguyen",
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
@@ -3107,7 +3107,7 @@
     "time": "11:15 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Sara Craighead",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -3195,7 +3195,7 @@
     "time": "12:15 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Sara Craighead",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -3272,7 +3272,7 @@
     "time": "1:15 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Sara Craighead",
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
@@ -3470,7 +3470,7 @@
     "time": "5:15 PM",
     "name": "Reformer: Sculpt",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Hanna Sadek",
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
@@ -4026,17 +4026,6 @@
     "capacity": 28
   },
   {
-    "booking_id": "107book51454",
-    "date": "2026-12-30",
-    "time": "6:00 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Laura Basta",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "107book122454",
     "date": "2026-12-30",
     "time": "6:00 AM",
@@ -4222,17 +4211,6 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
-  },
-  {
-    "booking_id": "107book51559",
-    "date": "2026-12-30",
-    "time": "6:50 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Laura Basta",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book41625",
@@ -4878,7 +4856,7 @@
     "time": "11:30 AM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Kayla Stanton",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -4988,7 +4966,7 @@
     "time": "12:30 PM",
     "name": "Reformer: Strong",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Kayla Stanton",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -5076,7 +5054,7 @@
     "time": "2:30 PM",
     "name": "Reformer: Signature",
     "class_type": "Reformer Series",
-    "instructor": "Kat Morrison",
+    "instructor": "Bethany Rumore",
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
@@ -6671,7 +6649,7 @@
     "time": "8:00 AM",
     "name": "Beatbox",
     "class_type": "Spin Series",
-    "instructor": "Benjamin Young",
+    "instructor": "Frances Lee",
     "location": "North Sydney",
     "remaining_spots": 39,
     "capacity": 39
