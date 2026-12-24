@@ -1,12 +1,10 @@
 {
   "result": "ok",
   "detail": null,
-  "scraped_at": "2026-12-25T04:27:33.991524+11:00",
-  "class_count": 799,
+  "scraped_at": "2026-12-25T04:28:24.412271+11:00",
+  "class_count": 912,
   "centers_total": 10,
-  "centers_failed": [
-    "Haymarket"
-  ],
+  "centers_failed": [],
   "contract_breaks": {},
   "unmapped_locations": []
 }
