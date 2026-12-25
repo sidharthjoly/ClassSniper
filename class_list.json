@@ -1,49 +1,5 @@
 [
   {
-    "booking_id": "104book65705",
-    "date": "2026-12-27",
-    "time": "9:00 AM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "Newtown",
-    "remaining_spots": 0,
-    "capacity": 23
-  },
-  {
-    "booking_id": "107book55844",
-    "date": "2026-12-27",
-    "time": "9:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book400",
-    "date": "2026-12-27",
-    "time": "9:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jorge Garcia Rodriguez",
-    "location": "Zetland",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book20891",
-    "date": "2026-12-27",
-    "time": "9:00 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Ana Lievano",
-    "location": "Zetland",
-    "remaining_spots": 16,
-    "capacity": 36
-  },
-  {
     "booking_id": "106book31071",
     "date": "2026-12-27",
     "time": "9:10 AM",
