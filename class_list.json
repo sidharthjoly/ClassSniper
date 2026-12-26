@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book34927",
-    "date": "2026-12-27",
-    "time": "6:00 PM",
-    "name": "Breathwork: Deep Calm (Evening)",
-    "class_type": "Harmony Series",
-    "instructor": "Marie de Bella",
-    "location": "Zetland",
-    "remaining_spots": 13,
-    "capacity": 30
-  },
-  {
     "booking_id": "106book38592",
     "date": "2026-12-28",
     "time": "5:45 AM",
@@ -1338,7 +1327,7 @@
     "class_type": "Reformer Series",
     "instructor": "Simon Corfield",
     "location": "Haymarket",
-    "remaining_spots": 3,
+    "remaining_spots": 4,
     "capacity": 24
   },
   {
@@ -2680,7 +2669,7 @@
     "class_type": "Mat Series",
     "instructor": "Simon Corfield",
     "location": "North Sydney",
-    "remaining_spots": 30,
+    "remaining_spots": 29,
     "capacity": 30
   },
   {
