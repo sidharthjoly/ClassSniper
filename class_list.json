@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "106book39064",
-    "date": "2026-12-28",
-    "time": "6:45 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Jonathan Krisnadi",
-    "location": "Merrylands",
-    "remaining_spots": 27,
-    "capacity": 30
-  },
-  {
     "booking_id": "107book59347",
     "date": "2026-12-28",
     "time": "6:50 AM",
@@ -1855,7 +1844,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Elizabeth Chun",
     "location": "Haymarket",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 32
   },
   {
@@ -2592,7 +2581,7 @@
     "class_type": "Reformer Series",
     "instructor": "Alison Bruton",
     "location": "North Sydney",
-    "remaining_spots": 14,
+    "remaining_spots": 13,
     "capacity": 24
   },
   {
