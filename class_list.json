@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "101book58775",
-    "date": "2026-12-28",
-    "time": "11:15 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 6,
-    "capacity": 26
-  },
-  {
-    "booking_id": "101book100706",
-    "date": "2026-12-28",
-    "time": "11:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book74594",
     "date": "2026-12-28",
     "time": "11:30 AM",
