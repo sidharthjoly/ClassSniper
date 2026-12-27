@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "106book40121",
-    "date": "2026-12-29",
-    "time": "5:45 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mandy Moussa",
-    "location": "Merrylands",
-    "remaining_spots": 13,
-    "capacity": 22
-  },
-  {
     "booking_id": "105book38418",
     "date": "2026-12-29",
     "time": "6:00 AM",
@@ -1041,7 +1030,7 @@
     "class_type": "Reformer Series",
     "instructor": "Kayla Stanton",
     "location": "Marrickville",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 15
   },
   {
