@@ -1,60 +1,5 @@
 [
   {
-    "booking_id": "103book50741",
-    "date": "2026-12-28",
-    "time": "7:30 PM",
-    "name": "Pump\u2019d",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Colleen Antony",
-    "location": "Marrickville",
-    "remaining_spots": 18,
-    "capacity": 26
-  },
-  {
-    "booking_id": "103book50583",
-    "date": "2026-12-28",
-    "time": "7:30 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Nick Gross",
-    "location": "Marrickville",
-    "remaining_spots": 17,
-    "capacity": 36
-  },
-  {
-    "booking_id": "106book38537",
-    "date": "2026-12-28",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Vivien Nguyen",
-    "location": "Merrylands",
-    "remaining_spots": 13,
-    "capacity": 21
-  },
-  {
-    "booking_id": "108book4877",
-    "date": "2026-12-28",
-    "time": "7:30 PM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "Zetland",
-    "remaining_spots": 27,
-    "capacity": 30
-  },
-  {
-    "booking_id": "108book45526",
-    "date": "2026-12-28",
-    "time": "7:30 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Zetland",
-    "remaining_spots": 35,
-    "capacity": 36
-  },
-  {
     "booking_id": "106book39329",
     "date": "2026-12-29",
     "time": "5:15 AM",
@@ -986,7 +931,7 @@
     "class_type": "Mat Series",
     "instructor": "Simon Corfield",
     "location": "North Sydney",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 30
   },
   {
@@ -2669,7 +2614,7 @@
     "class_type": "Reformer Series",
     "instructor": "Kayla Stanton",
     "location": "Marrickville",
-    "remaining_spots": 9,
+    "remaining_spots": 8,
     "capacity": 15
   },
   {
