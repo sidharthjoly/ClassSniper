@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "105book36044",
-    "date": "2026-12-29",
-    "time": "12:15 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Zennah Chaudri",
-    "location": "Haymarket",
-    "remaining_spots": 5,
-    "capacity": 38
-  },
-  {
-    "booking_id": "101book102134",
-    "date": "2026-12-29",
-    "time": "12:15 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 18
-  },
-  {
     "booking_id": "103book73237",
     "date": "2026-12-29",
     "time": "12:30 PM",
