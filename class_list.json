@@ -1,93 +1,5 @@
 [
   {
-    "booking_id": "103book51652",
-    "date": "2026-12-29",
-    "time": "5:30 PM",
-    "name": "Fighting Fit",
-    "class_type": "Fight Series",
-    "instructor": "John Purnell",
-    "location": "Marrickville",
-    "remaining_spots": 14,
-    "capacity": 24
-  },
-  {
-    "booking_id": "104book35247",
-    "date": "2026-12-29",
-    "time": "5:30 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Newtown",
-    "remaining_spots": 8,
-    "capacity": 23
-  },
-  {
-    "booking_id": "107book110503",
-    "date": "2026-12-29",
-    "time": "5:30 PM",
-    "name": "Reformer: Jump Board (Lower Body)",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book41887",
-    "date": "2026-12-29",
-    "time": "5:30 PM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Elizabeth Chun",
-    "location": "North Sydney",
-    "remaining_spots": 39,
-    "capacity": 39
-  },
-  {
-    "booking_id": "101book63293",
-    "date": "2026-12-29",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Chrisen Presence",
-    "location": "Surry Hills",
-    "remaining_spots": 5,
-    "capacity": 18
-  },
-  {
-    "booking_id": "108book11775",
-    "date": "2026-12-29",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Shaylen Griffith",
-    "location": "Zetland",
-    "remaining_spots": 14,
-    "capacity": 24
-  },
-  {
-    "booking_id": "108book5287",
-    "date": "2026-12-29",
-    "time": "5:30 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "Zetland",
-    "remaining_spots": 13,
-    "capacity": 30
-  },
-  {
-    "booking_id": "108book16667",
-    "date": "2026-12-29",
-    "time": "5:30 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Zetland",
-    "remaining_spots": 34,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book39030",
     "date": "2026-12-29",
     "time": "5:45 PM",
@@ -333,7 +245,7 @@
     "booking_id": "106book68252",
     "date": "2026-12-29",
     "time": "6:45 PM",
-    "name": "Reformer: Origins",
+    "name": "Reformer: Signature",
     "class_type": "Reformer Series",
     "instructor": "Hanna Sadek",
     "location": "Merrylands",
@@ -2075,7 +1987,7 @@
     "class_type": "Reformer Series",
     "instructor": "Jovana Subotic",
     "location": "Marrickville",
-    "remaining_spots": 0,
+    "remaining_spots": 1,
     "capacity": 15
   },
   {
@@ -2636,7 +2548,7 @@
     "class_type": "Mat Series",
     "instructor": "Simon Corfield",
     "location": "North Sydney",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 30
   },
   {
@@ -2680,7 +2592,7 @@
     "class_type": "Mat Series",
     "instructor": "Eva Baonza",
     "location": "Surry Hills",
-    "remaining_spots": 13,
+    "remaining_spots": 12,
     "capacity": 36
   },
   {
@@ -2823,7 +2735,7 @@
     "class_type": "Reformer Series",
     "instructor": "Bethany Rumore",
     "location": "Newtown",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 20
   },
   {
@@ -2922,7 +2834,7 @@
     "class_type": "Reformer Series",
     "instructor": "Michael Roache",
     "location": "North Sydney",
-    "remaining_spots": 24,
+    "remaining_spots": 22,
     "capacity": 24
   },
   {
