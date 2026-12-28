@@ -2273,7 +2273,7 @@
     "class_type": "Mat Series",
     "instructor": "Kim Hoffenberg",
     "location": "Haymarket",
-    "remaining_spots": 13,
+    "remaining_spots": 12,
     "capacity": 38
   },
   {
@@ -2394,7 +2394,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Charbel Tasipale",
     "location": "Merrylands",
-    "remaining_spots": 21,
+    "remaining_spots": 19,
     "capacity": 33
   },
   {
@@ -2671,17 +2671,6 @@
     "location": "Merrylands",
     "remaining_spots": 33,
     "capacity": 33
-  },
-  {
-    "booking_id": "104book69559",
-    "date": "2027-01-02",
-    "time": "8:00 AM",
-    "name": "Hour of Power",
-    "class_type": "S&C Series",
-    "instructor": "Enif Alvarez",
-    "location": "Newtown",
-    "remaining_spots": 28,
-    "capacity": 28
   },
   {
     "booking_id": "107book43009",
@@ -2970,23 +2959,12 @@
     "capacity": 36
   },
   {
-    "booking_id": "104book41812",
-    "date": "2027-01-02",
-    "time": "9:15 AM",
-    "name": "Badass",
-    "class_type": "S&C Series",
-    "instructor": "Enif Alvarez",
-    "location": "Newtown",
-    "remaining_spots": 28,
-    "capacity": 28
-  },
-  {
     "booking_id": "107book53787",
     "date": "2027-01-02",
     "time": "9:15 AM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Benjamin Young",
+    "instructor": "Laekin Rose",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -3146,23 +3124,12 @@
     "capacity": 34
   },
   {
-    "booking_id": "104book41707",
-    "date": "2027-01-02",
-    "time": "10:15 AM",
-    "name": "Gunshow",
-    "class_type": "S&C Series",
-    "instructor": "Enif Alvarez",
-    "location": "Newtown",
-    "remaining_spots": 28,
-    "capacity": 28
-  },
-  {
     "booking_id": "107book53888",
     "date": "2027-01-02",
     "time": "10:15 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Benjamin Young",
+    "instructor": "Laekin Rose",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -10475,7 +10442,7 @@
     "booking_id": "107book83471",
     "date": "2027-01-06",
     "time": "6:00 PM",
-    "name": "BodyBlast",
+    "name": "Power Pilates",
     "class_type": "Mat Series",
     "instructor": "Kristen Marconi",
     "location": "North Sydney",
@@ -12677,7 +12644,7 @@
     "time": "5:30 PM",
     "name": "Yoga: Empower",
     "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
+    "instructor": "Kristy Hocking",
     "location": "Zetland",
     "remaining_spots": 36,
     "capacity": 36
