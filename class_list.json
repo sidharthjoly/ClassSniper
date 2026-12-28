@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book123463",
-    "date": "2026-12-30",
-    "time": "4:15 PM",
-    "name": "OUTSIDE THE BOX",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 21,
-    "capacity": 26
-  },
-  {
     "booking_id": "103book56209",
     "date": "2026-12-30",
     "time": "4:30 PM",
