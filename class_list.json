@@ -1265,17 +1265,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "106book40982",
-    "date": "2026-12-30",
-    "time": "5:00 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Mason Battiato",
-    "location": "Merrylands",
-    "remaining_spots": 33,
-    "capacity": 33
-  },
-  {
     "booking_id": "104book71533",
     "date": "2026-12-30",
     "time": "5:00 PM",
@@ -1474,17 +1463,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "106book41634",
-    "date": "2026-12-30",
-    "time": "6:00 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Mason Battiato",
-    "location": "Merrylands",
-    "remaining_spots": 33,
-    "capacity": 33
-  },
-  {
     "booking_id": "106book53479",
     "date": "2026-12-30",
     "time": "6:00 PM",
@@ -1681,17 +1659,6 @@
     "location": "Merrylands",
     "remaining_spots": 20,
     "capacity": 21
-  },
-  {
-    "booking_id": "106book41686",
-    "date": "2026-12-30",
-    "time": "7:00 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Mason Battiato",
-    "location": "Merrylands",
-    "remaining_spots": 33,
-    "capacity": 33
   },
   {
     "booking_id": "101book106493",
@@ -1976,7 +1943,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Elizabeth Chun",
     "location": "Haymarket",
-    "remaining_spots": 22,
+    "remaining_spots": 21,
     "capacity": 32
   },
   {
@@ -2460,7 +2427,7 @@
     "class_type": "Reformer Series",
     "instructor": "Michael Roache",
     "location": "North Sydney",
-    "remaining_spots": 7,
+    "remaining_spots": 6,
     "capacity": 24
   },
   {
