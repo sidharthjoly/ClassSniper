@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "101book68798",
-    "date": "2026-12-31",
-    "time": "11:15 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 20
-  },
-  {
-    "booking_id": "101book113891",
-    "date": "2026-12-31",
-    "time": "11:15 AM",
-    "name": "Hot Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Bettina Simbuerger",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
     "booking_id": "107book105758",
     "date": "2026-12-31",
     "time": "11:30 AM",
