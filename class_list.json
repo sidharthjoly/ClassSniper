@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "106book44632",
-    "date": "2026-12-31",
-    "time": "6:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Paulo Lole",
-    "location": "Merrylands",
-    "remaining_spots": 24,
-    "capacity": 30
-  },
-  {
-    "booking_id": "101book123648",
-    "date": "2026-12-31",
-    "time": "6:15 AM",
-    "name": "OUTSIDE THE BOX",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 33,
-    "capacity": 35
-  },
-  {
-    "booking_id": "108book21991",
-    "date": "2026-12-31",
-    "time": "6:15 AM",
-    "name": "Race Pace | Run Only",
-    "class_type": "Apex Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Zetland",
-    "remaining_spots": 6,
-    "capacity": 15
-  },
-  {
     "booking_id": "106book71082",
     "date": "2026-12-31",
     "time": "6:30 AM",
