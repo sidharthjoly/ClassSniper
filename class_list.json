@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "101book99435",
-    "date": "2026-12-31",
-    "time": "8:15 AM",
-    "name": "Hot Mat",
-    "class_type": "Mat Series",
-    "instructor": "Eva Baonza",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
-    "booking_id": "101book68326",
-    "date": "2026-12-31",
-    "time": "8:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 20
-  },
-  {
-    "booking_id": "101book123649",
-    "date": "2026-12-31",
-    "time": "8:15 AM",
-    "name": "OUTSIDE THE BOX",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 22,
-    "capacity": 35
-  },
-  {
     "booking_id": "105book41886",
     "date": "2026-12-31",
     "time": "8:30 AM",
