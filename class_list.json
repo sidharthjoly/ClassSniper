@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "106book71217",
-    "date": "2026-12-31",
-    "time": "7:15 AM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Kayla Stanton",
-    "location": "Merrylands",
-    "remaining_spots": 19,
-    "capacity": 22
-  },
-  {
-    "booking_id": "101book123898",
-    "date": "2026-12-31",
-    "time": "7:15 AM",
-    "name": "OUTSIDE THE BOX",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "Surry Hills",
-    "remaining_spots": 32,
-    "capacity": 35
-  },
-  {
-    "booking_id": "101book80035",
-    "date": "2026-12-31",
-    "time": "7:15 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Surry Hills",
-    "remaining_spots": 2,
-    "capacity": 20
-  },
-  {
     "booking_id": "105book83768",
     "date": "2026-12-31",
     "time": "7:30 AM",
