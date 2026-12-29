@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book18700",
-    "date": "2026-12-30",
-    "time": "6:20 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Bethany Rumore",
-    "location": "Zetland",
-    "remaining_spots": 32,
-    "capacity": 36
-  },
-  {
     "booking_id": "105book32581",
     "date": "2026-12-30",
     "time": "6:30 PM",
@@ -348,7 +337,7 @@
     "class_type": "Reformer Series",
     "instructor": "Tamar Hirschberg",
     "location": "Zetland",
-    "remaining_spots": 10,
+    "remaining_spots": 9,
     "capacity": 24
   },
   {
