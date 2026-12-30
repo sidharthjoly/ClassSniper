@@ -8998,17 +8998,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "108book25866",
-    "date": "2027-01-07",
-    "time": "8:00 AM",
-    "name": "Double Down | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Stephanie Conlin",
-    "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "103book71500",
     "date": "2027-01-07",
     "time": "8:15 AM",
@@ -9905,7 +9894,7 @@
     "time": "5:00 PM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Mary Mikhail",
+    "instructor": "Charbel Tasipale",
     "location": "Merrylands",
     "remaining_spots": 33,
     "capacity": 33
@@ -10246,7 +10235,7 @@
     "time": "6:00 PM",
     "name": "Lower Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Mary Mikhail",
+    "instructor": "Charbel Tasipale",
     "location": "Merrylands",
     "remaining_spots": 33,
     "capacity": 33
@@ -10532,7 +10521,7 @@
     "time": "7:00 PM",
     "name": "Upper Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Mary Mikhail",
+    "instructor": "Charbel Tasipale",
     "location": "Merrylands",
     "remaining_spots": 33,
     "capacity": 33
