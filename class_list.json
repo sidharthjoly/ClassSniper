@@ -1,27 +1,5 @@
 [
   {
-    "booking_id": "101book95862",
-    "date": "2027-01-02",
-    "time": "1:15 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kim Hoffenberg",
-    "location": "Surry Hills",
-    "remaining_spots": 17,
-    "capacity": 36
-  },
-  {
-    "booking_id": "108book20806",
-    "date": "2027-01-02",
-    "time": "1:15 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Nick Gross",
-    "location": "Zetland",
-    "remaining_spots": 23,
-    "capacity": 36
-  },
-  {
     "booking_id": "103book61755",
     "date": "2027-01-02",
     "time": "2:00 PM",
