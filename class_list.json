@@ -12441,6 +12441,17 @@
     "capacity": 38
   },
   {
+    "booking_id": "103book60764",
+    "date": "2027-01-08",
+    "time": "5:30 PM",
+    "name": "Yoga: Flowstate",
+    "class_type": "Yoga Series",
+    "instructor": "Jessy Patterson",
+    "location": "Marrickville",
+    "remaining_spots": 36,
+    "capacity": 36
+  },
+  {
     "booking_id": "103book60292",
     "date": "2027-01-08",
     "time": "5:30 PM",
@@ -12529,17 +12540,6 @@
     "capacity": 32
   },
   {
-    "booking_id": "103book60764",
-    "date": "2027-01-08",
-    "time": "6:00 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "Marrickville",
-    "remaining_spots": 36,
-    "capacity": 36
-  },
-  {
     "booking_id": "106book72493",
     "date": "2027-01-08",
     "time": "6:00 PM",
@@ -12580,6 +12580,17 @@
     "class_type": "Yoga Series",
     "instructor": "Luka Cubrilo",
     "location": "Surry Hills",
+    "remaining_spots": 36,
+    "capacity": 36
+  },
+  {
+    "booking_id": "103book60816",
+    "date": "2027-01-08",
+    "time": "6:30 PM",
+    "name": "Yoga: Restore",
+    "class_type": "Yoga Series",
+    "instructor": "Jessy Patterson",
+    "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
   },
@@ -12626,17 +12637,6 @@
     "location": "Surry Hills",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "103book60816",
-    "date": "2027-01-08",
-    "time": "7:00 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "Marrickville",
-    "remaining_spots": 36,
-    "capacity": 36
   },
   {
     "booking_id": "107book107809",
