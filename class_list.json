@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "103book61594",
-    "date": "2027-01-02",
-    "time": "7:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Inge Schmidt",
-    "location": "Marrickville",
-    "remaining_spots": 2,
-    "capacity": 26
-  },
-  {
-    "booking_id": "106book63434",
-    "date": "2027-01-02",
-    "time": "7:00 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "Merrylands",
-    "remaining_spots": 16,
-    "capacity": 33
-  },
-  {
-    "booking_id": "108book3306",
-    "date": "2027-01-02",
-    "time": "7:00 AM",
-    "name": "Unity",
-    "class_type": "S&C Series",
-    "instructor": "James Wood",
-    "location": "Zetland",
-    "remaining_spots": 20,
-    "capacity": 25
-  },
-  {
     "booking_id": "107book53683",
     "date": "2027-01-02",
     "time": "7:15 AM",
