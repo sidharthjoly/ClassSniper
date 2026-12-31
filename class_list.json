@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "105book46528",
-    "date": "2027-01-02",
-    "time": "7:30 AM",
-    "name": "Hour of Power",
-    "class_type": "S&C Series",
-    "instructor": "Jorge Garcia Rodriguez",
-    "location": "Haymarket",
-    "remaining_spots": 33,
-    "capacity": 35
-  },
-  {
-    "booking_id": "106book49292",
-    "date": "2027-01-02",
-    "time": "7:30 AM",
-    "name": "Unity",
-    "class_type": "S&C Series",
-    "instructor": "Paulo Lole",
-    "location": "Merrylands",
-    "remaining_spots": 26,
-    "capacity": 30
-  },
-  {
-    "booking_id": "108book23927",
-    "date": "2027-01-02",
-    "time": "7:30 AM",
-    "name": "Sub60 | Hybrid",
-    "class_type": "Apex Series",
-    "instructor": "Flyn Woodward",
-    "location": "Zetland",
-    "remaining_spots": 16,
-    "capacity": 30
-  },
-  {
     "booking_id": "107book113440",
     "date": "2027-01-02",
     "time": "7:45 AM",
