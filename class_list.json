@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book96246",
-    "date": "2027-01-03",
-    "time": "9:45 AM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "Surry Hills",
-    "remaining_spots": 0,
-    "capacity": 36
-  },
-  {
     "booking_id": "104book64316",
     "date": "2027-01-03",
     "time": "10:00 AM",
