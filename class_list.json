@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "106book31072",
-    "date": "2027-01-03",
-    "time": "9:10 AM",
-    "name": "Total Force",
-    "class_type": "S&C Series",
-    "instructor": "Paulo Lole",
-    "location": "Merrylands",
-    "remaining_spots": 22,
-    "capacity": 30
-  },
-  {
     "booking_id": "105book46844",
     "date": "2027-01-03",
     "time": "9:15 AM",
@@ -161,7 +150,7 @@
     "class_type": "Reformer Series",
     "instructor": "Vivien Nguyen",
     "location": "Merrylands",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 21
   },
   {
