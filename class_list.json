@@ -1,38 +1,5 @@
 [
   {
-    "booking_id": "105book46687",
-    "date": "2027-01-03",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jordanna Chapman",
-    "location": "Haymarket",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book69248",
-    "date": "2027-01-03",
-    "time": "8:30 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Alexandra Doddridge",
-    "location": "North Sydney",
-    "remaining_spots": 23,
-    "capacity": 39
-  },
-  {
-    "booking_id": "108book29914",
-    "date": "2027-01-03",
-    "time": "8:30 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Colleen Antony",
-    "location": "Zetland",
-    "remaining_spots": 0,
-    "capacity": 30
-  },
-  {
     "booking_id": "106book61874",
     "date": "2027-01-03",
     "time": "8:45 AM",
