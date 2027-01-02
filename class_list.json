@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "108book34928",
-    "date": "2027-01-03",
-    "time": "6:00 PM",
-    "name": "Breathwork: Deep Calm (Evening)",
-    "class_type": "Harmony Series",
-    "instructor": "Marie de Bella",
-    "location": "Zetland",
-    "remaining_spots": 2,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book35241",
     "date": "2027-01-04",
     "time": "5:30 AM",
@@ -821,7 +810,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Jonathon Balzanelli",
     "location": "Zetland",
-    "remaining_spots": 5,
+    "remaining_spots": 3,
     "capacity": 30
   },
   {
@@ -1380,7 +1369,7 @@
     "time": "4:15 PM",
     "name": "Yoga: Flowstate",
     "class_type": "Yoga Series",
-    "instructor": "Sunil Tailor",
+    "instructor": "Kim Hoffenberg",
     "location": "Surry Hills",
     "remaining_spots": 31,
     "capacity": 36
@@ -2999,7 +2988,7 @@
     "class_type": "Reformer Series",
     "instructor": "Simon Corfield",
     "location": "Surry Hills",
-    "remaining_spots": 10,
+    "remaining_spots": 9,
     "capacity": 18
   },
   {
