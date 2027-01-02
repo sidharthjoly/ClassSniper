@@ -887,7 +887,7 @@
     "class_type": "Reformer Series",
     "instructor": "Kayla Stanton",
     "location": "Newtown",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 20
   },
   {
@@ -1404,7 +1404,7 @@
     "class_type": "Reformer Series",
     "instructor": "Matthew Carney",
     "location": "Surry Hills",
-    "remaining_spots": 4,
+    "remaining_spots": 3,
     "capacity": 18
   },
   {
@@ -2163,7 +2163,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Mason Battiato",
     "location": "Merrylands",
-    "remaining_spots": 28,
+    "remaining_spots": 27,
     "capacity": 33
   },
   {
@@ -3824,7 +3824,7 @@
     "class_type": "S&C Series",
     "instructor": "Jose Da Rocha",
     "location": "Zetland",
-    "remaining_spots": 18,
+    "remaining_spots": 17,
     "capacity": 24
   },
   {
@@ -7958,7 +7958,7 @@
     "time": "11:00 AM",
     "name": "Yoga: Flowstate",
     "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
+    "instructor": "Nick Gross",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -8079,7 +8079,7 @@
     "time": "12:00 PM",
     "name": "Yoga: Flowstate",
     "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
+    "instructor": "Nick Gross",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -9245,7 +9245,7 @@
     "time": "6:00 AM",
     "name": "Lower Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Rachelle Skarlatos",
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
@@ -9531,7 +9531,7 @@
     "time": "7:00 AM",
     "name": "Upper Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Rachelle Skarlatos",
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
@@ -10202,7 +10202,7 @@
     "time": "10:00 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Samantha Smolens",
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
@@ -11676,7 +11676,7 @@
     "time": "9:00 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Rachelle Skarlatos",
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
@@ -13403,7 +13403,7 @@
     "time": "6:00 AM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Kelly Medina",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -13590,7 +13590,7 @@
     "time": "6:50 AM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Kelly Medina",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -13909,7 +13909,7 @@
     "time": "7:40 AM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Kelly Medina",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -14118,7 +14118,7 @@
     "time": "8:40 AM",
     "name": "Lower Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Kelly Medina",
     "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
@@ -15537,7 +15537,7 @@
     "time": "6:00 PM",
     "name": "Total Build",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Rachelle Skarlatos",
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
@@ -15889,7 +15889,7 @@
     "time": "7:00 PM",
     "name": "Pulse",
     "class_type": "Pulse & Build Series",
-    "instructor": "Matt Bull",
+    "instructor": "Rachelle Skarlatos",
     "location": "Haymarket",
     "remaining_spots": 32,
     "capacity": 32
